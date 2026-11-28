@@ -123,7 +123,7 @@
 | 110 | <img src="../../_assets/19.svg" height="16px"> | [Secret Sequence](https://acmicpc.net/problem/23072) | https://scc21.kattis.com/contests/scc21/problems/secretsequence | [source code](./secret-sequence/main.cpp) |
 | 111 | <img src="../../_assets/20.svg" height="16px"> | [King](https://acmicpc.net/problem/23458) | https://qoj.ac/problem/5045 | [source code](./king/main.cpp) |
 | 112 | <img src="../../_assets/20.svg" height="16px"> | [Misunderstood Missing](https://acmicpc.net/problem/23668) | https://qoj.ac/problem/10210 | |
-| 113 | <img src="../../_assets/18.svg" height="16px"> | [Vertex Merge Game](https://acmicpc.net/problem/23736) | - | |
+| 113 | <img src="../../_assets/18.svg" height="16px"> | [Vertex Merge Game](https://acmicpc.net/problem/23736) | - | [source code](./vertex-merge-game/main.cpp) |
 | 114 | <img src="../../_assets/20.svg" height="16px"> | [Leader-based Team Distribution](https://acmicpc.net/problem/23750) | - | |
 | 115 | <img src="../../_assets/18.svg" height="16px"> | [카드컨트롤 (Hard)](https://acmicpc.net/problem/23755) | - | [source code](./card-control-hard/main.cpp) |
 | 116 | <img src="../../_assets/20.svg" height="16px"> | [괄호 문자열 이동하기](https://acmicpc.net/problem/23763) | - | [source code](./moving-brackets/main.cpp) |
