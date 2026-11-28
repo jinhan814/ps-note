@@ -79,13 +79,13 @@
 | 66 | <img src="../../_assets/24.svg" height="16px"> | [The short shank; Redemption](https://acmicpc.net/problem/21848) | https://qoj.ac/problem/2424 | |
 | 67 | <img src="../../_assets/19.svg" height="16px"> | [Modulo Permutations](https://acmicpc.net/problem/21913) | https://qoj.ac/problem/1651 | |
 | 68 | <img src="../../_assets/21.svg" height="16px"> | [회의실](https://acmicpc.net/problem/22031) | https://qoj.ac/problem/2556 | |
-| 69 | <img src="../../_assets/21.svg" height="16px"> | [Political Development](https://acmicpc.net/problem/22196) | - | |
-| 70 | <img src="../../_assets/22.svg" height="16px"> | [Game of Slots](https://acmicpc.net/problem/22270) | - | |
+| 69 | <img src="../../_assets/21.svg" height="16px"> | [Political Development](https://acmicpc.net/problem/22196) | https://qoj.ac/problem/30 | |
+| 70 | <img src="../../_assets/22.svg" height="16px"> | [Game of Slots](https://acmicpc.net/problem/22270) | https://qoj.ac/problem/26082 | |
 | 71 | <img src="../../_assets/22.svg" height="16px"> | [辺が先か，頂点が先か](https://acmicpc.net/problem/22368) | - | |
 | 72 | <img src="../../_assets/17.svg" height="16px"> | [Magical Girl Sayaka-chan](https://acmicpc.net/problem/22516) | - | [source code](./magical-girl-sayaka/main.cpp) |
 | 73 | <img src="../../_assets/25.svg" height="16px"> | [은퇴한 자들의 게임](https://acmicpc.net/problem/22883) | https://qoj.ac/problem/17963 | |
-| 74 | <img src="../../_assets/22.svg" height="16px"> | [AND Permutation](https://acmicpc.net/problem/22922) | - | |
-| 75 | <img src="../../_assets/22.svg" height="16px"> | [여우 국수](https://acmicpc.net/problem/23047) | - | |
+| 74 | <img src="../../_assets/22.svg" height="16px"> | [AND Permutation](https://acmicpc.net/problem/22922) | https://qoj.ac/problem/1817 | |
+| 75 | <img src="../../_assets/22.svg" height="16px"> | [여우 국수](https://acmicpc.net/problem/23047) | https://codeforces.com/gym/103371/problem/B | |
 | 76 | <img src="../../_assets/17.svg" height="16px"> | [사탕나무](https://acmicpc.net/problem/23089) | - | |
 | 77 | <img src="../../_assets/22.svg" height="16px"> | [0 Tree](https://acmicpc.net/problem/23150) | - | |
 | 78 | <img src="../../_assets/21.svg" height="16px"> | [Decomposition](https://acmicpc.net/problem/23151) | - | |
