@@ -173,7 +173,7 @@
 | 160 | <img src="../../_assets/24.svg" height="16px"> | [합의 수열](https://acmicpc.net/problem/33484) | - | |
 | 161 | <img src="../../_assets/22.svg" height="16px"> | [장비 강화하기](https://acmicpc.net/problem/33521) | - | |
 | 162 | <img src="../../_assets/19.svg" height="16px"> | [완전 그래프와 쿼리](https://acmicpc.net/problem/33522) | - | |
-| 163 | <img src="../../_assets/17.svg" height="16px"> | [치터 잡기](https://acmicpc.net/problem/33617) | - | |
+| 163 | <img src="../../_assets/17.svg" height="16px"> | [치터 잡기](https://acmicpc.net/problem/33617) | - | [source code](./cheater-finding/main.cpp) |
 | 164 | <img src="../../_assets/21.svg" height="16px"> | [Walkable Strings](https://acmicpc.net/problem/33792) | - | |
 | 165 | <img src="../../_assets/23.svg" height="16px"> | [Sheriruth](https://acmicpc.net/problem/33806) | - | |
 | 166 | <img src="../../_assets/22.svg" height="16px"> | [시장조성하기](https://acmicpc.net/problem/34057) | https://qoj.ac/problem/17970 | |
