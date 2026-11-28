@@ -87,8 +87,8 @@
 | 74 | <img src="../../_assets/22.svg" height="16px"> | [AND Permutation](https://acmicpc.net/problem/22922) | https://qoj.ac/problem/1817 | |
 | 75 | <img src="../../_assets/22.svg" height="16px"> | [여우 국수](https://acmicpc.net/problem/23047) | https://codeforces.com/gym/103371/problem/B | |
 | 76 | <img src="../../_assets/17.svg" height="16px"> | [사탕나무](https://acmicpc.net/problem/23089) | - | |
-| 77 | <img src="../../_assets/22.svg" height="16px"> | [0 Tree](https://acmicpc.net/problem/23150) | - | |
-| 78 | <img src="../../_assets/21.svg" height="16px"> | [Decomposition](https://acmicpc.net/problem/23151) | - | |
+| 77 | <img src="../../_assets/22.svg" height="16px"> | [0 Tree](https://acmicpc.net/problem/23150) | https://qoj.ac/problem/1865 | |
+| 78 | <img src="../../_assets/21.svg" height="16px"> | [Decomposition](https://acmicpc.net/problem/23151) | https://qoj.ac/problem/1866 | |
 | 79 | <img src="../../_assets/23.svg" height="16px"> | [Array](https://acmicpc.net/problem/23158) | - | |
 | 80 | <img src="../../_assets/23.svg" height="16px"> | [Jail or Joyride](https://acmicpc.net/problem/23384) | - | |
 | 81 | <img src="../../_assets/23.svg" height="16px"> | [Planet of the singles](https://acmicpc.net/problem/23473) | - | |
