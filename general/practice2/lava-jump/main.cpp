@@ -2,7 +2,7 @@
 using namespace std;
 
 auto sol = [](int n, auto v) {
-	if (n > 30) return vector(n, false);
+	if (n > 22) return vector(n, false);
 	vector dp(2 * n * n, false);
 	vector c(2 * n * n, false);
 	auto rec = [&](const auto& self, int i, int j, int f) -> bool {
