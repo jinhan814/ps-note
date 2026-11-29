@@ -102,7 +102,7 @@
 | 89 | <img src="../../_assets/21.svg" height="16px"> | [XOR Island](https://acmicpc.net/problem/24592) | - | |
 | 90 | <img src="../../_assets/21.svg" height="16px"> | [Soccer Match](https://acmicpc.net/problem/24707) | - | |
 | 91 | <img src="../../_assets/23.svg" height="16px"> | [Team Change](https://acmicpc.net/problem/24761) | - | |
-| 92 | <img src="../../_assets/18.svg" height="16px"> | [용암 점프](https://acmicpc.net/problem/24916) | - | |
+| 92 | <img src="../../_assets/18.svg" height="16px"> | [용암 점프](https://acmicpc.net/problem/24916) | - | [source code](./lava-jump/main.cpp) |
 | 93 | <img src="../../_assets/24.svg" height="16px"> | [Planning Railroad Discontinuation](https://acmicpc.net/problem/24961) | - | |
 | 94 | <img src="../../_assets/20.svg" height="16px"> | [마법 구슬 찾기](https://acmicpc.net/problem/25022) | - | |
 | 95 | <img src="../../_assets/20.svg" height="16px"> | [Weightlifting](https://acmicpc.net/problem/25095) | - | |
