@@ -100,7 +100,7 @@
 | 87 | <img src="../../_assets/19.svg" height="16px"> | [Exercise](https://acmicpc.net/problem/18876) | https://qoj.ac/problem/1996 | [source code](./exercise/main.cpp) |
 | 88 | <img src="../../_assets/20.svg" height="16px"> | [Balanced Sequence](https://acmicpc.net/problem/18978) | https://qoj.ac/problem/236 | [source code](./balanced-sequence/main.cpp) |
 | 89 | <img src="../../_assets/24.svg" height="16px"> | [Compressed Spanning Subtrees](https://acmicpc.net/problem/19331) | https://qoj.ac/problem/11743 | |
-| 90 | <img src="../../_assets/20.svg" height="16px"> | [소가 길을 건너간 이유 2020](https://acmicpc.net/problem/19545) | - | |
+| 90 | <img src="../../_assets/20.svg" height="16px"> | [소가 길을 건너간 이유 2020](https://acmicpc.net/problem/19545) | - | [source code](./cow-cross-road-2020/main.cpp) |
 | 91 | <img src="../../_assets/24.svg" height="16px"> | [Ancient Books](https://acmicpc.net/problem/20081) | https://qoj.ac/problem/2761 | |
 | 92 | <img src="../../_assets/22.svg" height="16px"> | [Martian DNA](https://acmicpc.net/problem/20084) | https://qoj.ac/problem/40 | |
 | 93 | <img src="../../_assets/21.svg" height="16px"> | [Cup of Jamshid](https://acmicpc.net/problem/20092) | https://oj.uz/problem/view/IOI17_cup | [source code](./cup-of-jamshid/main.cpp) |
