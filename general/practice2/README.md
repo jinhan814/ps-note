@@ -160,7 +160,7 @@
 | 147 | <img src="../../_assets/16.svg" height="16px"> | [팀 구성](https://acmicpc.net/problem/32691) | - | |
 | 148 | <img src="../../_assets/19.svg" height="16px"> | [String Rank](https://acmicpc.net/problem/32839) | - | |
 | 149 | <img src="../../_assets/23.svg" height="16px"> | [Binary Search](https://acmicpc.net/problem/32890) | - | |
-| 150 | <img src="../../_assets/20.svg" height="16px"> | [Capybara Cozy Carnival](https://acmicpc.net/problem/32918) | - | |
+| 150 | <img src="../../_assets/20.svg" height="16px"> | [Capybara Cozy Carnival](https://acmicpc.net/problem/32918) | - | [source code](./capybara-cozy-carnival/main.cpp) |
 | 151 | <img src="../../_assets/20.svg" height="16px"> | [Tree Generators](https://acmicpc.net/problem/33002) | - | |
 | 152 | <img src="../../_assets/22.svg" height="16px"> | [Interstellar Intervals](https://acmicpc.net/problem/33057) | - | |
 | 153 | <img src="../../_assets/19.svg" height="16px"> | [SSHS 프로토콜](https://acmicpc.net/problem/33074) | - | |
