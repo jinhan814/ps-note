@@ -1,0 +1,20 @@
+# 🏆 AtCoder Beginner Contest 486
+
+[AtCoder Beginner Contest 486](https://atcoder.jp/contests/abc486) 문제 풀이 및 진행 현황
+
+## 📊 Progress
+
+- **진행도:** 0 / 7 (0.00%)
+- **마지막 업데이트:** 2026-12-01
+
+---
+
+| No. | Difficulty | Title | Problem Link | Source Code |
+| :---: | :--- | :--- | :--- | :---: |
+| A | <img src="../../_assets/gray_1_4.svg" width="16px"> 101 | Phonetic Alphabet | https://atcoder.jp/contests/abc486/tasks/abc486_a | |
+| B | <img src="../../_assets/gray_2_4.svg" width="16px"> 197 | Player Substitution | https://atcoder.jp/contests/abc486/tasks/abc486_b | |
+| C | <img src="../../_assets/brown_0_4.svg" width="16px"> 451 | Skip Lighting | https://atcoder.jp/contests/abc486/tasks/abc486_c | |
+| D | <img src="../../_assets/green_1_4.svg" width="16px"> 908 | Monsters | https://atcoder.jp/contests/abc486/tasks/abc486_d | |
+| E | <img src="../../_assets/cyan_1_4.svg" width="16px"> 1353 | Increasing Walk | https://atcoder.jp/contests/abc486/tasks/abc486_e | |
+| F | <img src="../../_assets/yellow_2_4.svg" width="16px"> 2193 | Increasing Diversity | https://atcoder.jp/contests/abc486/tasks/abc486_f | |
+| G | <img src="../../_assets/orange_2_4.svg" width="16px"> 2595 | Automaton Testing | https://atcoder.jp/contests/abc486/tasks/abc486_g | |
