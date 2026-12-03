@@ -30,18 +30,18 @@ auto sol = [](int n, int m) {
 	auto bino = [&](int n, int k) {
 		return mul(fac[n], mul(inv[k], inv[n - k]));
 	};
-	vector dp(n + m + 1, vector((n + m) / 10 + 1, 0));
+	vector dp((n + m) / 3 + 1, vector((n + m) / 10 + 1, 0));
 	dp[0][0] = 1;
 	for (int iter = 2; iter <= 100; iter++) {
-		int sz = iter * (iter + 1) / 2;
+		int sz = iter * (iter + 1) / 6;
 		int x = iter % 3 == 1;
-		for (int i = sz - x; i <= n + m; i++) {
+		for (int i = sz; i <= (n + m) / 3; i++) {
 			for (int j = x; j <= (n + m) / 10; j++) {
-				dp[i][j] = add(dp[i][j], dp[i - sz + x][j - x]);
+				dp[i][j] = add(dp[i][j], dp[i - sz][j - x]);
 			}
 		}
 	}
-	for (int i = 0; i <= n + m; i++) {
+	for (int i = 0; i <= (n + m) / 3; i++) {
 		for (int j = 1; j <= (n + m) / 10; j++) {
 			dp[i][j] = add(dp[i][j], dp[i][j - 1]);
 		}
@@ -50,8 +50,8 @@ auto sol = [](int n, int m) {
 	for (int i = 0; i <= n; i += 3) {
 		for (int j = 0; j <= m; j += 3) {
 			int v1 = bino(n + m - i - j, n - i);
-			int v2 = bino(i / 3 + j / 3, i / 3);
-			int v3 = dp[i + j][min(n + m - i - j, (n + m) / 10)];
+			int v2 = bino((i + j) / 3, i / 3);
+			int v3 = dp[(i + j) / 3][min(n + m - i - j, (n + m) / 10)];
 			ret = add(ret, mul(mul(v1, v2), v3));
 		}
 	}
