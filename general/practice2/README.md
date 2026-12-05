@@ -66,7 +66,7 @@
 | 53 | <img src="../../_assets/22.svg" height="16px"> | [Colourings](https://acmicpc.net/problem/19486) | https://qoj.ac/problem/6573 | |
 | 54 | <img src="../../_assets/21.svg" height="16px"> | [Eel and Grid](https://acmicpc.net/problem/19523) | https://qoj.ac/problem/12655 | |
 | 55 | <img src="../../_assets/19.svg" height="16px"> | [Edge Coloring](https://acmicpc.net/problem/19527) | https://qoj.ac/problem/12659 | |
-| 56 | <img src="../../_assets/20.svg" height="16px"> | [Arranging Shoes](https://acmicpc.net/problem/19914) | https://qoj.ac/problem/2670 | |
+| 56 | <img src="../../_assets/20.svg" height="16px"> | [Arranging Shoes](https://acmicpc.net/problem/19914) | https://qoj.ac/problem/2670 | [source code](./arranging-shoes/main.cpp) |
 | 57 | <img src="../../_assets/23.svg" height="16px"> | [Steel Slicing 2](https://acmicpc.net/problem/20034) | https://qoj.ac/problem/3310 | |
 | 58 | <img src="../../_assets/18.svg" height="16px"> | [Gap](https://acmicpc.net/problem/20537) | https://qoj.ac/problem/4 | |
 | 59 | <img src="../../_assets/21.svg" height="16px"> | [Rikka with Game Theory](https://acmicpc.net/problem/20804) | https://qoj.ac/problem/11526 | |
