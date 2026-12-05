@@ -125,7 +125,7 @@
 | 112 | <img src="../../_assets/22.svg" height="16px"> | [Triangle Collection](https://acmicpc.net/problem/28322) | - | |
 | 113 | <img src="../../_assets/23.svg" height="16px"> | [바보 자물쇠](https://acmicpc.net/problem/28329) | - | |
 | 114 | <img src="../../_assets/20.svg" height="16px"> | [돌 옮기기](https://acmicpc.net/problem/28436) | - | |
-| 115 | <img src="../../_assets/13.svg" height="16px"> | [막대 만들기](https://acmicpc.net/problem/28437) | - | |
+| 115 | <img src="../../_assets/13.svg" height="16px"> | [막대 만들기](https://acmicpc.net/problem/28437) | - | [source code](./stick-making/main.cpp) |
 | 116 | <img src="../../_assets/23.svg" height="16px"> | [K-정렬 게임](https://acmicpc.net/problem/29201) | - | |
 | 117 | <img src="../../_assets/19.svg" height="16px"> | [Malvika and Animesh play Red-Blue cards Game](https://acmicpc.net/problem/30154) | - | |
 | 118 | <img src="../../_assets/24.svg" height="16px"> | [두 순열 (Hard)](https://acmicpc.net/problem/30241) | - | |
