@@ -1,6 +1,6 @@
 # 🏆 solved.ac Class 10
 
-solved.ac의 Class 10 문제 풀이 및 진행 현황
+[solved.ac Class 10](https://solved.ac/class/10) 문제 풀이 및 진행 현황
 
 ## 📊 Progress
 
