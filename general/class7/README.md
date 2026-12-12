@@ -4,7 +4,7 @@
 
 ## 📊 Progress
 
-- **진행도:** 3 / 117 (2.56%)
+- **진행도:** 4 / 117 (3.42%)
 - **마지막 업데이트:** 2026-12-12
 
 ---
@@ -17,7 +17,7 @@
 | 2 | <img src="../../_assets/16.svg" height="16px"> | [#15164번_제보](https://acmicpc.net/problem/16163) | - | |
 | 3 | <img src="../../_assets/17.svg" height="16px"> | [구간 합 구하기 2](https://acmicpc.net/problem/10999) | - | [source code](./range-sum-2/main.cpp) |
 | 4 | <img src="../../_assets/17.svg" height="16px"> | [열혈강호](https://acmicpc.net/problem/11375) | - | |
-| 5 | <img src="../../_assets/17.svg" height="16px"> | [님 게임 2](https://acmicpc.net/problem/11868) | - | |
+| 5 | <img src="../../_assets/17.svg" height="16px"> | [님 게임 2](https://acmicpc.net/problem/11868) | - | [source code](./nim-game-2/main.cpp) |
 | 6 | <img src="../../_assets/17.svg" height="16px"> | [Tree](https://acmicpc.net/problem/13306) | https://qoj.ac/problem/23235 | |
 | 7 | <img src="../../_assets/17.svg" height="16px"> | [수열과 쿼리 22](https://acmicpc.net/problem/16978) | https://qoj.ac/problem/18780 | |
 | 8 | <img src="../../_assets/17.svg" height="16px"> | [도시 왕복하기 1](https://acmicpc.net/problem/17412) | - | |
