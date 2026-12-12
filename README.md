@@ -28,9 +28,10 @@
 | [**재밌었던 문제들 1**](./general/practice1/README.md) | 119 / 174 (68.39%) | 2026-11-28 |
 | [**재밌었던 문제들 2**](./general/practice2/README.md) | 21 / 176 (11.93%) | 2026-11-28 |
 | [**재밌었던 문제들 3**](./general/practice3/README.md) | 17 / 23 (73.91%) | 2026-09-17 |
-| [**Class 8**](./general/class8/README.md) | 7 / 48 (14.58%) | 2026-05-12 |
-| [**Class 9**](./general/class9/README.md) | 12 / 48 (25.00%) | 2026-05-01 |
-| [**Class 10**](./general/class10/README.md) | 1 / 48 (2.08%) | 2026-04-29 |
+| [**Class 7**](./general/class7/README.md) | 1 / 117 (0.85%) | 2026-12-12 |
+| [**Class 8**](./general/class8/README.md) | 6 / 111 (5.41%) | 2026-12-12 |
+| [**Class 9**](./general/class9/README.md) | 13 / 95 (13.68%) | 2026-12-12 |
+| [**Class 10**](./general/class10/README.md) | 1 / 92 (1.09%) | 2026-12-12 |
 | [**EDPC**](./general/atcoder-edpc/README.md) | 26 / 26 (100.00%) | 2026-05-07 |
 | [**TDPC**](./general/atcoder-tdpc/README.md) | 20 / 20 (100.00%) | 2026-06-16 |
 | [**NDPC**](./general/atcoder-ndpc/README.md) | 12 / 20 (60.00%) | 2026-06-20 |
