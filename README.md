@@ -25,14 +25,14 @@
 **General**
 | Category | Progress | Last Update |
 | :--- | :---: | :---: |
-| [**재밌었던 문제들 1**](./general/practice1/README.md) | 119 / 174 (68.39%) | 2026-11-28 |
-| [**재밌었던 문제들 2**](./general/practice2/README.md) | 21 / 176 (11.93%) | 2026-11-28 |
-| [**재밌었던 문제들 3**](./general/practice3/README.md) | 17 / 23 (73.91%) | 2026-09-17 |
+| [**재밌었던 문제들 1**](./general/practice1/README.md) | 120 / 174 (68.97%) | 2026-12-12 |
+| [**재밌었던 문제들 2**](./general/practice2/README.md) | 29 / 176 (16.48%) | 2026-12-12 |
+| [**재밌었던 문제들 3**](./general/practice3/README.md) | 17 / 23 (73.91%) | 2026-10-29 |
 | [**Class 7**](./general/class7/README.md) | 2 / 117 (1.71%) | 2026-12-12 |
 | [**Class 8**](./general/class8/README.md) | 6 / 111 (5.41%) | 2026-12-12 |
 | [**Class 9**](./general/class9/README.md) | 13 / 95 (13.68%) | 2026-12-12 |
 | [**Class 10**](./general/class10/README.md) | 1 / 92 (1.09%) | 2026-12-12 |
-| [**EDPC**](./general/atcoder-edpc/README.md) | 26 / 26 (100.00%) | 2026-05-07 |
+| [**EDPC**](./general/atcoder-edpc/README.md) | 26 / 26 (100.00%) | 2026-05-14 |
 | [**TDPC**](./general/atcoder-tdpc/README.md) | 20 / 20 (100.00%) | 2026-06-16 |
 | [**NDPC**](./general/atcoder-ndpc/README.md) | 12 / 20 (60.00%) | 2026-06-20 |
 | [**FPS24**](./general/atcoder-fps24/README.md) | 9 / 24 (37.50%) | 2026-06-27 |
@@ -42,17 +42,17 @@
 | Category | Progress | Last Update |
 | :--- | :---: | :---: |
 | [**Sample**](./library-checker/sample/README.md) | 3 / 3 (100.00%) | 2026-05-15 |
-| [**Data Structure**](./library-checker/data-structure/README.md) | 21 / 47 (44.68%) | 2026-06-03 |
-| [**Graph**](./library-checker/graph/README.md) | 2 / 38 (5.26%) | 2026-06-05 |
-| [**Tree**](./library-checker/tree/README.md) | 9 / 20 (45.00%) | 2026-05-19 |
-| [**Convolution**](./library-checker/convolution/README.md) | 0 / 16 (0.00%) | 2026-05-15 |
-| [**Number Theory**](./library-checker/number-theory/README.md) | 3 / 26 (11.54%) | 2026-05-22 |
-| [**Polynomial**](./library-checker/polynomial/README.md) | 0 / 26 (0.00%) | 2026-05-15 |
-| [**Set Power Series**](./library-checker/set-power-series/README.md) | 0 / 5 (0.00%) | 2026-05-15 |
+| [**Data Structure**](./library-checker/data-structure/README.md) | 21 / 47 (44.68%) | 2026-07-23 |
+| [**Graph**](./library-checker/graph/README.md) | 2 / 38 (5.26%) | 2026-06-06 |
+| [**Tree**](./library-checker/tree/README.md) | 9 / 20 (45.00%) | 2026-06-03 |
+| [**Convolution**](./library-checker/convolution/README.md) | 0 / 16 (0.00%) | 2026-06-03 |
+| [**Number Theory**](./library-checker/number-theory/README.md) | 3 / 26 (11.54%) | 2026-06-03 |
+| [**Polynomial**](./library-checker/polynomial/README.md) | 0 / 26 (0.00%) | 2026-06-03 |
+| [**Set Power Series**](./library-checker/set-power-series/README.md) | 0 / 5 (0.00%) | 2026-06-03 |
 | [**Enumerative Combinatorics**](./library-checker/enumerative-combinatorics/README.md) | 1 / 17 (5.88%) | 2026-06-02 |
-| [**Linear Algebra**](./library-checker/linear-algebra/README.md) | 0 / 18 (0.00%) | 2026-05-15 |
+| [**Linear Algebra**](./library-checker/linear-algebra/README.md) | 0 / 18 (0.00%) | 2026-06-03 |
 | [**String**](./library-checker/string/README.md) | 1 / 12 (8.33%) | 2026-07-07 |
-| [**Geometry**](./library-checker/geometry/README.md) | 0 / 9 (0.00%) | 2026-05-15 |
+| [**Geometry**](./library-checker/geometry/README.md) | 0 / 9 (0.00%) | 2026-06-03 |
 | [**Big Integer**](./library-checker/big-integer/README.md) | 0 / 6 (0.00%) | 2026-05-15 |
 | [**Other**](./library-checker/other/README.md) | 1 / 7 (14.29%) | 2026-05-23 |
 
