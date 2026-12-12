@@ -4,7 +4,7 @@
 
 ## 📊 Progress
 
-- **진행도:** 6 / 117 (5.13%)
+- **진행도:** 7 / 117 (5.98%)
 - **마지막 업데이트:** 2026-12-13
 
 ---
@@ -36,7 +36,7 @@
 | 21 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 5](https://acmicpc.net/problem/11408) | - | |
 | 22 | <img src="../../_assets/18.svg" height="16px"> | [XOR](https://acmicpc.net/problem/12844) | - | |
 | 23 | <img src="../../_assets/18.svg" height="16px"> | [다각형 게임](https://acmicpc.net/problem/13034) | - | |
-| 24 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 1](https://acmicpc.net/problem/13537) | https://qoj.ac/problem/18759 | |
+| 24 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 1](https://acmicpc.net/problem/13537) | https://qoj.ac/problem/18759 | [source code](./sequence-and-query-1/main.cpp) |
 | 25 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 3](https://acmicpc.net/problem/13544) | https://qoj.ac/problem/18761 | |
 | 26 | <img src="../../_assets/18.svg" height="16px"> | [주식회사 승범이네](https://acmicpc.net/problem/16404) | - | |
 | 27 | <img src="../../_assets/18.svg" height="16px"> | [핌버](https://acmicpc.net/problem/16877) | - | |

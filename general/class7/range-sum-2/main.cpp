@@ -47,24 +47,27 @@ private:
 	}
 };
 
+auto sol = [](int n, int q, auto v, auto qs) {
+	segtree tree(n);
+	for (int i = 1; i <= n; i++) tree.update(i, i, v[i]);
+	vector ret(0, i64(0));
+	for (auto [op, a, b, c] : qs) {
+		if (op == 1) tree.update(a, b, c);
+		else ret.push_back(tree.query(a, b));
+	}
+	return ret;
+};
+
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	int n, m, k; cin >> n >> m >> k;
-	segtree tree(n);
-	for (int i = 1; i <= n; i++) {
-		i64 x; cin >> x;
-		tree.update(i, i, x);
+	vector v(n + 1, i64(0));
+	vector qs(m + k, tuple(0, 0, 0, i64(0)));
+	for (int i = 1; i <= n; i++) cin >> v[i];
+	for (auto& [op, a, b, c] : qs) {
+		cin >> op >> a >> b;
+		if (op == 1) cin >> c;
 	}
-	for (int i = 0; i < m + k; i++) {
-		int op; cin >> op;
-		if (op == 1) {
-			int l, r; cin >> l >> r;
-			i64 x; cin >> x;
-			tree.update(l, r, x);
-		}
-		else {
-			int l, r; cin >> l >> r;
-			cout << tree.query(l, r) << '\n';
-		}
-	}
+	auto res = sol(n, m + k, v, qs);
+	for (i64 x : res) cout << x << '\n';
 }
