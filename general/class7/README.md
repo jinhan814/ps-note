@@ -4,7 +4,7 @@
 
 ## 📊 Progress
 
-- **진행도:** 1 / 117 (0.85%)
+- **진행도:** 2 / 117 (1.71%)
 - **마지막 업데이트:** 2026-12-12
 
 ---
@@ -13,7 +13,7 @@
 
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
-| 1 | <img src="../../_assets/16.svg" height="16px"> | [쿨한 물건 구매](https://acmicpc.net/problem/1214) | - | |
+| 1 | <img src="../../_assets/16.svg" height="16px"> | [쿨한 물건 구매](https://acmicpc.net/problem/1214) | - | [source code](./cool-item-purchase/main.cpp) |
 | 2 | <img src="../../_assets/16.svg" height="16px"> | [#15164번_제보](https://acmicpc.net/problem/16163) | - | |
 | 3 | <img src="../../_assets/17.svg" height="16px"> | [구간 합 구하기 2](https://acmicpc.net/problem/10999) | - | |
 | 4 | <img src="../../_assets/17.svg" height="16px"> | [열혈강호](https://acmicpc.net/problem/11375) | - | |
