@@ -18,7 +18,7 @@
 | 3 | <img src="../../_assets/17.svg" height="16px"> | [구간 합 구하기 2](https://acmicpc.net/problem/10999) | - | [source code](./range-sum-2/main.cpp) |
 | 4 | <img src="../../_assets/17.svg" height="16px"> | [열혈강호](https://acmicpc.net/problem/11375) | - | |
 | 5 | <img src="../../_assets/17.svg" height="16px"> | [님 게임 2](https://acmicpc.net/problem/11868) | - | |
-| 6 | <img src="../../_assets/17.svg" height="16px"> | [Tree (Middle School)](https://acmicpc.net/problem/13306) | https://qoj.ac/problem/23235 | |
+| 6 | <img src="../../_assets/17.svg" height="16px"> | [Tree](https://acmicpc.net/problem/13306) | https://qoj.ac/problem/23235 | |
 | 7 | <img src="../../_assets/17.svg" height="16px"> | [수열과 쿼리 22](https://acmicpc.net/problem/16978) | https://qoj.ac/problem/18780 | |
 | 8 | <img src="../../_assets/17.svg" height="16px"> | [도시 왕복하기 1](https://acmicpc.net/problem/17412) | - | |
 | 9 | <img src="../../_assets/17.svg" height="16px"> | [내 생각에 A번인 단순 dfs 문제가 이 대회에서 E번이 되어버린 건에 관하여 (Easy)](https://acmicpc.net/problem/18251) | - | |

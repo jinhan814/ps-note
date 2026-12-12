@@ -72,7 +72,7 @@
 | 57 | <img src="../../_assets/24.svg" height="16px"> | [Sequence 2](https://acmicpc.net/problem/13324) | https://qoj.ac/problem/16014 | |
 | 58 | <img src="../../_assets/24.svg" height="16px"> | [Robotic Cow Herd](https://acmicpc.net/problem/14166) | https://qoj.ac/problem/21197 | |
 | 59 | <img src="../../_assets/24.svg" height="16px"> | [Bulldozer](https://acmicpc.net/problem/16783) | https://qoj.ac/problem/112 | |
-| 60 | <img src="../../_assets/24.svg" height="16px"> | [Power Line (powerline)](https://acmicpc.net/problem/17625) | https://qoj.ac/problem/19929 | |
+| 60 | <img src="../../_assets/24.svg" height="16px"> | [Power Line](https://acmicpc.net/problem/17625) | https://qoj.ac/problem/19929 | |
 | 61 | <img src="../../_assets/24.svg" height="16px"> | [Werewolf](https://acmicpc.net/problem/20063) | https://qoj.ac/problem/2744 | |
 | 62 | <img src="../../_assets/26.svg" height="16px"> | [timeismoney](https://acmicpc.net/problem/5257) | https://qoj.ac/problem/290 | |
 | 63 | <img src="../../_assets/26.svg" height="16px"> | [Friend](https://acmicpc.net/problem/10075) | https://qoj.ac/problem/1150 | |

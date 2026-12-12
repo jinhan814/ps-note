@@ -31,7 +31,7 @@
 | 16 | <img src="../../_assets/20.svg" height="16px"> | [Oil](https://acmicpc.net/problem/12771) | https://qoj.ac/problem/4368 | |
 | 17 | <img src="../../_assets/20.svg" height="16px"> | [분단의 슬픔](https://acmicpc.net/problem/13161) | - | |
 | 18 | <img src="../../_assets/20.svg" height="16px"> | [탈옥](https://acmicpc.net/problem/13261) | https://codeforces.com/gym/103536/problem/A | |
-| 19 | <img src="../../_assets/20.svg" height="16px"> | [Tree (High School)](https://acmicpc.net/problem/13309) | https://qoj.ac/problem/23238 | |
+| 19 | <img src="../../_assets/20.svg" height="16px"> | [Tree](https://acmicpc.net/problem/13309) | https://qoj.ac/problem/23238 | |
 | 20 | <img src="../../_assets/20.svg" height="16px"> | [트리와 쿼리 1](https://acmicpc.net/problem/13510) | https://qoj.ac/problem/18804 | |
 | 21 | <img src="../../_assets/20.svg" height="16px"> | [수열과 쿼리 13](https://acmicpc.net/problem/13925) | https://qoj.ac/problem/18771 | |
 | 22 | <img src="../../_assets/20.svg" height="16px"> | [티떱랜드](https://acmicpc.net/problem/14177) | - | |
