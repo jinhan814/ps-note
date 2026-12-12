@@ -63,7 +63,7 @@
 | 50 | <img src="../../_assets/20.svg" height="16px"> | [Popeala](https://acmicpc.net/problem/13191) | https://qoj.ac/problem/5535 | [source code](./popeala/main.cpp) |
 | 51 | <img src="../../_assets/22.svg" height="16px"> | [Skinny Polygon](https://acmicpc.net/problem/13407) | https://qoj.ac/problem/181 | |
 | 52 | <img src="../../_assets/20.svg" height="16px"> | [Windy Path](https://acmicpc.net/problem/13740) | https://codeforces.com/gym/101201 | [source code](./windy-path/main.cpp) |
-| 53 | <img src="../../_assets/22.svg" height="16px"> | [조개 줍기](https://acmicpc.net/problem/14870) | https://qoj.ac/problem/23249 | [source code](./shell-collecting/main.cpp) |
+| 53 | <img src="../../_assets/22.svg" height="16px"> | [조개 줍기](https://acmicpc.net/problem/14870) | https://qoj.ac/problem/23249 | [source code](./collecting-shells/main.cpp) |
 | 54 | <img src="../../_assets/17.svg" height="16px"> | [森林伐採 (Deforestation)](https://acmicpc.net/problem/15478) | https://qoj.ac/problem/23861 | [source code](./deforestation/main.cpp) |
 | 55 | <img src="../../_assets/21.svg" height="16px"> | [Dango Maker](https://acmicpc.net/problem/15555) | https://qoj.ac/problem/3125 | [source code](./dango-maker/main.cpp) |
 | 56 | <img src="../../_assets/20.svg" height="16px"> | [Commuter Pass](https://acmicpc.net/problem/15556) | https://qoj.ac/problem/3126 | [source code](./commuter-pass/main.cpp) |
