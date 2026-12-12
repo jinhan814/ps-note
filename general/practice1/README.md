@@ -16,7 +16,7 @@
 | 3 | <img src="../../_assets/15.svg" height="16px"> | [팰린드롬 인코딩](https://acmicpc.net/problem/1784) | https://archive.topcoder.com/ProblemStatement/pm/6766 | [source code](./palindrome-encoding/main.cpp) |
 | 4 | <img src="../../_assets/18.svg" height="16px"> | [랩싸기](https://acmicpc.net/problem/1804) | https://qoj.ac/problem/22630 | [source code](./lazy-cows/main.cpp) |
 | 5 | <img src="../../_assets/18.svg" height="16px"> | [두 수열](https://acmicpc.net/problem/2192) | https://www.luogu.com.cn/problem/P1846 | [source code](./two-sequences/main.cpp) |
-| 6 | <img src="../../_assets/19.svg" height="16px"> | [트리 만들기](https://acmicpc.net/problem/2255) | - | [source code](./making-tree/main.cpp) |
+| 6 | <img src="../../_assets/19.svg" height="16px"> | [트리 만들기](https://acmicpc.net/problem/2255) | - | [source code](./tree-making/main.cpp) |
 | 7 | <img src="../../_assets/23.svg" height="16px"> | [거울2](https://acmicpc.net/problem/2347) | https://dmoj.ca/problem/btoi01p3 | |
 | 8 | <img src="../../_assets/20.svg" height="16px"> | [신호 장애](https://acmicpc.net/problem/2431) | https://qoj.ac/problem/16241 | [source code](./signal-interference/main.cpp) |
 | 9 | <img src="../../_assets/17.svg" height="16px"> | [초고속철도](https://acmicpc.net/problem/2543) | https://qoj.ac/problem/23509 | [source code](./high-speed-rail/main.cpp) |
@@ -117,7 +117,7 @@
 | 104 | <img src="../../_assets/17.svg" height="16px"> | [헬기 착륙장](https://acmicpc.net/problem/22348) | https://qoj.ac/problem/19946 | [source code](./helipad/main.cpp) |
 | 105 | <img src="../../_assets/19.svg" height="16px"> | [돌 가져가기](https://acmicpc.net/problem/22354) | https://qoj.ac/problem/18488 | |
 | 106 | <img src="../../_assets/23.svg" height="16px"> | [Rabbit Jumping](https://acmicpc.net/problem/22593) | https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2384 | |
-| 107 | <img src="../../_assets/18.svg" height="16px"> | [나의 라임 오렌지 나무](https://acmicpc.net/problem/22900) | - | [source code](./my-orange-tree/main.cpp) |
+| 107 | <img src="../../_assets/18.svg" height="16px"> | [나의 라임 오렌지 나무](https://acmicpc.net/problem/22900) | - | [source code](./my-lime-orange-tree/main.cpp) |
 | 108 | <img src="../../_assets/20.svg" height="16px"> | [Hidden Pancakes](https://acmicpc.net/problem/22911) | https://qoj.ac/problem/12460 | [source code](./hidden-pancakes/main.cpp) |
 | 109 | <img src="../../_assets/17.svg" height="16px"> | [달팽이는 그늘에서 쉬고 싶다](https://acmicpc.net/problem/22977) | - | [source code](./snail-wants-to-rest/main.cpp) |
 | 110 | <img src="../../_assets/19.svg" height="16px"> | [Secret Sequence](https://acmicpc.net/problem/23072) | https://scc21.kattis.com/contests/scc21/problems/secretsequence | [source code](./secret-sequence/main.cpp) |

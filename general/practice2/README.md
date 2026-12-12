@@ -150,7 +150,7 @@
 | 137 | <img src="../../_assets/18.svg" height="16px"> | [Merge Not Sort](https://acmicpc.net/problem/32080) | https://qoj.ac/problem/10562 | |
 | 138 | <img src="../../_assets/19.svg" height="16px"> | [Twin Friends](https://acmicpc.net/problem/32083) | https://qoj.ac/problem/10565 | |
 | 139 | <img src="../../_assets/18.svg" height="16px"> | [n, 3n, 5n](https://acmicpc.net/problem/32162) | - | |
-| 140 | <img src="../../_assets/16.svg" height="16px"> | [선분의 합집합](https://acmicpc.net/problem/32210) | - | [source code](./union-of-segment/main.cpp) |
+| 140 | <img src="../../_assets/16.svg" height="16px"> | [선분의 합집합](https://acmicpc.net/problem/32210) | - | [source code](./union-of-segments/main.cpp) |
 | 141 | <img src="../../_assets/17.svg" height="16px"> | [아이보리와 함께 푸는 스도쿠](https://acmicpc.net/problem/32211) | - | [source code](./ibory-sudoku/main.cpp) |
 | 142 | <img src="../../_assets/19.svg" height="16px"> | [가중치 복사 버그](https://acmicpc.net/problem/32252) | - | |
 | 143 | <img src="../../_assets/22.svg" height="16px"> | [보물 찾기 게임](https://acmicpc.net/problem/32275) | - | |
@@ -173,7 +173,7 @@
 | 160 | <img src="../../_assets/24.svg" height="16px"> | [합의 수열](https://acmicpc.net/problem/33484) | - | |
 | 161 | <img src="../../_assets/22.svg" height="16px"> | [장비 강화하기](https://acmicpc.net/problem/33521) | - | |
 | 162 | <img src="../../_assets/19.svg" height="16px"> | [완전 그래프와 쿼리](https://acmicpc.net/problem/33522) | - | |
-| 163 | <img src="../../_assets/17.svg" height="16px"> | [치터 잡기](https://acmicpc.net/problem/33617) | - | [source code](./cheater-finding/main.cpp) |
+| 163 | <img src="../../_assets/17.svg" height="16px"> | [치터 잡기](https://acmicpc.net/problem/33617) | - | [source code](./catch-the-cheater/main.cpp) |
 | 164 | <img src="../../_assets/21.svg" height="16px"> | [Walkable Strings](https://acmicpc.net/problem/33792) | https://qoj.ac/problem/11765 | |
 | 165 | <img src="../../_assets/23.svg" height="16px"> | [Sheriruth](https://acmicpc.net/problem/33806) | https://qoj.ac/problem/18525 | |
 | 166 | <img src="../../_assets/22.svg" height="16px"> | [시장조성하기](https://acmicpc.net/problem/34057) | https://qoj.ac/problem/17970 | |

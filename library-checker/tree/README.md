@@ -11,7 +11,7 @@
 
 | No. | Title | Problem Link | Source Code |
 | :---: | :--- | :--- | :---: |
-| 1 | Tree Diameter | https://judge.yosupo.jp/problem/tree_diameter | [source code](./tree-diameter/main.cpp) |
+| 1 | Tree Diameter | https://judge.yosupo.jp/problem/tree_diameter | [source code](./tree_diameter/main.cpp) |
 | 2 | Lowest Common Ancestor | https://judge.yosupo.jp/problem/lca | [source code](./lca/main.cpp) |
 | 3 | Jump on Tree | https://judge.yosupo.jp/problem/jump_on_tree | [source code](./jump_on_tree/main.cpp) |
 | 4 | Frequency Table of Tree Distance | https://judge.yosupo.jp/problem/frequency_table_of_tree_distance | |
