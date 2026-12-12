@@ -24,7 +24,7 @@
 | 9 | <img src="../../_assets/19.svg" height="16px"> | [Jump](https://acmicpc.net/problem/17613) | https://qoj.ac/problem/23277 | [source code](./jump/main.cpp) |
 | 10 | <img src="../../_assets/20.svg" height="16px"> | [크루스칼의 공](https://acmicpc.net/problem/1396) | - | |
 | 11 | <img src="../../_assets/20.svg" height="16px"> | [Beetle](https://acmicpc.net/problem/2419) | https://qoj.ac/problem/16239 | |
-| 12 | <img src="../../_assets/20.svg" height="16px"> | [Factoring Large Numbers](https://acmicpc.net/problem/4149) | https://judge.yosupo.jp/problem/factorize | [source code](./factorization/main.cpp) |
+| 12 | <img src="../../_assets/20.svg" height="16px"> | [Factoring Large Numbers](https://acmicpc.net/problem/4149) | https://judge.yosupo.jp/problem/factorize | [source code](./factoring-large-numbers/main.cpp) |
 | 13 | <img src="../../_assets/20.svg" height="16px"> | [問題 ４](https://acmicpc.net/problem/5615) | https://qoj.ac/problem/23749 | |
 | 14 | <img src="../../_assets/20.svg" height="16px"> | [Golf Bot](https://acmicpc.net/problem/10531) | https://qoj.ac/problem/4503 | |
 | 15 | <img src="../../_assets/20.svg" height="16px"> | [김치](https://acmicpc.net/problem/11001) | - | |

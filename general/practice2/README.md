@@ -154,7 +154,7 @@
 | 141 | <img src="../../_assets/17.svg" height="16px"> | [아이보리와 함께 푸는 스도쿠](https://acmicpc.net/problem/32211) | - | [source code](./ibory-sudoku/main.cpp) |
 | 142 | <img src="../../_assets/19.svg" height="16px"> | [가중치 복사 버그](https://acmicpc.net/problem/32252) | - | |
 | 143 | <img src="../../_assets/22.svg" height="16px"> | [보물 찾기 게임](https://acmicpc.net/problem/32275) | - | |
-| 144 | <img src="../../_assets/15.svg" height="16px"> | [용감한 용사 수호](https://acmicpc.net/problem/32410) | - | [source code](./brave-suho/main.cpp) |
+| 144 | <img src="../../_assets/15.svg" height="16px"> | [용감한 용사 수호](https://acmicpc.net/problem/32410) | - | [source code](./brave-hero-suho/main.cpp) |
 | 145 | <img src="../../_assets/20.svg" height="16px"> | [Zbunjenost](https://acmicpc.net/problem/32536) | https://qoj.ac/problem/11423 | |
 | 146 | <img src="../../_assets/22.svg" height="16px"> | [Levelling Locks](https://acmicpc.net/problem/32606) | https://qoj.ac/problem/14878 | |
 | 147 | <img src="../../_assets/16.svg" height="16px"> | [팀 구성](https://acmicpc.net/problem/32691) | - | |

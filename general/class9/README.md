@@ -41,7 +41,7 @@
 | 26 | <img src="../../_assets/22.svg" height="16px"> | [Rounding](https://acmicpc.net/problem/13569) | - | |
 | 27 | <img src="../../_assets/22.svg" height="16px"> | [Money for Nothing](https://acmicpc.net/problem/14636) | https://qoj.ac/problem/2770 | |
 | 28 | <img src="../../_assets/22.svg" height="16px"> | [Cooking Courses](https://acmicpc.net/problem/14869) | https://qoj.ac/problem/23248 | |
-| 29 | <img src="../../_assets/22.svg" height="16px"> | [Collecting Shells](https://acmicpc.net/problem/14870) | https://qoj.ac/problem/23249 | [source code](./shell-collecting/main.cpp) |
+| 29 | <img src="../../_assets/22.svg" height="16px"> | [Collecting Shells](https://acmicpc.net/problem/14870) | https://qoj.ac/problem/23249 | [source code](./collecting-shells/main.cpp) |
 | 30 | <img src="../../_assets/22.svg" height="16px"> | [Touch The Sky](https://acmicpc.net/problem/15773) | https://qoj.ac/problem/17686 | |
 | 31 | <img src="../../_assets/22.svg" height="16px"> | [Harmonious Matrix](https://acmicpc.net/problem/15977) | https://qoj.ac/problem/23258 | |
 | 32 | <img src="../../_assets/22.svg" height="16px"> | [나는 행복합니다](https://acmicpc.net/problem/16124) | - | |

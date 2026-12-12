@@ -100,7 +100,7 @@
 | 87 | <img src="../../_assets/19.svg" height="16px"> | [Exercise](https://acmicpc.net/problem/18876) | https://qoj.ac/problem/1996 | [source code](./exercise/main.cpp) |
 | 88 | <img src="../../_assets/20.svg" height="16px"> | [Balanced Sequence](https://acmicpc.net/problem/18978) | https://qoj.ac/problem/236 | [source code](./balanced-sequence/main.cpp) |
 | 89 | <img src="../../_assets/24.svg" height="16px"> | [Compressed Spanning Subtrees](https://acmicpc.net/problem/19331) | https://qoj.ac/problem/11743 | |
-| 90 | <img src="../../_assets/20.svg" height="16px"> | [소가 길을 건너간 이유 2020](https://acmicpc.net/problem/19545) | - | [source code](./cow-cross-road-2020/main.cpp) |
+| 90 | <img src="../../_assets/20.svg" height="16px"> | [소가 길을 건너간 이유 2020](https://acmicpc.net/problem/19545) | - | [source code](./cow-crossing-road-2020/main.cpp) |
 | 91 | <img src="../../_assets/24.svg" height="16px"> | [Ancient Books](https://acmicpc.net/problem/20081) | https://qoj.ac/problem/2761 | |
 | 92 | <img src="../../_assets/22.svg" height="16px"> | [Martian DNA](https://acmicpc.net/problem/20084) | - | |
 | 93 | <img src="../../_assets/21.svg" height="16px"> | [Cup of Jamshid](https://acmicpc.net/problem/20092) | https://oj.uz/problem/view/IOI17_cup | [source code](./cup-of-jamshid/main.cpp) |
@@ -126,7 +126,7 @@
 | 113 | <img src="../../_assets/18.svg" height="16px"> | [Vertex Merge Game](https://acmicpc.net/problem/23736) | - | [source code](./vertex-merge-game/main.cpp) |
 | 114 | <img src="../../_assets/20.svg" height="16px"> | [Leader-based Team Distribution](https://acmicpc.net/problem/23750) | - | |
 | 115 | <img src="../../_assets/18.svg" height="16px"> | [카드컨트롤 (Hard)](https://acmicpc.net/problem/23755) | - | [source code](./card-control-hard/main.cpp) |
-| 116 | <img src="../../_assets/20.svg" height="16px"> | [괄호 문자열 이동하기](https://acmicpc.net/problem/23763) | - | [source code](./moving-brackets/main.cpp) |
+| 116 | <img src="../../_assets/20.svg" height="16px"> | [괄호 문자열 이동하기](https://acmicpc.net/problem/23763) | - | [source code](./moving-bracket-string/main.cpp) |
 | 117 | <img src="../../_assets/20.svg" height="16px"> | [Paired Up](https://acmicpc.net/problem/23872) | https://qoj.ac/problem/2152 | [source code](./paired-up/main.cpp) |
 | 118 | <img src="../../_assets/18.svg" height="16px"> | [Energy Stones](https://acmicpc.net/problem/23933) | https://qoj.ac/problem/24704 | |
 | 119 | <img src="../../_assets/23.svg" height="16px"> | [XCopy](https://acmicpc.net/problem/24068) | https://qoj.ac/problem/8098 | |
@@ -168,7 +168,7 @@
 | 155 | <img src="../../_assets/20.svg" height="16px"> | [제곱수 덱 2](https://acmicpc.net/problem/27877) | - | [source code](./square-deck-2/main.cpp) |
 | 156 | <img src="../../_assets/17.svg" height="16px"> | [특별한 숙제 순서 바꾸기](https://acmicpc.net/problem/27894) | - | [source code](./homework-order/main.cpp) |
 | 157 | <img src="../../_assets/18.svg" height="16px"> | [조별 수업](https://acmicpc.net/problem/28243) | - | [source code](./group-study/main.cpp) |
-| 158 | <img src="../../_assets/17.svg" height="16px"> | [재우의 카드깡](https://acmicpc.net/problem/28693) | - | [source code](./jaewoo-cards/main.cpp) |
+| 158 | <img src="../../_assets/17.svg" height="16px"> | [재우의 카드깡](https://acmicpc.net/problem/28693) | - | [source code](./jaewoo-card-gacha/main.cpp) |
 | 159 | <img src="../../_assets/19.svg" height="16px"> | [보물 상자](https://acmicpc.net/problem/30109) | - | |
 | 160 | <img src="../../_assets/22.svg" height="16px"> | [Introversion](https://acmicpc.net/problem/30327) | https://qoj.ac/problem/15189 | [source code](./introversion/main.cpp) |
 | 161 | <img src="../../_assets/18.svg" height="16px"> | [Server Overload](https://acmicpc.net/problem/30452) | https://qoj.ac/problem/25819 | [source code](./server-overload/main.cpp) |
