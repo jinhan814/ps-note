@@ -6,14 +6,14 @@ auto sol = [](int n, int m, auto a, auto b) {
 	for (int i = 0; i < n; i++) {
 		p[i + 1] = p[i] + a[i];
 	}
-    vector acc(1 << m, 0);
-    for (int mask = 0; mask < 1 << m; mask++) {
-        for (int i = 0; i < m; i++) {
-            if (~mask >> i & 1) continue;
-            acc[mask] += b[i];
-        }
-    }
-    vector dp(1 << m, 0);
+	vector acc(1 << m, 0);
+	for (int mask = 0; mask < 1 << m; mask++) {
+		for (int i = 0; i < m; i++) {
+			if (~mask >> i & 1) continue;
+			acc[mask] += b[i];
+		}
+	}
+	vector dp(1 << m, 0);
 	for (int mask = 1; mask < 1 << m; mask++) {
 		for (int i = 0; i < m; i++) {
 			if (~mask >> i & 1) continue;

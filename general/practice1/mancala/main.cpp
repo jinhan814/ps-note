@@ -19,7 +19,7 @@ int main() {
 	int tc; cin >> tc;
 	while (tc--) {
 		int x, n; cin >> x >> n;
-        assert(n <= 2000);
+		assert(n <= 2000);
 		auto res = sol(n);
 		cout << x << ' ' << res.size() << '\n';
 		for (int i = 0; i < res.size(); i += 10) {
