@@ -21,16 +21,22 @@ auto bipartite_matching(auto adj) {
 	return res;
 };
 
+auto sol = [](int n, int m, auto v) {
+	vector adj(n + m + 1, vector(0, 0));
+	for (int i = 1; i <= n; i++) {
+		for (int j : v[i]) adj[i].push_back(n + j);
+	}
+	return bipartite_matching(adj);
+};
+
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	int n, m; cin >> n >> m;
-	vector adj(n + m + 1, vector(0, 0));
+	vector v(n + 1, vector(0, 0));
 	for (int i = 1; i <= n; i++) {
 		int k; cin >> k;
-		while (k--) {
-			int x; cin >> x;
-			adj[i].push_back(n + x);
-		}
+		v[i].resize(k);
+		for (int& x : v[i]) cin >> x;
 	}
-	cout << bipartite_matching(adj) << '\n';
+	cout << sol(n, m, v) << '\n';
 }
