@@ -9,7 +9,7 @@
 
 ---
 
-### 📌 Main Problems
+**📌 Main Problems**
 
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
@@ -72,7 +72,7 @@
 
 ---
 
-### 🏷️ Additional Problems
+**🏷️ Additional Problems**
 
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
