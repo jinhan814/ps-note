@@ -13,7 +13,7 @@
 
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
-| 1 | <img src="../../_assets/17.svg" height="16px"> | [트리와 경로의 길이](https://acmicpc.net/problem/12928) | http://topcoder.bgcoder.com/print.php?id=4455 | |
+| 1 | <img src="../../_assets/17.svg" height="16px"> | [트리와 경로의 길이](https://acmicpc.net/problem/12928) | https://archive.topcoder.com/ProblemStatement/pm/14092 | |
 | 2 | <img src="../../_assets/18.svg" height="16px"> | [Red/Blue Spanning Tree](https://acmicpc.net/problem/4792) | https://open.kattis.com/problems/redbluetree | |
 | 3 | <img src="../../_assets/18.svg" height="16px"> | [달리기](https://acmicpc.net/problem/12963) | https://qoj.ac/problem/23155 | |
 | 4 | <img src="../../_assets/18.svg" height="16px"> | [Sky Tax](https://acmicpc.net/problem/13896) | https://codeforces.com/gym/101161/problem/I | |
@@ -41,7 +41,7 @@
 | 26 | <img src="../../_assets/20.svg" height="16px"> | [르모앙의 추측](https://acmicpc.net/problem/17134) | - | |
 | 27 | <img src="../../_assets/20.svg" height="16px"> | [Needle](https://acmicpc.net/problem/20176) | https://qoj.ac/problem/2529 | |
 | 28 | <img src="../../_assets/20.svg" height="16px"> | [Bon Split (Hard)](https://acmicpc.net/problem/31397) | - | |
-| 29 | <img src="../../_assets/21.svg" height="16px"> | [이동](https://acmicpc.net/problem/1067) | http://topcoder.bgcoder.com/print.php?id=2417 | |
+| 29 | <img src="../../_assets/21.svg" height="16px"> | [이동](https://acmicpc.net/problem/1067) | https://archive.topcoder.com/ProblemStatement/pm/10336 | |
 | 30 | <img src="../../_assets/21.svg" height="16px"> | [OTOCI](https://acmicpc.net/problem/2927) | https://qoj.ac/problem/18854 | |
 | 31 | <img src="../../_assets/21.svg" height="16px"> | [Wall](https://acmicpc.net/problem/10070) | https://qoj.ac/problem/1147 | |
 | 32 | <img src="../../_assets/21.svg" height="16px"> | [Gold Mine](https://acmicpc.net/problem/10167) | https://qoj.ac/problem/23200 | [source code](./gold-mine/main.cpp) |
