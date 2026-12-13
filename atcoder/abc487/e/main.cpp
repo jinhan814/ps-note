@@ -24,9 +24,8 @@ constexpr int pow(int x, i64 n) {
 
 auto sol = [](int a, int b, i64 k) {
 	auto f = [&](int m) {
-		vector c(m, false);
-		int ret = 0;
-		for (int p = 10 % m; !c[p]; p = 10 * p % m) c[p] = true, ret++;
+		int ret = 0, p = 1;
+		do ret++, p = 10 * p % m; while (p != 1);
 		return ret;
 	};
 	if (gcd(10, a) != 1) return -1;
@@ -34,10 +33,7 @@ auto sol = [](int a, int b, i64 k) {
 	int v1 = f(a);
 	int v2 = f(b);
 	if (v1 % v2 == 0) return -1;
-	int g = gcd(v1, v2);
-	i64 q = (k - 1) / (v2 / g - 1);
-	i64 r = k - q * (v2 / g - 1);
-	return sub(pow(10, v1 * (q * (v2 / g) + r)), 1);
+	return sub(pow(10, v1 * (k + (k - 1) / (v2 / gcd(v1, v2) - 1))), 1);
 };
 
 int main() {
