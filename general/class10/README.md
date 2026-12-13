@@ -52,7 +52,7 @@
 | 37 | <img src="../../_assets/24.svg" height="16px"> | [Salty Fish](https://acmicpc.net/problem/18586) | https://qoj.ac/problem/7578 | |
 | 38 | <img src="../../_assets/24.svg" height="16px"> | [Treatment Project](https://acmicpc.net/problem/18855) | https://qoj.ac/problem/3563 | |
 | 39 | <img src="../../_assets/24.svg" height="16px"> | [blobpopcorn](https://acmicpc.net/problem/24506) | - | |
-| 40 | <img src="../../_assets/25.svg" height="16px"> | [Number (Hard)](https://acmicpc.net/problem/1659) | https://jungol.co.kr/problem/11419 | |
+| 40 | <img src="../../_assets/25.svg" height="16px"> | [수 (Hard)](https://acmicpc.net/problem/1659) | https://jungol.co.kr/problem/11419 | |
 | 41 | <img src="../../_assets/25.svg" height="16px"> | [Jungle Outpost](https://acmicpc.net/problem/3527) | https://jungol.co.kr/problem/12565 | |
 | 42 | <img src="../../_assets/25.svg" height="16px"> | [Fireworks](https://acmicpc.net/problem/12736) | https://qoj.ac/problem/3 | |
 | 43 | <img src="../../_assets/25.svg" height="16px"> | [트리와 쿼리 11](https://acmicpc.net/problem/13539) | https://qoj.ac/problem/18814 | |
@@ -97,13 +97,13 @@
 | 11 | <img src="../../_assets/25.svg" height="16px"> | [Asteroids](https://acmicpc.net/problem/10785) | https://qoj.ac/problem/4677 | |
 | 12 | <img src="../../_assets/25.svg" height="16px"> | [아티스트](https://acmicpc.net/problem/15310) | - | |
 | 13 | <img src="../../_assets/25.svg" height="16px"> | [Knocked Ink](https://acmicpc.net/problem/17804) | https://qoj.ac/problem/1761 | |
-| 14 | <img src="../../_assets/25.svg" height="16px"> | [Determinant](https://acmicpc.net/problem/19562) | https://qoj.ac/problem/1360 | |
+| 14 | <img src="../../_assets/25.svg" height="16px"> | [Matrix and Queries](https://acmicpc.net/problem/19562) | https://qoj.ac/problem/1360 | |
 | 15 | <img src="../../_assets/25.svg" height="16px"> | [지수 · 로그와 테일러 다항식(Large)](https://acmicpc.net/problem/26037) | - | |
 | 16 | <img src="../../_assets/26.svg" height="16px"> | [Gem Island](https://acmicpc.net/problem/15692) | https://qoj.ac/problem/2430 | |
 | 17 | <img src="../../_assets/26.svg" height="16px"> | [Panda Preserve](https://acmicpc.net/problem/15695) | https://qoj.ac/problem/2433 | |
 | 18 | <img src="../../_assets/26.svg" height="16px"> | [Channel](https://acmicpc.net/problem/17426) | https://qoj.ac/problem/13134 | |
 | 19 | <img src="../../_assets/26.svg" height="16px"> | [Sightseeing in Kyoto](https://acmicpc.net/problem/24943) | https://qoj.ac/problem/3502 | |
-| 20 | <img src="../../_assets/26.svg" height="16px"> | [Good Luck at Army, Hanul](https://acmicpc.net/problem/31548) | - | |
+| 20 | <img src="../../_assets/26.svg" height="16px"> | [하늘아 군대 잘 가고](https://acmicpc.net/problem/31548) | - | |
 | 21 | <img src="../../_assets/27.svg" height="16px"> | [N! mod P (3)](https://acmicpc.net/problem/17468) | - | |
 | 22 | <img src="../../_assets/27.svg" height="16px"> | [LCS 7](https://acmicpc.net/problem/18440) | - | |
 | 23 | <img src="../../_assets/27.svg" height="16px"> | [Sky Walking](https://acmicpc.net/problem/19928) | https://qoj.ac/problem/2675 | |
