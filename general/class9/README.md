@@ -14,7 +14,7 @@
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
 | 1 | <img src="../../_assets/21.svg" height="16px"> | [Non-boring sequences](https://acmicpc.net/problem/3408) | https://qoj.ac/problem/15909 | |
-| 2 | <img src="../../_assets/21.svg" height="16px"> | [JOI 国のお祭り事情 (Festivals in JOI Kingdom)](https://acmicpc.net/problem/5542) | https://qoj.ac/problem/23821 | |
+| 2 | <img src="../../_assets/21.svg" height="16px"> | [JOI 국가의 행사](https://acmicpc.net/problem/5542) | https://qoj.ac/problem/23821 | |
 | 3 | <img src="../../_assets/21.svg" height="16px"> | [Cloakroom](https://acmicpc.net/problem/8227) | https://qoj.ac/problem/13302 | [source code](./cloakroom/main.cpp) |
 | 4 | <img src="../../_assets/21.svg" height="16px"> | [Highest Tower](https://acmicpc.net/problem/13361) | https://qoj.ac/problem/4766 | |
 | 5 | <img src="../../_assets/21.svg" height="16px"> | [산만한 고양이](https://acmicpc.net/problem/14866) | https://qoj.ac/problem/23245 | |
