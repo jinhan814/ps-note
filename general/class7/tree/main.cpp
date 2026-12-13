@@ -6,16 +6,10 @@ struct union_find {
 	int find(int x) {
 		return p[x] < 0 ? x : p[x] = find(p[x]);
 	}
-	int cnt(int x) {
-		return -p[find(x)];
-	}
-	bool merge(int a, int b) {
+	void merge(int a, int b) {
 		a = find(a);
 		b = find(b);
-		if (a == b) return false;
-		p[a] += p[b];
-		p[b] = a;
-		return true;
+		if (a != b) p[b] = a;
 	}
 private:
 	vector<int> p;
