@@ -1,6 +1,6 @@
-# 🏆 Atcoder Beginner Contest 454
+# 🏆 AtCoder Beginner Contest 454
 
-[Atcoder Beginner Contest 454](https://atcoder.jp/contests/abc454) 문제 풀이 및 진행 현황
+[AtCoder Beginner Contest 454](https://atcoder.jp/contests/abc454) 문제 풀이 및 진행 현황
 
 ## 📊 Progress
 

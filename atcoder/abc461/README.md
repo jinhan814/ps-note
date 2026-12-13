@@ -1,6 +1,6 @@
-# 🏆 Atcoder Beginner Contest 461
+# 🏆 AtCoder Beginner Contest 461
 
-[Atcoder Beginner Contest 461](https://atcoder.jp/contests/abc461) 문제 풀이 및 진행 현황
+[AtCoder Beginner Contest 461](https://atcoder.jp/contests/abc461) 문제 풀이 및 진행 현황
 
 ## 📊 Progress
 

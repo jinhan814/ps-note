@@ -20,11 +20,11 @@ auto bipartite_matching = [](auto adj) {
 };
 
 auto sol = [](int n, auto v) {
-	sort(v.begin() + 1, v.end());
 	auto f = [](int n) {
 		for (int i = 2; i * i <= n; i++) if (n % i == 0) return 0;
 		return 1;
 	};
+	sort(v.begin() + 1, v.end());
 	vector ret(0, 0);
 	for (int i = 1; i < n; i++) {
 		if (f(v[0] + v[i]) == 0) continue;

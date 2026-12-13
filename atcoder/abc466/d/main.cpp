@@ -15,6 +15,7 @@ auto sol = [](int n, int m, auto v) {
 };
 
 int main() {
+	cin.tie(0)->sync_with_stdio(0);
 	int n, m; cin >> n >> m;
 	vector v(m, array{ 0, 0 });
 	for (auto& [a, b] : v) cin >> a >> b;
