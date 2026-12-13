@@ -5,7 +5,7 @@
 ## 📊 Progress
 
 - **진행도:** 1 / 92 (1.09%)
-- **마지막 업데이트:** 2026-12-12
+- **마지막 업데이트:** 2026-12-13
 
 ---
 
@@ -53,7 +53,7 @@
 | 38 | <img src="../../_assets/24.svg" height="16px"> | [Treatment Project](https://acmicpc.net/problem/18855) | https://qoj.ac/problem/3563 | |
 | 39 | <img src="../../_assets/24.svg" height="16px"> | [blobpopcorn](https://acmicpc.net/problem/24506) | - | |
 | 40 | <img src="../../_assets/25.svg" height="16px"> | [Number (Hard)](https://acmicpc.net/problem/1659) | - | |
-| 41 | <img src="../../_assets/25.svg" height="16px"> | [Jungle Outpost](https://acmicpc.net/problem/3527) | https://codeforces.com/gym/101309 | |
+| 41 | <img src="../../_assets/25.svg" height="16px"> | [Jungle Outpost](https://acmicpc.net/problem/3527) | https://codeforces.com/gym/101309/problem/J | |
 | 42 | <img src="../../_assets/25.svg" height="16px"> | [Fireworks](https://acmicpc.net/problem/12736) | https://qoj.ac/problem/3 | |
 | 43 | <img src="../../_assets/25.svg" height="16px"> | [트리와 쿼리 11](https://acmicpc.net/problem/13539) | https://qoj.ac/problem/18814 | |
 | 44 | <img src="../../_assets/25.svg" height="16px"> | [5차원 구사과 초콜릿](https://acmicpc.net/problem/13727) | - | |

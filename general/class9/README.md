@@ -5,7 +5,7 @@
 ## 📊 Progress
 
 - **진행도:** 13 / 95 (13.68%)
-- **마지막 업데이트:** 2026-12-12
+- **마지막 업데이트:** 2026-12-13
 
 ---
 
@@ -27,7 +27,7 @@
 | 12 | <img src="../../_assets/21.svg" height="16px"> | [Hula's Cardgame](https://acmicpc.net/problem/31888) | - | |
 | 13 | <img src="../../_assets/22.svg" height="16px"> | [백업](https://acmicpc.net/problem/1150) | https://qoj.ac/problem/13198 | |
 | 14 | <img src="../../_assets/22.svg" height="16px"> | [Piece it together](https://acmicpc.net/problem/3654) | https://qoj.ac/problem/4773 | |
-| 15 | <img src="../../_assets/22.svg" height="16px"> | [Labyrinth of the Minotaur](https://acmicpc.net/problem/4001) | https://codeforces.com/gym/100134 | |
+| 15 | <img src="../../_assets/22.svg" height="16px"> | [Labyrinth of the Minotaur](https://acmicpc.net/problem/4001) | https://codeforces.com/gym/100134/problem/L | |
 | 16 | <img src="../../_assets/22.svg" height="16px"> | [컨벤션 센터](https://acmicpc.net/problem/4012) | https://qoj.ac/problem/1199 | [source code](./convention-centre/main.cpp) |
 | 17 | <img src="../../_assets/22.svg" height="16px"> | [Conspiracy](https://acmicpc.net/problem/8202) | https://qoj.ac/problem/9508 | [source code](./conspiracy/main.cpp) |
 | 18 | <img src="../../_assets/22.svg" height="16px"> | [Pirate Chest](https://acmicpc.net/problem/8885) | https://qoj.ac/problem/8860 | [source code](./pirate-chest/main.cpp) |
@@ -67,7 +67,7 @@
 | 52 | <img src="../../_assets/23.svg" height="16px"> | [히스토그램에서 가장 큰 직사각형과 쿼리](https://acmicpc.net/problem/16977) | https://codeforces.com/contest/484/problem/E | |
 | 53 | <img src="../../_assets/23.svg" height="16px"> | [최단경로와 쿼리](https://acmicpc.net/problem/18253) | - | |
 | 54 | <img src="../../_assets/23.svg" height="16px"> | [Silly Lock](https://acmicpc.net/problem/28329) | https://qoj.ac/problem/19963 | |
-| 55 | <img src="../../_assets/24.svg" height="16px"> | [Hard Life](https://acmicpc.net/problem/3611) | https://codeforces.com/gym/100287 | |
+| 55 | <img src="../../_assets/24.svg" height="16px"> | [Hard Life](https://acmicpc.net/problem/3611) | https://codeforces.com/gym/100287/problem/H | |
 | 56 | <img src="../../_assets/24.svg" height="16px"> | [Holiday](https://acmicpc.net/problem/10076) | https://qoj.ac/problem/1151 | |
 | 57 | <img src="../../_assets/24.svg" height="16px"> | [Sequence 2](https://acmicpc.net/problem/13324) | https://qoj.ac/problem/16014 | |
 | 58 | <img src="../../_assets/24.svg" height="16px"> | [Robotic Cow Herd](https://acmicpc.net/problem/14166) | https://qoj.ac/problem/21197 | |

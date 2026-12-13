@@ -5,7 +5,7 @@
 ## 📊 Progress
 
 - **진행도:** 6 / 111 (5.41%)
-- **마지막 업데이트:** 2026-12-12
+- **마지막 업데이트:** 2026-12-13
 
 ---
 
@@ -16,7 +16,7 @@
 | 1 | <img src="../../_assets/17.svg" height="16px"> | [트리와 경로의 길이](https://acmicpc.net/problem/12928) | - | |
 | 2 | <img src="../../_assets/18.svg" height="16px"> | [Red/Blue Spanning Tree](https://acmicpc.net/problem/4792) | https://open.kattis.com/problems/redbluetree | |
 | 3 | <img src="../../_assets/18.svg" height="16px"> | [달리기](https://acmicpc.net/problem/12963) | https://qoj.ac/problem/23155 | |
-| 4 | <img src="../../_assets/18.svg" height="16px"> | [Sky Tax](https://acmicpc.net/problem/13896) | https://codeforces.com/gym/101161/attachments | |
+| 4 | <img src="../../_assets/18.svg" height="16px"> | [Sky Tax](https://acmicpc.net/problem/13896) | https://codeforces.com/gym/101161/problem/I | |
 | 5 | <img src="../../_assets/19.svg" height="16px"> | [빌라봉](https://acmicpc.net/problem/8872) | https://qoj.ac/problem/1152 | [source code](./billabong/main.cpp) |
 | 6 | <img src="../../_assets/19.svg" height="16px"> | [문자열 집합 판별](https://acmicpc.net/problem/9250) | - | |
 | 7 | <img src="../../_assets/19.svg" height="16px"> | [파일 합치기 2](https://acmicpc.net/problem/13974) | - | |
@@ -34,7 +34,7 @@
 | 19 | <img src="../../_assets/20.svg" height="16px"> | [Tree](https://acmicpc.net/problem/13309) | https://qoj.ac/problem/23238 | |
 | 20 | <img src="../../_assets/20.svg" height="16px"> | [트리와 쿼리 1](https://acmicpc.net/problem/13510) | https://qoj.ac/problem/18804 | |
 | 21 | <img src="../../_assets/20.svg" height="16px"> | [수열과 쿼리 13](https://acmicpc.net/problem/13925) | https://qoj.ac/problem/18771 | |
-| 22 | <img src="../../_assets/20.svg" height="16px"> | [티떱랜드](https://acmicpc.net/problem/14177) | - | |
+| 22 | <img src="../../_assets/20.svg" height="16px"> | [티떱랜드](https://acmicpc.net/problem/14177) | https://codeforces.com/contest/321/problem/E | |
 | 23 | <img src="../../_assets/20.svg" height="16px"> | [큰 수 곱셈 (2)](https://acmicpc.net/problem/15576) | - | |
 | 24 | <img src="../../_assets/20.svg" height="16px"> | [Boomerangs](https://acmicpc.net/problem/16583) | https://qoj.ac/problem/13163 | |
 | 25 | <img src="../../_assets/20.svg" height="16px"> | [연속합과 쿼리](https://acmicpc.net/problem/16993) | - | |
@@ -87,7 +87,7 @@
 | 9 | <img src="../../_assets/20.svg" height="16px"> | [구간 합 최대? 2](https://acmicpc.net/problem/15561) | - | |
 | 10 | <img src="../../_assets/20.svg" height="16px"> | [전깃줄 연결](https://acmicpc.net/problem/25492) | - | |
 | 11 | <img src="../../_assets/21.svg" height="16px"> | [스타 대결](https://acmicpc.net/problem/1031) | - | |
-| 12 | <img src="../../_assets/21.svg" height="16px"> | [Just A Few More Triangles!](https://acmicpc.net/problem/5051) | - | |
+| 12 | <img src="../../_assets/21.svg" height="16px"> | [Just A Few More Triangles!](https://acmicpc.net/problem/5051) | https://codeforces.com/gym/100494/problem/J | |
 | 13 | <img src="../../_assets/21.svg" height="16px"> | [Key](https://acmicpc.net/problem/7501) | - | |
 | 14 | <img src="../../_assets/21.svg" height="16px"> | [Tile Cutting](https://acmicpc.net/problem/10793) | https://qoj.ac/problem/4685 | |
 | 15 | <img src="../../_assets/21.svg" height="16px"> | [Horses](https://acmicpc.net/problem/10922) | https://qoj.ac/problem/2788 | |
@@ -104,7 +104,7 @@
 | 26 | <img src="../../_assets/22.svg" height="16px"> | [Machine Works](https://acmicpc.net/problem/4220) | https://qoj.ac/problem/10468 | |
 | 27 | <img src="../../_assets/22.svg" height="16px"> | [Yin and Yang](https://acmicpc.net/problem/5825) | https://qoj.ac/problem/21359 | |
 | 28 | <img src="../../_assets/22.svg" height="16px"> | [Tandem Repeats](https://acmicpc.net/problem/9483) | - | |
-| 29 | <img src="../../_assets/22.svg" height="16px"> | [Point Distance](https://acmicpc.net/problem/10638) | - | |
+| 29 | <img src="../../_assets/22.svg" height="16px"> | [Point Distance](https://acmicpc.net/problem/10638) | https://atcoder.jp/contests/JAG2013Spring/tasks/icpc2013spring_f | |
 | 30 | <img src="../../_assets/22.svg" height="16px"> | [Maximum Profit](https://acmicpc.net/problem/12936) | - | |
 | 31 | <img src="../../_assets/22.svg" height="16px"> | [트리와 쿼리 5](https://acmicpc.net/problem/13514) | https://qoj.ac/problem/18808 | |
 | 32 | <img src="../../_assets/22.svg" height="16px"> | [Standing Out from the Herd](https://acmicpc.net/problem/15454) | https://qoj.ac/problem/1492 | |
@@ -114,7 +114,7 @@
 | 36 | <img src="../../_assets/22.svg" height="16px"> | [가채점](https://acmicpc.net/problem/25546) | - | |
 | 37 | <img src="../../_assets/22.svg" height="16px"> | [Empty Quadrilaterals](https://acmicpc.net/problem/26104) | https://qoj.ac/problem/5079 | |
 | 38 | <img src="../../_assets/22.svg" height="16px"> | [Zygarde Gyeonggwak Forme](https://solved.ac/p/100751) | - | |
-| 39 | <img src="../../_assets/23.svg" height="16px"> | [Mothy](https://acmicpc.net/problem/2125) | - | |
+| 39 | <img src="../../_assets/23.svg" height="16px"> | [Mothy](https://acmicpc.net/problem/2125) | https://codeforces.com/gym/101467/problem/E | |
 | 40 | <img src="../../_assets/23.svg" height="16px"> | [Palindromes](https://acmicpc.net/problem/10066) | https://qoj.ac/problem/275 | |
 | 41 | <img src="../../_assets/23.svg" height="16px"> | [트리와 쿼리 4](https://acmicpc.net/problem/13513) | https://qoj.ac/problem/18807 | |
 | 42 | <img src="../../_assets/23.svg" height="16px"> | [트리와 소수](https://acmicpc.net/problem/13854) | - | |

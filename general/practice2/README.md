@@ -5,7 +5,7 @@
 ## 📊 Progress
 
 - **진행도:** 29 / 176 (16.48%)
-- **마지막 업데이트:** 2026-12-12
+- **마지막 업데이트:** 2026-12-13
 
 ---
 
@@ -111,7 +111,7 @@
 | 98 | <img src="../../_assets/16.svg" height="16px"> | [조약돌](https://acmicpc.net/problem/25378) | https://qoj.ac/problem/23318 | |
 | 99 | <img src="../../_assets/20.svg" height="16px"> | [구간 나누기](https://acmicpc.net/problem/25414) | - | |
 | 100 | <img src="../../_assets/19.svg" height="16px"> | [Just Another Edge](https://acmicpc.net/problem/26411) | https://qoj.ac/problem/9366 | |
-| 101 | <img src="../../_assets/21.svg" height="16px"> | [Sloppy city planning](https://acmicpc.net/problem/26468) | - | |
+| 101 | <img src="../../_assets/21.svg" height="16px"> | [Sloppy city planning](https://acmicpc.net/problem/26468) | https://www.luogu.com.cn/problem/P18293 | |
 | 102 | <img src="../../_assets/13.svg" height="16px"> | [시로코와 은행털기](https://acmicpc.net/problem/26607) | - | [source code](./shiroko-bank-robbery/main.cpp) |
 | 103 | <img src="../../_assets/20.svg" height="16px"> | [White-Black Tree](https://acmicpc.net/problem/26860) | https://qoj.ac/problem/4589 | |
 | 104 | <img src="../../_assets/16.svg" height="16px"> | [Dice Grid](https://acmicpc.net/problem/26866) | https://qoj.ac/problem/5269 | [source code](./dice-grid/main.cpp) |
@@ -128,14 +128,14 @@
 | 115 | <img src="../../_assets/13.svg" height="16px"> | [막대 만들기](https://acmicpc.net/problem/28437) | - | [source code](./stick-making/main.cpp) |
 | 116 | <img src="../../_assets/23.svg" height="16px"> | [K-정렬 게임](https://acmicpc.net/problem/29201) | - | |
 | 117 | <img src="../../_assets/19.svg" height="16px"> | [Malvika and Animesh play Red-Blue cards Game](https://acmicpc.net/problem/30154) | - | |
-| 118 | <img src="../../_assets/24.svg" height="16px"> | [두 순열 (Hard)](https://acmicpc.net/problem/30241) | - | |
+| 118 | <img src="../../_assets/24.svg" height="16px"> | [두 순열 (Hard)](https://acmicpc.net/problem/30241) | https://codeforces.com/contest/1882/problem/E2 | |
 | 119 | <img src="../../_assets/21.svg" height="16px"> | [Rigged Lottery](https://acmicpc.net/problem/30450) | https://qoj.ac/problem/25817 | |
 | 120 | <img src="../../_assets/14.svg" height="16px"> | [시간낭비](https://acmicpc.net/problem/30464) | - | [source code](./waste-of-time/main.cpp) |
 | 121 | <img src="../../_assets/21.svg" height="16px"> | [Galaxy Quest](https://acmicpc.net/problem/30904) | https://qoj.ac/problem/7913 | |
 | 122 | <img src="../../_assets/26.svg" height="16px"> | [서바이벌 게임](https://acmicpc.net/problem/30927) | - | |
 | 123 | <img src="../../_assets/22.svg" height="16px"> | [Liquid Distribution](https://acmicpc.net/problem/30936) | https://qoj.ac/problem/7929 | |
 | 124 | <img src="../../_assets/21.svg" height="16px"> | [Tube Master III](https://acmicpc.net/problem/31081) | https://qoj.ac/problem/5055 | |
-| 125 | <img src="../../_assets/23.svg" height="16px"> | [Graph Coloring](https://acmicpc.net/problem/31293) | - | |
+| 125 | <img src="../../_assets/23.svg" height="16px"> | [Graph Coloring](https://acmicpc.net/problem/31293) | https://qoj.ac/problem/18503 | |
 | 126 | <img src="../../_assets/19.svg" height="16px"> | [눈덩이 굴리기](https://acmicpc.net/problem/31447) | - | |
 | 127 | <img src="../../_assets/21.svg" height="16px"> | [Metro quiz](https://acmicpc.net/problem/31484) | https://qoj.ac/problem/10677 | |
 | 128 | <img src="../../_assets/23.svg" height="16px"> | [짝수가 싫어](https://acmicpc.net/problem/31543) | - | |
@@ -186,4 +186,4 @@
 | 173 | <img src="../../_assets/19.svg" height="16px"> | [콜라가 좋아](https://acmicpc.net/problem/34164) | - | [source code](./i-like-cola/main.cpp) |
 | 174 | <img src="../../_assets/21.svg" height="16px"> | [Souvenirs](https://acmicpc.net/problem/34214) | https://qoj.ac/problem/13902 | |
 | 175 | <img src="../../_assets/23.svg" height="16px"> | [공연 준비](https://acmicpc.net/problem/34344) | - | |
-| 176 | <img src="../../_assets/20.svg" height="16px"> | [Indivisible Inversions](https://acmicpc.net/problem/34502) | - | |
+| 176 | <img src="../../_assets/20.svg" height="16px"> | [Indivisible Inversions](https://acmicpc.net/problem/34502) | https://codeforces.com/gym/105837/problem/D | |
