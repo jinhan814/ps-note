@@ -81,8 +81,8 @@
 | 68 | <img src="../../_assets/21.svg" height="16px"> | [회의실](https://acmicpc.net/problem/22031) | https://qoj.ac/problem/2556 | |
 | 69 | <img src="../../_assets/21.svg" height="16px"> | [Political Development](https://acmicpc.net/problem/22196) | https://qoj.ac/problem/30 | |
 | 70 | <img src="../../_assets/22.svg" height="16px"> | [Game of Slots](https://acmicpc.net/problem/22270) | https://qoj.ac/problem/26082 | |
-| 71 | <img src="../../_assets/22.svg" height="16px"> | [辺が先か，頂点が先か](https://acmicpc.net/problem/22368) | - | |
-| 72 | <img src="../../_assets/17.svg" height="16px"> | [Magical Girl Sayaka-chan](https://acmicpc.net/problem/22516) | - | [source code](./magical-girl-sayaka/main.cpp) |
+| 71 | <img src="../../_assets/22.svg" height="16px"> | [辺が先か，頂点が先か](https://acmicpc.net/problem/22368) | https://onlinejudge.u-aizu.ac.jp/problems/3208 | |
+| 72 | <img src="../../_assets/17.svg" height="16px"> | [Magical Girl Sayaka-chan](https://acmicpc.net/problem/22516) | https://onlinejudge.u-aizu.ac.jp/problems/2312 | [source code](./magical-girl-sayaka/main.cpp) |
 | 73 | <img src="../../_assets/25.svg" height="16px"> | [은퇴한 자들의 게임](https://acmicpc.net/problem/22883) | https://qoj.ac/problem/17963 | |
 | 74 | <img src="../../_assets/22.svg" height="16px"> | [AND Permutation](https://acmicpc.net/problem/22922) | https://qoj.ac/problem/1817 | |
 | 75 | <img src="../../_assets/22.svg" height="16px"> | [여우 국수](https://acmicpc.net/problem/23047) | https://codeforces.com/gym/103371/problem/B | |
@@ -127,7 +127,7 @@
 | 114 | <img src="../../_assets/20.svg" height="16px"> | [돌 옮기기](https://acmicpc.net/problem/28436) | - | |
 | 115 | <img src="../../_assets/13.svg" height="16px"> | [막대 만들기](https://acmicpc.net/problem/28437) | - | [source code](./stick-making/main.cpp) |
 | 116 | <img src="../../_assets/23.svg" height="16px"> | [K-정렬 게임](https://acmicpc.net/problem/29201) | - | |
-| 117 | <img src="../../_assets/19.svg" height="16px"> | [Malvika and Animesh play Red-Blue cards Game](https://acmicpc.net/problem/30154) | - | |
+| 117 | <img src="../../_assets/19.svg" height="16px"> | [Malvika and Animesh play Red-Blue cards Game](https://acmicpc.net/problem/30154) | https://www.codechef.com/problems/CHN07 | |
 | 118 | <img src="../../_assets/24.svg" height="16px"> | [두 순열 (Hard)](https://acmicpc.net/problem/30241) | https://codeforces.com/contest/1882/problem/E2 | |
 | 119 | <img src="../../_assets/21.svg" height="16px"> | [Rigged Lottery](https://acmicpc.net/problem/30450) | https://qoj.ac/problem/25817 | |
 | 120 | <img src="../../_assets/14.svg" height="16px"> | [시간낭비](https://acmicpc.net/problem/30464) | - | [source code](./waste-of-time/main.cpp) |

@@ -13,7 +13,7 @@
 
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
-| 1 | <img src="../../_assets/17.svg" height="16px"> | [트리와 경로의 길이](https://acmicpc.net/problem/12928) | - | |
+| 1 | <img src="../../_assets/17.svg" height="16px"> | [트리와 경로의 길이](https://acmicpc.net/problem/12928) | http://topcoder.bgcoder.com/print.php?id=4455 | |
 | 2 | <img src="../../_assets/18.svg" height="16px"> | [Red/Blue Spanning Tree](https://acmicpc.net/problem/4792) | https://open.kattis.com/problems/redbluetree | |
 | 3 | <img src="../../_assets/18.svg" height="16px"> | [달리기](https://acmicpc.net/problem/12963) | https://qoj.ac/problem/23155 | |
 | 4 | <img src="../../_assets/18.svg" height="16px"> | [Sky Tax](https://acmicpc.net/problem/13896) | https://codeforces.com/gym/101161/problem/I | |
@@ -41,7 +41,7 @@
 | 26 | <img src="../../_assets/20.svg" height="16px"> | [르모앙의 추측](https://acmicpc.net/problem/17134) | - | |
 | 27 | <img src="../../_assets/20.svg" height="16px"> | [Needle](https://acmicpc.net/problem/20176) | https://qoj.ac/problem/2529 | |
 | 28 | <img src="../../_assets/20.svg" height="16px"> | [Bon Split (Hard)](https://acmicpc.net/problem/31397) | - | |
-| 29 | <img src="../../_assets/21.svg" height="16px"> | [이동](https://acmicpc.net/problem/1067) | - | |
+| 29 | <img src="../../_assets/21.svg" height="16px"> | [이동](https://acmicpc.net/problem/1067) | http://topcoder.bgcoder.com/print.php?id=2417 | |
 | 30 | <img src="../../_assets/21.svg" height="16px"> | [OTOCI](https://acmicpc.net/problem/2927) | https://qoj.ac/problem/18854 | |
 | 31 | <img src="../../_assets/21.svg" height="16px"> | [Wall](https://acmicpc.net/problem/10070) | https://qoj.ac/problem/1147 | |
 | 32 | <img src="../../_assets/21.svg" height="16px"> | [Gold Mine](https://acmicpc.net/problem/10167) | https://qoj.ac/problem/23200 | [source code](./gold-mine/main.cpp) |
@@ -62,7 +62,7 @@
 | 47 | <img src="../../_assets/22.svg" height="16px"> | [경주](https://acmicpc.net/problem/5820) | https://qoj.ac/problem/2002 | [source code](./race/main.cpp) |
 | 48 | <img src="../../_assets/22.svg" height="16px"> | [Meteors](https://acmicpc.net/problem/8217) | https://qoj.ac/problem/320 | |
 | 49 | <img src="../../_assets/22.svg" height="16px"> | [트리와 K번째 수](https://acmicpc.net/problem/11932) | - | |
-| 50 | <img src="../../_assets/22.svg" height="16px"> | [XOR 쿼리](https://acmicpc.net/problem/13538) | - | |
+| 50 | <img src="../../_assets/22.svg" height="16px"> | [XOR 쿼리](https://acmicpc.net/problem/13538) | https://www.codechef.com/problems/XRQRS | |
 | 51 | <img src="../../_assets/22.svg" height="16px"> | [Array Study](https://acmicpc.net/problem/13545) | - | |
 | 52 | <img src="../../_assets/22.svg" height="16px"> | [수열과 쿼리 4](https://acmicpc.net/problem/13546) | https://qoj.ac/problem/18762 | |
 | 53 | <img src="../../_assets/22.svg" height="16px"> | [서로 다른 수와 쿼리 2](https://acmicpc.net/problem/14898) | https://judge.yosupo.jp/problem/static_range_count_distinct | |
@@ -117,7 +117,7 @@
 | 39 | <img src="../../_assets/23.svg" height="16px"> | [Mothy](https://acmicpc.net/problem/2125) | https://codeforces.com/gym/101467/problem/E | |
 | 40 | <img src="../../_assets/23.svg" height="16px"> | [Palindromes](https://acmicpc.net/problem/10066) | https://qoj.ac/problem/275 | |
 | 41 | <img src="../../_assets/23.svg" height="16px"> | [트리와 쿼리 4](https://acmicpc.net/problem/13513) | https://qoj.ac/problem/18807 | |
-| 42 | <img src="../../_assets/23.svg" height="16px"> | [트리와 소수](https://acmicpc.net/problem/13854) | - | |
+| 42 | <img src="../../_assets/23.svg" height="16px"> | [트리와 소수](https://acmicpc.net/problem/13854) | https://www.codechef.com/problems/PRIMEDST | |
 | 43 | <img src="../../_assets/23.svg" height="16px"> | [제곱수의 합 (More Huge)](https://acmicpc.net/problem/17633) | - | |
 | 44 | <img src="../../_assets/23.svg" height="16px"> | [Cake 3](https://acmicpc.net/problem/17677) | https://qoj.ac/problem/71 | |
 | 45 | <img src="../../_assets/23.svg" height="16px"> | [Avoiding Primes](https://acmicpc.net/problem/28708) | - | |
