@@ -46,13 +46,13 @@
 | 31 | <img src="../../_assets/19.svg" height="16px"> | [가장 가까운 두 점](https://acmicpc.net/problem/2261) | - | |
 | 32 | <img src="../../_assets/19.svg" height="16px"> | [Team Selection](https://acmicpc.net/problem/2336) | - | |
 | 33 | <img src="../../_assets/19.svg" height="16px"> | [PATULJCI](https://acmicpc.net/problem/2912) | https://qoj.ac/problem/17034 | |
-| 34 | <img src="../../_assets/19.svg" height="16px"> | [Networks with Unidirectional Links](https://acmicpc.net/problem/3295) | - | |
+| 34 | <img src="../../_assets/19.svg" height="16px"> | [Networks with Unidirectional Links](https://acmicpc.net/problem/3295) | https://jungol.co.kr/problem/11364 | |
 | 35 | <img src="../../_assets/19.svg" height="16px"> | [Admiral](https://acmicpc.net/problem/3640) | https://qoj.ac/problem/3564 | |
 | 36 | <img src="../../_assets/19.svg" height="16px"> | [Cat vs. Dog](https://acmicpc.net/problem/3683) | https://qoj.ac/problem/16077 | |
 | 37 | <img src="../../_assets/19.svg" height="16px"> | [K-th Number](https://acmicpc.net/problem/7469) | https://codeforces.com/gym/101648/problem/K | |
 | 38 | <img src="../../_assets/19.svg" height="16px"> | [Potężna tablica](https://acmicpc.net/problem/8462) | https://szkopul.edu.pl/problemset/problem/Zpb6Q_CDqYhnPFZW_UcQATWX/site/ | |
-| 39 | <img src="../../_assets/19.svg" height="16px"> | [Highway](https://acmicpc.net/problem/10254) | - | |
-| 40 | <img src="../../_assets/19.svg" height="16px"> | [Egg](https://acmicpc.net/problem/11012) | - | |
+| 39 | <img src="../../_assets/19.svg" height="16px"> | [Highway](https://acmicpc.net/problem/10254) | https://jungol.co.kr/problem/11373 | |
+| 40 | <img src="../../_assets/19.svg" height="16px"> | [Egg](https://acmicpc.net/problem/11012) | https://jungol.co.kr/problem/8401 | |
 | 41 | <img src="../../_assets/19.svg" height="16px"> | [No Cheating (Large)](https://acmicpc.net/problem/11014) | https://qoj.ac/problem/5769 | |
 | 42 | <img src="../../_assets/19.svg" height="16px"> | [서로 다른 부분 문자열의 개수 2](https://acmicpc.net/problem/11479) | - | |
 | 43 | <img src="../../_assets/19.svg" height="16px"> | [Wall Making Game](https://acmicpc.net/problem/11717) | https://qoj.ac/problem/137 | [source code](./wall-making-game/main.cpp) |
@@ -62,7 +62,7 @@
 | 47 | <img src="../../_assets/19.svg" height="16px"> | [하늘에서 떨어지는 1, 2, ..., R-L+1개의 별](https://acmicpc.net/problem/17353) | - | |
 | 48 | <img src="../../_assets/19.svg" height="16px"> | [별 포획](https://acmicpc.net/problem/30681) | - | |
 | 49 | <img src="../../_assets/20.svg" height="16px"> | [Mafia](https://acmicpc.net/problem/1210) | https://www.spoj.com/problems/MAFBOI08/en/ | |
-| 50 | <img src="../../_assets/20.svg" height="16px"> | [Rectangles](https://acmicpc.net/problem/7626) | - | |
+| 50 | <img src="../../_assets/20.svg" height="16px"> | [Rectangles](https://acmicpc.net/problem/7626) | https://jungol.co.kr/problem/1568 | |
 | 51 | <img src="../../_assets/20.svg" height="16px"> | [The Big Painting](https://acmicpc.net/problem/10538) | https://qoj.ac/problem/4510 | |
 | 52 | <img src="../../_assets/20.svg" height="16px"> | [수열과 쿼리 6](https://acmicpc.net/problem/13548) | https://qoj.ac/problem/18764 | |
 | 53 | <img src="../../_assets/21.svg" height="16px"> | [Commando](https://acmicpc.net/problem/4008) | https://qoj.ac/problem/391 | |
@@ -90,7 +90,7 @@
 | 12 | <img src="../../_assets/18.svg" height="16px"> | [최장 공통 부분 문자열](https://acmicpc.net/problem/9249) | - | |
 | 13 | <img src="../../_assets/18.svg" height="16px"> | [Attacking rooks](https://acmicpc.net/problem/9525) | https://qoj.ac/problem/26233 | |
 | 14 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 4](https://acmicpc.net/problem/11378) | - | |
-| 15 | <img src="../../_assets/18.svg" height="16px"> | [달리는 게임](https://acmicpc.net/problem/11388) | - | |
+| 15 | <img src="../../_assets/18.svg" height="16px"> | [달리는 게임](https://acmicpc.net/problem/11388) | https://oj.uz/problem/view/kriii3_E | |
 | 16 | <img src="../../_assets/18.svg" height="16px"> | [님 게임 홀짝](https://acmicpc.net/problem/11871) | - | |
 | 17 | <img src="../../_assets/18.svg" height="16px"> | [돌아온 떡파이어](https://acmicpc.net/problem/15718) | - | |
 | 18 | <img src="../../_assets/18.svg" height="16px"> | [여우가 정보섬에 올라온 이유](https://acmicpc.net/problem/17131) | - | |
@@ -105,10 +105,10 @@
 | 27 | <img src="../../_assets/19.svg" height="16px"> | [Apteka](https://acmicpc.net/problem/8571) | https://szkopul.edu.pl/problemset/problem/mZDGm1hDFvHQwi1VEXmkuIZs/site/ | |
 | 28 | <img src="../../_assets/19.svg" height="16px"> | [Repeated Substrings](https://acmicpc.net/problem/10413) | https://open.kattis.com/problems/substrings | |
 | 29 | <img src="../../_assets/19.svg" height="16px"> | [두부장수 장홍준 2](https://acmicpc.net/problem/11111) | - | |
-| 30 | <img src="../../_assets/19.svg" height="16px"> | [Grid](https://acmicpc.net/problem/11495) | - | |
+| 30 | <img src="../../_assets/19.svg" height="16px"> | [Grid](https://acmicpc.net/problem/11495) | https://jungol.co.kr/problem/10977 | |
 | 31 | <img src="../../_assets/19.svg" height="16px"> | [님 게임](https://acmicpc.net/problem/11694) | - | |
 | 32 | <img src="../../_assets/19.svg" height="16px"> | [Blowing Candles](https://acmicpc.net/problem/15420) | https://qoj.ac/problem/3183 | |
-| 33 | <img src="../../_assets/19.svg" height="16px"> | [트리와 색깔](https://acmicpc.net/problem/15899) | - | |
+| 33 | <img src="../../_assets/19.svg" height="16px"> | [트리와 색깔](https://acmicpc.net/problem/15899) | https://jungol.co.kr/problem/3602 | |
 | 34 | <img src="../../_assets/19.svg" height="16px"> | [줄넘기](https://acmicpc.net/problem/24941) | - | |
 | 35 | <img src="../../_assets/20.svg" height="16px"> | [HRPA](https://acmicpc.net/problem/2862) | https://qoj.ac/problem/16999 | |
 | 36 | <img src="../../_assets/20.svg" height="16px"> | [Covered Walkway](https://acmicpc.net/problem/4787) | https://open.kattis.com/problems/coveredwalkway | |

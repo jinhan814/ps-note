@@ -37,7 +37,7 @@
 | 22 | <img src="../../_assets/22.svg" height="16px"> | [씽크스몰](https://acmicpc.net/problem/11385) | https://oj.uz/problem/view/kriii3_TT | |
 | 23 | <img src="../../_assets/22.svg" height="16px"> | [Mario and Evil Toad](https://acmicpc.net/problem/11808) | https://qoj.ac/problem/12897 | [source code](./mario-and-evil-toad/main.cpp) |
 | 24 | <img src="../../_assets/22.svg" height="16px"> | [Factories](https://acmicpc.net/problem/11933) | https://qoj.ac/problem/12776 | |
-| 25 | <img src="../../_assets/22.svg" height="16px"> | [Meteor Shower](https://acmicpc.net/problem/13329) | - | |
+| 25 | <img src="../../_assets/22.svg" height="16px"> | [Meteor Shower](https://acmicpc.net/problem/13329) | https://jungol.co.kr/problem/11390 | |
 | 26 | <img src="../../_assets/22.svg" height="16px"> | [Rounding](https://acmicpc.net/problem/13569) | - | |
 | 27 | <img src="../../_assets/22.svg" height="16px"> | [Money for Nothing](https://acmicpc.net/problem/14636) | https://qoj.ac/problem/2770 | |
 | 28 | <img src="../../_assets/22.svg" height="16px"> | [Cooking Courses](https://acmicpc.net/problem/14869) | https://qoj.ac/problem/23248 | |

@@ -35,7 +35,7 @@
 | 22 | <img src="../../_assets/20.svg" height="16px"> | [바이너리 스도쿠](https://acmicpc.net/problem/5923) | https://qoj.ac/problem/21246 | [source code](./binary-sudoku/main.cpp) |
 | 23 | <img src="../../_assets/18.svg" height="16px"> | [식당](https://acmicpc.net/problem/6101) | https://qoj.ac/problem/22395 | [source code](./cleaning-up/main.cpp) |
 | 24 | <img src="../../_assets/19.svg" height="16px"> | [Watching](https://acmicpc.net/problem/7611) | https://qoj.ac/problem/12900 | [source code](./watching/main.cpp) |
-| 25 | <img src="../../_assets/21.svg" height="16px"> | [무한 게임](https://acmicpc.net/problem/7623) | - | |
+| 25 | <img src="../../_assets/21.svg" height="16px"> | [무한 게임](https://acmicpc.net/problem/7623) | https://www.codechef.com/problems/EMS10 | |
 | 26 | <img src="../../_assets/23.svg" height="16px"> | [두 교수](https://acmicpc.net/problem/7888) | https://qoj.ac/problem/17374 | |
 | 27 | <img src="../../_assets/19.svg" height="16px"> | [장비를 정지합니다](https://acmicpc.net/problem/7981) | https://qoj.ac/problem/11576 | [source code](./hydra/main.cpp) |
 | 28 | <img src="../../_assets/21.svg" height="16px"> | [Hamsters](https://acmicpc.net/problem/8190) | https://qoj.ac/problem/571 | [source code](./hamsters/main.cpp) |
@@ -100,7 +100,7 @@
 | 87 | <img src="../../_assets/19.svg" height="16px"> | [Exercise](https://acmicpc.net/problem/18876) | https://qoj.ac/problem/1996 | [source code](./exercise/main.cpp) |
 | 88 | <img src="../../_assets/20.svg" height="16px"> | [Balanced Sequence](https://acmicpc.net/problem/18978) | https://qoj.ac/problem/236 | [source code](./balanced-sequence/main.cpp) |
 | 89 | <img src="../../_assets/24.svg" height="16px"> | [Compressed Spanning Subtrees](https://acmicpc.net/problem/19331) | https://qoj.ac/problem/11743 | |
-| 90 | <img src="../../_assets/20.svg" height="16px"> | [소가 길을 건너간 이유 2020](https://acmicpc.net/problem/19545) | - | [source code](./cow-crossing-road-2020/main.cpp) |
+| 90 | <img src="../../_assets/20.svg" height="16px"> | [소가 길을 건너간 이유 2020](https://acmicpc.net/problem/19545) | https://jungol.co.kr/problem/19373 | [source code](./cow-crossing-road-2020/main.cpp) |
 | 91 | <img src="../../_assets/24.svg" height="16px"> | [Ancient Books](https://acmicpc.net/problem/20081) | https://qoj.ac/problem/2761 | |
 | 92 | <img src="../../_assets/22.svg" height="16px"> | [Martian DNA](https://acmicpc.net/problem/20084) | https://oj.uz/problem/view/IOI16_dna | |
 | 93 | <img src="../../_assets/21.svg" height="16px"> | [Cup of Jamshid](https://acmicpc.net/problem/20092) | https://oj.uz/problem/view/IOI17_cup | [source code](./cup-of-jamshid/main.cpp) |
@@ -141,8 +141,8 @@
 | 128 | <img src="../../_assets/22.svg" height="16px"> | [Copy and Paste 3](https://acmicpc.net/problem/24945) | https://qoj.ac/problem/3504 | |
 | 129 | <img src="../../_assets/20.svg" height="16px"> | [Il Derby della Madonnina](https://acmicpc.net/problem/25055) | https://qoj.ac/problem/3861 | |
 | 130 | <img src="../../_assets/18.svg" height="16px"> | [GCD Harmony](https://acmicpc.net/problem/25229) | https://qoj.ac/problem/4229 | |
-| 131 | <img src="../../_assets/22.svg" height="16px"> | [편지 배달](https://acmicpc.net/problem/25322) | - | |
-| 132 | <img src="../../_assets/16.svg" height="16px"> | [수 정렬하기, 근데 이제 제곱수를 곁들인](https://acmicpc.net/problem/25323) | - | [source code](./sort-with-squares/main.cpp) |
+| 131 | <img src="../../_assets/22.svg" height="16px"> | [편지 배달](https://acmicpc.net/problem/25322) | https://jungol.co.kr/problem/9748 | |
+| 132 | <img src="../../_assets/16.svg" height="16px"> | [수 정렬하기, 근데 이제 제곱수를 곁들인](https://acmicpc.net/problem/25323) | https://jungol.co.kr/problem/9749 | [source code](./sort-with-squares/main.cpp) |
 | 133 | <img src="../../_assets/22.svg" height="16px"> | [니은숲 예술가](https://acmicpc.net/problem/25384) | https://qoj.ac/problem/16888 | [source code](./nieun-forest-artist/main.cpp) |
 | 134 | <img src="../../_assets/20.svg" height="16px"> | [대충 카드로 몬스터 잡는 게임](https://acmicpc.net/problem/25389) | https://qoj.ac/problem/16893 | [source code](./card-monster-game/main.cpp) |
 | 135 | <img src="../../_assets/22.svg" height="16px"> | [Traveling Junkman Problem](https://acmicpc.net/problem/25390) | https://qoj.ac/problem/16894 | |

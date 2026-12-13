@@ -19,7 +19,7 @@
 | 4 | <img src="../../_assets/18.svg" height="16px"> | [Sky Tax](https://acmicpc.net/problem/13896) | https://codeforces.com/gym/101161/problem/I | |
 | 5 | <img src="../../_assets/19.svg" height="16px"> | [빌라봉](https://acmicpc.net/problem/8872) | https://qoj.ac/problem/1152 | [source code](./billabong/main.cpp) |
 | 6 | <img src="../../_assets/19.svg" height="16px"> | [문자열 집합 판별](https://acmicpc.net/problem/9250) | - | |
-| 7 | <img src="../../_assets/19.svg" height="16px"> | [파일 합치기 2](https://acmicpc.net/problem/13974) | - | |
+| 7 | <img src="../../_assets/19.svg" height="16px"> | [파일 합치기 2](https://acmicpc.net/problem/13974) | https://jungol.co.kr/problem/11382 | |
 | 8 | <img src="../../_assets/19.svg" height="16px"> | [트리의 외심](https://acmicpc.net/problem/17399) | - | |
 | 9 | <img src="../../_assets/19.svg" height="16px"> | [Jump](https://acmicpc.net/problem/17613) | https://qoj.ac/problem/23277 | [source code](./jump/main.cpp) |
 | 10 | <img src="../../_assets/20.svg" height="16px"> | [크루스칼의 공](https://acmicpc.net/problem/1396) | - | |
@@ -29,7 +29,7 @@
 | 14 | <img src="../../_assets/20.svg" height="16px"> | [Golf Bot](https://acmicpc.net/problem/10531) | https://qoj.ac/problem/4503 | |
 | 15 | <img src="../../_assets/20.svg" height="16px"> | [김치](https://acmicpc.net/problem/11001) | - | |
 | 16 | <img src="../../_assets/20.svg" height="16px"> | [Oil](https://acmicpc.net/problem/12771) | https://qoj.ac/problem/4368 | |
-| 17 | <img src="../../_assets/20.svg" height="16px"> | [분단의 슬픔](https://acmicpc.net/problem/13161) | - | |
+| 17 | <img src="../../_assets/20.svg" height="16px"> | [분단의 슬픔](https://acmicpc.net/problem/13161) | https://jungol.co.kr/problem/3873 | |
 | 18 | <img src="../../_assets/20.svg" height="16px"> | [탈옥](https://acmicpc.net/problem/13261) | https://codeforces.com/gym/103536/problem/A | |
 | 19 | <img src="../../_assets/20.svg" height="16px"> | [Tree](https://acmicpc.net/problem/13309) | https://qoj.ac/problem/23238 | |
 | 20 | <img src="../../_assets/20.svg" height="16px"> | [트리와 쿼리 1](https://acmicpc.net/problem/13510) | https://qoj.ac/problem/18804 | |
@@ -63,7 +63,7 @@
 | 48 | <img src="../../_assets/22.svg" height="16px"> | [Meteors](https://acmicpc.net/problem/8217) | https://qoj.ac/problem/320 | |
 | 49 | <img src="../../_assets/22.svg" height="16px"> | [트리와 K번째 수](https://acmicpc.net/problem/11932) | - | |
 | 50 | <img src="../../_assets/22.svg" height="16px"> | [XOR 쿼리](https://acmicpc.net/problem/13538) | https://www.codechef.com/problems/XRQRS | |
-| 51 | <img src="../../_assets/22.svg" height="16px"> | [Array Study](https://acmicpc.net/problem/13545) | - | |
+| 51 | <img src="../../_assets/22.svg" height="16px"> | [Array Study](https://acmicpc.net/problem/13545) | https://codeforces.com/gym/101355/problem/E | |
 | 52 | <img src="../../_assets/22.svg" height="16px"> | [수열과 쿼리 4](https://acmicpc.net/problem/13546) | https://qoj.ac/problem/18762 | |
 | 53 | <img src="../../_assets/22.svg" height="16px"> | [서로 다른 수와 쿼리 2](https://acmicpc.net/problem/14898) | https://judge.yosupo.jp/problem/static_range_count_distinct | |
 | 54 | <img src="../../_assets/22.svg" height="16px"> | [국제 메시 기구](https://acmicpc.net/problem/17429) | - | |
@@ -98,7 +98,7 @@
 | 20 | <img src="../../_assets/21.svg" height="16px"> | [Euclid](https://acmicpc.net/problem/19171) | - | |
 | 21 | <img src="../../_assets/21.svg" height="16px"> | [Jong Hyok and String](https://acmicpc.net/problem/19515) | https://qoj.ac/problem/12930 | |
 | 22 | <img src="../../_assets/21.svg" height="16px"> | [물건 가져가기](https://acmicpc.net/problem/19579) | - | |
-| 23 | <img src="../../_assets/21.svg" height="16px"> | [The Center Must Stand Out](https://acmicpc.net/problem/24915) | - | |
+| 23 | <img src="../../_assets/21.svg" height="16px"> | [The Center Must Stand Out](https://acmicpc.net/problem/24915) | https://jungol.co.kr/problem/6122 | |
 | 24 | <img src="../../_assets/21.svg" height="16px"> | [Homework Farming](https://solved.ac/p/100910) | - | |
 | 25 | <img src="../../_assets/22.svg" height="16px"> | [Antenna](https://acmicpc.net/problem/3333) | https://qoj.ac/problem/17234 | |
 | 26 | <img src="../../_assets/22.svg" height="16px"> | [Machine Works](https://acmicpc.net/problem/4220) | https://qoj.ac/problem/10468 | |
@@ -108,7 +108,7 @@
 | 30 | <img src="../../_assets/22.svg" height="16px"> | [Maximum Profit](https://acmicpc.net/problem/12936) | - | |
 | 31 | <img src="../../_assets/22.svg" height="16px"> | [트리와 쿼리 5](https://acmicpc.net/problem/13514) | https://qoj.ac/problem/18808 | |
 | 32 | <img src="../../_assets/22.svg" height="16px"> | [Standing Out from the Herd](https://acmicpc.net/problem/15454) | https://qoj.ac/problem/1492 | |
-| 33 | <img src="../../_assets/22.svg" height="16px"> | [음악 추천](https://acmicpc.net/problem/15957) | - | |
+| 33 | <img src="../../_assets/22.svg" height="16px"> | [음악 추천](https://acmicpc.net/problem/15957) | https://jungol.co.kr/problem/3594 | |
 | 34 | <img src="../../_assets/22.svg" height="16px"> | [서로 다른 부분 문자열 쿼리 2](https://acmicpc.net/problem/16907) | - | |
 | 35 | <img src="../../_assets/22.svg" height="16px"> | [Moving Logs](https://acmicpc.net/problem/23244) | https://qoj.ac/problem/25793 | |
 | 36 | <img src="../../_assets/22.svg" height="16px"> | [가채점](https://acmicpc.net/problem/25546) | - | |

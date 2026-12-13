@@ -27,7 +27,7 @@
 | 12 | <img src="../../_assets/23.svg" height="16px"> | [Fencing the Herd](https://acmicpc.net/problem/10746) | https://qoj.ac/problem/21127 | |
 | 13 | <img src="../../_assets/23.svg" height="16px"> | [Mole Tunnels](https://acmicpc.net/problem/14001) | https://qoj.ac/problem/12546 | |
 | 14 | <img src="../../_assets/23.svg" height="16px"> | [String Puzzle](https://acmicpc.net/problem/15338) | https://qoj.ac/problem/3291 | |
-| 15 | <img src="../../_assets/23.svg" height="16px"> | [쉬운 최단경로 문제](https://acmicpc.net/problem/15939) | - | |
+| 15 | <img src="../../_assets/23.svg" height="16px"> | [쉬운 최단경로 문제](https://acmicpc.net/problem/15939) | https://jungol.co.kr/problem/19431 | |
 | 16 | <img src="../../_assets/23.svg" height="16px"> | [Double Clique](https://acmicpc.net/problem/16041) | https://qoj.ac/problem/3015 | [source code](./double-clique/main.cpp) |
 | 17 | <img src="../../_assets/23.svg" height="16px"> | [Utilitarianism](https://acmicpc.net/problem/16191) | https://qoj.ac/problem/17872 | |
 | 18 | <img src="../../_assets/23.svg" height="16px"> | [Coin Collecting](https://acmicpc.net/problem/16983) | https://qoj.ac/problem/2765 | |
@@ -40,7 +40,7 @@
 | 25 | <img src="../../_assets/23.svg" height="16px"> | [Bomas](https://acmicpc.net/problem/18526) | https://qoj.ac/problem/3163 | |
 | 26 | <img src="../../_assets/24.svg" height="16px"> | [Color a Tree](https://acmicpc.net/problem/1763) | https://www.spoj.com/problems/MTREECOL | |
 | 27 | <img src="../../_assets/24.svg" height="16px"> | [Prefixuffix](https://acmicpc.net/problem/8235) | https://qoj.ac/problem/13311 | |
-| 28 | <img src="../../_assets/24.svg" height="16px"> | [배열](https://acmicpc.net/problem/13159) | - | |
+| 28 | <img src="../../_assets/24.svg" height="16px"> | [배열](https://acmicpc.net/problem/13159) | https://jungol.co.kr/problem/3310 | |
 | 29 | <img src="../../_assets/24.svg" height="16px"> | [RNG](https://acmicpc.net/problem/13725) | https://www.codechef.com/problems/RNG | |
 | 30 | <img src="../../_assets/24.svg" height="16px"> | [Blazing New Trails](https://acmicpc.net/problem/14510) | https://qoj.ac/problem/6448 | |
 | 31 | <img src="../../_assets/24.svg" height="16px"> | [Strongly Matchable](https://acmicpc.net/problem/14960) | https://qoj.ac/problem/13116 | |
@@ -52,7 +52,7 @@
 | 37 | <img src="../../_assets/24.svg" height="16px"> | [Salty Fish](https://acmicpc.net/problem/18586) | https://qoj.ac/problem/7578 | |
 | 38 | <img src="../../_assets/24.svg" height="16px"> | [Treatment Project](https://acmicpc.net/problem/18855) | https://qoj.ac/problem/3563 | |
 | 39 | <img src="../../_assets/24.svg" height="16px"> | [blobpopcorn](https://acmicpc.net/problem/24506) | - | |
-| 40 | <img src="../../_assets/25.svg" height="16px"> | [Number (Hard)](https://acmicpc.net/problem/1659) | - | |
+| 40 | <img src="../../_assets/25.svg" height="16px"> | [Number (Hard)](https://acmicpc.net/problem/1659) | https://jungol.co.kr/problem/11419 | |
 | 41 | <img src="../../_assets/25.svg" height="16px"> | [Jungle Outpost](https://acmicpc.net/problem/3527) | https://codeforces.com/gym/101309/problem/J | |
 | 42 | <img src="../../_assets/25.svg" height="16px"> | [Fireworks](https://acmicpc.net/problem/12736) | https://qoj.ac/problem/3 | |
 | 43 | <img src="../../_assets/25.svg" height="16px"> | [트리와 쿼리 11](https://acmicpc.net/problem/13539) | https://qoj.ac/problem/18814 | |
@@ -89,7 +89,7 @@
 | 3 | <img src="../../_assets/22.svg" height="16px"> | [Feast](https://acmicpc.net/problem/19672) | https://qoj.ac/problem/201 | |
 | 4 | <img src="../../_assets/23.svg" height="16px"> | [Domes](https://acmicpc.net/problem/23194) | https://qoj.ac/problem/2162 | |
 | 5 | <img src="../../_assets/24.svg" height="16px"> | [2circles](https://acmicpc.net/problem/5255) | https://qoj.ac/problem/286 | |
-| 6 | <img src="../../_assets/24.svg" height="16px"> | [목공](https://acmicpc.net/problem/13178) | - | |
+| 6 | <img src="../../_assets/24.svg" height="16px"> | [목공](https://acmicpc.net/problem/13178) | https://oj.uz/problem/view/kriii4_A | |
 | 7 | <img src="../../_assets/24.svg" height="16px"> | [꼬리별](https://acmicpc.net/problem/16941) | - | |
 | 8 | <img src="../../_assets/24.svg" height="16px"> | [Aliens](https://acmicpc.net/problem/20090) | https://qoj.ac/problem/2784 | |
 | 9 | <img src="../../_assets/25.svg" height="16px"> | [일어나!](https://acmicpc.net/problem/1266) | - | |
@@ -109,6 +109,6 @@
 | 23 | <img src="../../_assets/27.svg" height="16px"> | [Sky Walking](https://acmicpc.net/problem/19928) | https://qoj.ac/problem/2675 | |
 | 24 | <img src="../../_assets/27.svg" height="16px"> | [매운 음식을 못 먹는 재우가 비빔냉면을 먹으면?](https://acmicpc.net/problem/32239) | - | |
 | 25 | <img src="../../_assets/28.svg" height="16px"> | [Conquer The World](https://acmicpc.net/problem/15691) | https://qoj.ac/problem/2429 | |
-| 26 | <img src="../../_assets/28.svg" height="16px"> | [parentheses recover](https://acmicpc.net/problem/15943) | - | |
+| 26 | <img src="../../_assets/28.svg" height="16px"> | [parentheses recover](https://acmicpc.net/problem/15943) | https://jungol.co.kr/problem/19435 | |
 | 27 | <img src="../../_assets/28.svg" height="16px"> | [Angle Beats](https://acmicpc.net/problem/18447) | https://qoj.ac/problem/12211 | |
 | 28 | <img src="../../_assets/28.svg" height="16px"> | [Security Guard](https://acmicpc.net/problem/28002) | https://qoj.ac/problem/6342 | |
