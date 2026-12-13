@@ -132,7 +132,7 @@
 | 119 | <img src="../../_assets/21.svg" height="16px"> | [Rigged Lottery](https://acmicpc.net/problem/30450) | https://qoj.ac/problem/25817 | |
 | 120 | <img src="../../_assets/14.svg" height="16px"> | [시간낭비](https://acmicpc.net/problem/30464) | - | [source code](./waste-of-time/main.cpp) |
 | 121 | <img src="../../_assets/21.svg" height="16px"> | [Galaxy Quest](https://acmicpc.net/problem/30904) | https://qoj.ac/problem/7913 | |
-| 122 | <img src="../../_assets/26.svg" height="16px"> | [서바이벌 게임](https://acmicpc.net/problem/30927) | - | |
+| 122 | <img src="../../_assets/26.svg" height="16px"> | [서바이벌 게임](https://acmicpc.net/problem/30927) | https://atcoder.jp/contests/wtf22-day2/tasks/wtf22_day2_a | |
 | 123 | <img src="../../_assets/22.svg" height="16px"> | [Liquid Distribution](https://acmicpc.net/problem/30936) | https://qoj.ac/problem/7929 | |
 | 124 | <img src="../../_assets/21.svg" height="16px"> | [Tube Master III](https://acmicpc.net/problem/31081) | https://qoj.ac/problem/5055 | |
 | 125 | <img src="../../_assets/23.svg" height="16px"> | [Graph Coloring](https://acmicpc.net/problem/31293) | https://qoj.ac/problem/18503 | |
