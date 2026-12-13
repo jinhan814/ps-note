@@ -1,8 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-auto bipartite_matching = [](const auto& adj) {
-	const int n = adj.size() - 1;
+auto bipartite_matching = [](auto adj) {
+	int n = adj.size() - 1;
 	vector par(n + 1, 0), c(n + 1, 0);
 	auto dfs = [&](const auto& self, int cur) -> bool {
 		if (c[cur]++) return 0;
@@ -20,12 +20,12 @@ auto bipartite_matching = [](const auto& adj) {
 };
 
 auto sol = [](int n, auto v) {
+	sort(v.begin() + 1, v.end());
 	auto f = [](int n) {
 		for (int i = 2; i * i <= n; i++) if (n % i == 0) return 0;
 		return 1;
 	};
 	vector ret(0, 0);
-	sort(v.begin() + 1, v.end());
 	for (int i = 1; i < n; i++) {
 		if (f(v[0] + v[i]) == 0) continue;
 		vector l(0, 0), r(0, 0);
