@@ -2,12 +2,10 @@
 using namespace std;
 
 auto sol = [](int a, int b) {
-	for (int i = 1; i <= 20; i++) {
-		int v1 = (2 * a - b) << i;
-		int v2 = 2 * a;
-		if (v1 >= v2) return i;
-	}
-	return -1;
+	if (2 * a <= b) return -1;
+	int ret = 1;
+	while (((2 * a - b) << ret) < 2 * a) ret++;
+	return ret;
 };
 
 int main() {
