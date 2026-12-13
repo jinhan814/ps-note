@@ -6,7 +6,7 @@ auto bipartite_matching(auto adj) {
 	vector par(n + 1, 0), c(n + 1, 0);
 	auto rec = [&](const auto& self, int cur) {
 		if (c[cur]++) return false;
-		for (int nxt : adj[cur]){
+		for (int nxt : adj[cur]) {
 			if (par[nxt] && !self(self, par[nxt])) continue;
 			par[nxt] = cur;
 			return true;

@@ -4,7 +4,7 @@ using namespace std;
 auto sol = [](string s) {
 	int acc = 0, cnt = 0;
 	for (int i = 0; i < s.size(); i++) {
-		if (s[i] == '0') acc = (acc + cnt) %3;
+		if (s[i] == '0') acc = (acc + cnt) % 3;
 		else cnt++;
 	}
 	return acc != 0;

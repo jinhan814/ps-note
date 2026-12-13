@@ -38,7 +38,7 @@ auto sol = [](int n, int q, auto v, auto qs) {
 		tree.update(i, v[i]);
 	}
 	vector res(q, i64(0));
-	for (int i = 0; i <= c.size(); i++){ 
+	for (int i = 0; i <= c.size(); i++) {
 		for (int p : buc[i]) res[p] = tree.query(qs[p][2], qs[p][3]);
 		if (i == c.size()) continue;
 		tree.update(c[i].first, c[i].second);
@@ -57,7 +57,7 @@ int main() {
 	vector v(n + 1, 0);
 	for (int i = 1; i <= n; i++) cin >> v[i];
 	int q; cin >> q;
-	vector qs(q, array{	0, 0, 0, 0 });
+	vector qs(q, array{ 0, 0, 0, 0 });
 	for (auto& [op, a, b, c] : qs) {
 		cin >> op >> a >> b;
 		if (op == 2) cin >> c;

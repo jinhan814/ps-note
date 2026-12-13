@@ -21,7 +21,7 @@ auto sol = [](int n, auto v) {
 		dp[0][i - 1] = min(dp[0][i - 1], dp[0][i]);
 	}
 	for (int bit = 1; bit < 20; bit++) {
-		for (int i = 1; i <= c.size(); i++){ 
+		for (int i = 1; i <= c.size(); i++) {
 			if (dp[bit - 1][i] >= c.size()) continue;
 			dp[bit][i] = dp[bit - 1][dp[bit - 1][i] + 1];
 		}

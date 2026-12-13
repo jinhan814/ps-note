@@ -60,7 +60,7 @@ int main() {
 	for (int i = 0; i < n; i++) cin >> a[i];
 	for (int i = 0; i < n; i++) cin >> b[i];
 	auto res = sol(n, a, b);
-	if (res == vector(1, array{ -1, -1, -1 })) { 
+	if (res == vector(1, array{ -1, -1, -1 })) {
 		cout << -1 << '\n';
 	}
 	else {

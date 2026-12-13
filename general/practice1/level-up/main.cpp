@@ -10,7 +10,7 @@ auto sol = [](int n, int m, int k, auto v) {
 	vector dp(m + 1, vector(m + k + 1, inf));
 	dp[0][0] = 0;
 	for (auto [a, b, c, d] : v) {
-		for (int i = m + k - 1; i >= 0; i--){
+		for (int i = m + k - 1; i >= 0; i--) {
 			if (dp[m][i] == inf) continue;
 			int ni = min(i + c, m + k);
 			dp[m][ni] = min(dp[m][ni], dp[m][i] + d);

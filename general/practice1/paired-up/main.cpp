@@ -117,7 +117,7 @@ int main() {
 	vector v2(0, pair(0, 0));
 	for (int i = 0; i < n; i++) {
 		char c; cin >> c;
-		int a, b; cin >> a >>b;
+		int a, b; cin >> a >> b;
 		if (c == 'H') v1.push_back(pair(a, b));
 		else v2.push_back(pair(a, b));
 	}

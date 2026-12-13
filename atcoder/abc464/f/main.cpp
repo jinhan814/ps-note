@@ -46,7 +46,7 @@ auto sol = [](int n, i64 m, auto v) {
 	for (int i = 0; i <= n / 2; i++) {
 		sort(buc[i].begin(), buc[i].end());
 		psum[i].resize(buc[i].size() + 1);
-		for (int j = 0; j < buc[i].size(); j++ ){
+		for (int j = 0; j < buc[i].size(); j++) {
 			psum[i][j + 1] = add(psum[i][j], buc[i][j] % mod);
 		}
 	}
@@ -55,7 +55,7 @@ auto sol = [](int n, i64 m, auto v) {
 	for (int mask = 0; mask < 1 << ((n + 1) / 2); mask++) {
 		int v1 = 0;
 		i64 v2 = 0;
-		for (int i = 0; i < (n + 1) / 2; i++ ){
+		for (int i = 0; i < (n + 1) / 2; i++) {
 			if (~mask >> i & 1) continue;
 			v1++;
 			v2 += v[i + n / 2];
