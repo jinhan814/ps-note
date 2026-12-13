@@ -27,7 +27,7 @@
 | 12 | <img src="../../_assets/21.svg" height="16px"> | [Hula's Cardgame](https://acmicpc.net/problem/31888) | - | |
 | 13 | <img src="../../_assets/22.svg" height="16px"> | [백업](https://acmicpc.net/problem/1150) | https://qoj.ac/problem/13198 | |
 | 14 | <img src="../../_assets/22.svg" height="16px"> | [Piece it together](https://acmicpc.net/problem/3654) | https://qoj.ac/problem/4773 | |
-| 15 | <img src="../../_assets/22.svg" height="16px"> | [Labyrinth of the Minotaur](https://acmicpc.net/problem/4001) | https://codeforces.com/gym/100134/problem/L | |
+| 15 | <img src="../../_assets/22.svg" height="16px"> | [Labyrinth of the Minotaur](https://acmicpc.net/problem/4001) | https://jungol.co.kr/problem/4374 | |
 | 16 | <img src="../../_assets/22.svg" height="16px"> | [컨벤션 센터](https://acmicpc.net/problem/4012) | https://qoj.ac/problem/1199 | [source code](./convention-centre/main.cpp) |
 | 17 | <img src="../../_assets/22.svg" height="16px"> | [Conspiracy](https://acmicpc.net/problem/8202) | https://qoj.ac/problem/9508 | [source code](./conspiracy/main.cpp) |
 | 18 | <img src="../../_assets/22.svg" height="16px"> | [Pirate Chest](https://acmicpc.net/problem/8885) | https://qoj.ac/problem/8860 | [source code](./pirate-chest/main.cpp) |
@@ -52,8 +52,8 @@
 | 37 | <img src="../../_assets/22.svg" height="16px"> | [폭죽놀이](https://acmicpc.net/problem/32991) | - | |
 | 38 | <img src="../../_assets/22.svg" height="16px"> | [Market-Making](https://acmicpc.net/problem/34057) | https://qoj.ac/problem/17970 | |
 | 39 | <img src="../../_assets/23.svg" height="16px"> | [싼 비용](https://acmicpc.net/problem/1144) | https://archive.topcoder.com/ProblemStatement/pm/6482 | |
-| 40 | <img src="../../_assets/23.svg" height="16px"> | [harbingers](https://acmicpc.net/problem/3319) | https://oj.uz/problem/view/CEOI09_harbingers | [source code](./harbingers/main.cpp) |
-| 41 | <img src="../../_assets/23.svg" height="16px"> | [Shortest paths](https://acmicpc.net/problem/5250) | https://www.spoj.com/problems/SPATHS | |
+| 40 | <img src="../../_assets/23.svg" height="16px"> | [harbingers](https://acmicpc.net/problem/3319) | https://jungol.co.kr/problem/4982 | [source code](./harbingers/main.cpp) |
+| 41 | <img src="../../_assets/23.svg" height="16px"> | [Shortest paths](https://acmicpc.net/problem/5250) | https://jungol.co.kr/problem/8304 | |
 | 42 | <img src="../../_assets/23.svg" height="16px"> | [Ploughing](https://acmicpc.net/problem/8131) | https://qoj.ac/problem/481 | [source code](./ploughing/main.cpp) |
 | 43 | <img src="../../_assets/23.svg" height="16px"> | [Ice Skates](https://acmicpc.net/problem/8177) | https://qoj.ac/problem/592 | [source code](./ice-skates/main.cpp) |
 | 44 | <img src="../../_assets/23.svg" height="16px"> | [Boat](https://acmicpc.net/problem/12735) | https://qoj.ac/problem/2 | |
@@ -61,13 +61,13 @@
 | 46 | <img src="../../_assets/23.svg" height="16px"> | [Kangaroo](https://acmicpc.net/problem/13188) | https://qoj.ac/problem/5532 | |
 | 47 | <img src="../../_assets/23.svg" height="16px"> | [Sequence 1](https://acmicpc.net/problem/13323) | https://qoj.ac/problem/16014 | |
 | 48 | <img src="../../_assets/23.svg" height="16px"> | [트리와 쿼리 10](https://acmicpc.net/problem/13519) | https://qoj.ac/problem/18813 | |
-| 49 | <img src="../../_assets/23.svg" height="16px"> | [연산 최적화](https://acmicpc.net/problem/15507) | https://github.com/jwvg0425/SoftCon/tree/master | [source code](./operation-optimization/main.cpp) |
+| 49 | <img src="../../_assets/23.svg" height="16px"> | [연산 최적화](https://acmicpc.net/problem/15507) | https://jungol.co.kr/problem/3713 | [source code](./operation-optimization/main.cpp) |
 | 50 | <img src="../../_assets/23.svg" height="16px"> | [Dinosaur Footprint](https://acmicpc.net/problem/15974) | https://qoj.ac/problem/23255 | [source code](./dinosaur-footprint/main.cpp) |
 | 51 | <img src="../../_assets/23.svg" height="16px"> | [Coloring Roads](https://acmicpc.net/problem/16181) | https://qoj.ac/problem/17862 | |
 | 52 | <img src="../../_assets/23.svg" height="16px"> | [히스토그램에서 가장 큰 직사각형과 쿼리](https://acmicpc.net/problem/16977) | https://codeforces.com/contest/484/problem/E | |
 | 53 | <img src="../../_assets/23.svg" height="16px"> | [최단경로와 쿼리](https://acmicpc.net/problem/18253) | - | |
 | 54 | <img src="../../_assets/23.svg" height="16px"> | [Silly Lock](https://acmicpc.net/problem/28329) | https://qoj.ac/problem/19963 | |
-| 55 | <img src="../../_assets/24.svg" height="16px"> | [Hard Life](https://acmicpc.net/problem/3611) | https://codeforces.com/gym/100287/problem/H | |
+| 55 | <img src="../../_assets/24.svg" height="16px"> | [Hard Life](https://acmicpc.net/problem/3611) | https://jungol.co.kr/problem/12518 | |
 | 56 | <img src="../../_assets/24.svg" height="16px"> | [Holiday](https://acmicpc.net/problem/10076) | https://qoj.ac/problem/1151 | |
 | 57 | <img src="../../_assets/24.svg" height="16px"> | [Sequence 2](https://acmicpc.net/problem/13324) | https://qoj.ac/problem/16014 | |
 | 58 | <img src="../../_assets/24.svg" height="16px"> | [Robotic Cow Herd](https://acmicpc.net/problem/14166) | https://qoj.ac/problem/21197 | |

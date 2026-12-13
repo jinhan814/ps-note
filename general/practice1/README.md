@@ -21,8 +21,8 @@
 | 8 | <img src="../../_assets/20.svg" height="16px"> | [신호 장애](https://acmicpc.net/problem/2431) | https://qoj.ac/problem/16241 | [source code](./signal-interference/main.cpp) |
 | 9 | <img src="../../_assets/17.svg" height="16px"> | [초고속철도](https://acmicpc.net/problem/2543) | https://qoj.ac/problem/23509 | [source code](./high-speed-rail/main.cpp) |
 | 10 | <img src="../../_assets/16.svg" height="16px"> | [2,3 거듭제곱의 합](https://acmicpc.net/problem/2727) | https://qoj.ac/problem/1473 | [source code](./sum-of-powers-of-2-3/main.cpp) |
-| 11 | <img src="../../_assets/18.svg" height="16px"> | [K-Graph Oddity](https://acmicpc.net/problem/3528) | https://codeforces.com/gym/101309/problem/K | [source code](./k-graph-oddity/main.cpp) |
-| 12 | <img src="../../_assets/20.svg" height="16px"> | [텔레점프](https://acmicpc.net/problem/3999) | https://codeforces.com/gym/100134/problem/J | [source code](./jumping-around/main.cpp) |
+| 11 | <img src="../../_assets/18.svg" height="16px"> | [K-Graph Oddity](https://acmicpc.net/problem/3528) | https://jungol.co.kr/problem/12566 | [source code](./k-graph-oddity/main.cpp) |
+| 12 | <img src="../../_assets/20.svg" height="16px"> | [텔레점프](https://acmicpc.net/problem/3999) | https://jungol.co.kr/problem/12588 | [source code](./jumping-around/main.cpp) |
 | 13 | <img src="../../_assets/22.svg" height="16px"> | [Teleporters](https://acmicpc.net/problem/5472) | https://qoj.ac/problem/12666 | |
 | 14 | <img src="../../_assets/23.svg" height="16px"> | [마라톤 훈련 방해하기](https://acmicpc.net/problem/5477) | https://qoj.ac/problem/13044 | |
 | 15 | <img src="../../_assets/17.svg" height="16px"> | [Hermes](https://acmicpc.net/problem/5492) | https://qoj.ac/problem/13803 | [source code](./hermes/main.cpp) |
@@ -43,7 +43,7 @@
 | 30 | <img src="../../_assets/22.svg" height="16px"> | [Cloakroom](https://acmicpc.net/problem/8227) | https://qoj.ac/problem/13302 | [source code](./cloakroom/main.cpp) |
 | 31 | <img src="../../_assets/18.svg" height="16px"> | [Red John Game](https://acmicpc.net/problem/9270) | https://qoj.ac/problem/15747 | [source code](./red-john-game/main.cpp) |
 | 32 | <img src="../../_assets/21.svg" height="16px"> | [小籠包 (Xiao Long Bao)](https://acmicpc.net/problem/10044) | https://qoj.ac/problem/23838 | [source code](./xiao-long-bao/main.cpp) |
-| 33 | <img src="../../_assets/17.svg" height="16px"> | [Computer Network](https://acmicpc.net/problem/10094) | https://oj.uz/problem/view/BOI14_network | [source code](./computer-network/main.cpp) |
+| 33 | <img src="../../_assets/17.svg" height="16px"> | [Computer Network](https://acmicpc.net/problem/10094) | https://jungol.co.kr/problem/3725 | [source code](./computer-network/main.cpp) |
 | 34 | <img src="../../_assets/18.svg" height="16px"> | [Lazy Fox](https://acmicpc.net/problem/10108) | https://qoj.ac/problem/20423 | [source code](./lazy-fox/main.cpp) |
 | 35 | <img src="../../_assets/19.svg" height="16px"> | [Spy Network](https://acmicpc.net/problem/10287) | https://qoj.ac/problem/25856 | [source code](./spy-network/main.cpp) |
 | 36 | <img src="../../_assets/15.svg" height="16px"> | [만칼라](https://acmicpc.net/problem/10435) | https://qoj.ac/problem/5621 | [source code](./mancala/main.cpp) |
@@ -62,7 +62,7 @@
 | 49 | <img src="../../_assets/15.svg" height="16px"> | [별 모으기](https://acmicpc.net/problem/12923) | https://qoj.ac/contest/1173/problem/5885 | [source code](./kingdom-rush/main.cpp) |
 | 50 | <img src="../../_assets/20.svg" height="16px"> | [Popeala](https://acmicpc.net/problem/13191) | https://qoj.ac/problem/5535 | [source code](./popeala/main.cpp) |
 | 51 | <img src="../../_assets/22.svg" height="16px"> | [Skinny Polygon](https://acmicpc.net/problem/13407) | https://qoj.ac/problem/181 | |
-| 52 | <img src="../../_assets/20.svg" height="16px"> | [Windy Path](https://acmicpc.net/problem/13740) | https://codeforces.com/gym/101201/problem/L | [source code](./windy-path/main.cpp) |
+| 52 | <img src="../../_assets/20.svg" height="16px"> | [Windy Path](https://acmicpc.net/problem/13740) | https://jungol.co.kr/problem/22963 | [source code](./windy-path/main.cpp) |
 | 53 | <img src="../../_assets/22.svg" height="16px"> | [조개 줍기](https://acmicpc.net/problem/14870) | https://qoj.ac/problem/23249 | [source code](./collecting-shells/main.cpp) |
 | 54 | <img src="../../_assets/17.svg" height="16px"> | [森林伐採 (Deforestation)](https://acmicpc.net/problem/15478) | https://qoj.ac/problem/23861 | [source code](./deforestation/main.cpp) |
 | 55 | <img src="../../_assets/21.svg" height="16px"> | [Dango Maker](https://acmicpc.net/problem/15555) | https://qoj.ac/problem/3125 | [source code](./dango-maker/main.cpp) |
@@ -102,7 +102,7 @@
 | 89 | <img src="../../_assets/24.svg" height="16px"> | [Compressed Spanning Subtrees](https://acmicpc.net/problem/19331) | https://qoj.ac/problem/11743 | |
 | 90 | <img src="../../_assets/20.svg" height="16px"> | [소가 길을 건너간 이유 2020](https://acmicpc.net/problem/19545) | https://jungol.co.kr/problem/19373 | [source code](./cow-crossing-road-2020/main.cpp) |
 | 91 | <img src="../../_assets/24.svg" height="16px"> | [Ancient Books](https://acmicpc.net/problem/20081) | https://qoj.ac/problem/2761 | |
-| 92 | <img src="../../_assets/22.svg" height="16px"> | [Martian DNA](https://acmicpc.net/problem/20084) | https://oj.uz/problem/view/IOI16_dna | |
+| 92 | <img src="../../_assets/22.svg" height="16px"> | [Martian DNA](https://acmicpc.net/problem/20084) | https://jungol.co.kr/problem/31417 | |
 | 93 | <img src="../../_assets/21.svg" height="16px"> | [Cup of Jamshid](https://acmicpc.net/problem/20092) | https://oj.uz/problem/view/IOI17_cup | [source code](./cup-of-jamshid/main.cpp) |
 | 94 | <img src="../../_assets/18.svg" height="16px"> | [Human Pyramid](https://acmicpc.net/problem/20220) | https://qoj.ac/problem/25924 | [source code](./human-pyramid/main.cpp) |
 | 95 | <img src="../../_assets/21.svg" height="16px"> | [Xortest Path](https://acmicpc.net/problem/20349) | https://qoj.ac/problem/877 | [source code](./xortest-path/main.cpp) |

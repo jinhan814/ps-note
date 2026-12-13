@@ -26,7 +26,7 @@
 | 11 | <img src="../../_assets/18.svg" height="16px"> | [Light Switching](https://acmicpc.net/problem/1395) | https://qoj.ac/problem/22353 | [source code](./light-switching/main.cpp) |
 | 12 | <img src="../../_assets/18.svg" height="16px"> | [반복 부분문자열](https://acmicpc.net/problem/1605) | https://qoj.ac/problem/17574 | |
 | 13 | <img src="../../_assets/18.svg" height="16px"> | [격자판 채우기](https://acmicpc.net/problem/1648) | - | |
-| 14 | <img src="../../_assets/18.svg" height="16px"> | [Sharks](https://acmicpc.net/problem/1671) | https://archive.topcoder.com/ProblemStatement/pm/7834 | |
+| 14 | <img src="../../_assets/18.svg" height="16px"> | [Sharks](https://acmicpc.net/problem/1671) | https://jungol.co.kr/problem/1174 | |
 | 15 | <img src="../../_assets/18.svg" height="16px"> | [Asteroids](https://acmicpc.net/problem/1867) | https://qoj.ac/problem/22729 | |
 | 16 | <img src="../../_assets/18.svg" height="16px"> | [도시 왕복하기 2](https://acmicpc.net/problem/2316) | - | |
 | 17 | <img src="../../_assets/18.svg" height="16px"> | [Suffix Array](https://acmicpc.net/problem/9248) | - | |
@@ -49,7 +49,7 @@
 | 34 | <img src="../../_assets/19.svg" height="16px"> | [Networks with Unidirectional Links](https://acmicpc.net/problem/3295) | https://jungol.co.kr/problem/11364 | |
 | 35 | <img src="../../_assets/19.svg" height="16px"> | [Admiral](https://acmicpc.net/problem/3640) | https://qoj.ac/problem/3564 | |
 | 36 | <img src="../../_assets/19.svg" height="16px"> | [Cat vs. Dog](https://acmicpc.net/problem/3683) | https://qoj.ac/problem/16077 | |
-| 37 | <img src="../../_assets/19.svg" height="16px"> | [K-th Number](https://acmicpc.net/problem/7469) | https://codeforces.com/gym/101648/problem/K | |
+| 37 | <img src="../../_assets/19.svg" height="16px"> | [K-th Number](https://acmicpc.net/problem/7469) | https://jungol.co.kr/problem/7088 | |
 | 38 | <img src="../../_assets/19.svg" height="16px"> | [Potężna tablica](https://acmicpc.net/problem/8462) | https://szkopul.edu.pl/problemset/problem/Zpb6Q_CDqYhnPFZW_UcQATWX/site/ | |
 | 39 | <img src="../../_assets/19.svg" height="16px"> | [Highway](https://acmicpc.net/problem/10254) | https://jungol.co.kr/problem/11373 | |
 | 40 | <img src="../../_assets/19.svg" height="16px"> | [Egg](https://acmicpc.net/problem/11012) | https://jungol.co.kr/problem/8401 | |
@@ -99,11 +99,11 @@
 | 21 | <img src="../../_assets/18.svg" height="16px"> | [뒤집기 K](https://acmicpc.net/problem/21162) | - | |
 | 22 | <img src="../../_assets/18.svg" height="16px"> | [pqbd](https://acmicpc.net/problem/25582) | - | |
 | 23 | <img src="../../_assets/19.svg" height="16px"> | [주차장](https://acmicpc.net/problem/1348) | https://archive.topcoder.com/ProblemStatement/pm/3530 | |
-| 24 | <img src="../../_assets/19.svg" height="16px"> | [Picture](https://acmicpc.net/problem/2185) | https://dmoj.ca/problem/ioi98p4 | |
+| 24 | <img src="../../_assets/19.svg" height="16px"> | [Picture](https://acmicpc.net/problem/2185) | https://jungol.co.kr/problem/1631 | |
 | 25 | <img src="../../_assets/19.svg" height="16px"> | [숫자판 만들기](https://acmicpc.net/problem/2365) | - | |
 | 26 | <img src="../../_assets/19.svg" height="16px"> | [Crosses and Crosses](https://acmicpc.net/problem/3596) | https://codeforces.com/gym/100078/problem/C | |
 | 27 | <img src="../../_assets/19.svg" height="16px"> | [Apteka](https://acmicpc.net/problem/8571) | https://szkopul.edu.pl/problemset/problem/mZDGm1hDFvHQwi1VEXmkuIZs/site/ | |
-| 28 | <img src="../../_assets/19.svg" height="16px"> | [Repeated Substrings](https://acmicpc.net/problem/10413) | https://open.kattis.com/problems/substrings | |
+| 28 | <img src="../../_assets/19.svg" height="16px"> | [Repeated Substrings](https://acmicpc.net/problem/10413) | https://jungol.co.kr/problem/18450 | |
 | 29 | <img src="../../_assets/19.svg" height="16px"> | [두부장수 장홍준 2](https://acmicpc.net/problem/11111) | - | |
 | 30 | <img src="../../_assets/19.svg" height="16px"> | [Grid](https://acmicpc.net/problem/11495) | https://jungol.co.kr/problem/10977 | |
 | 31 | <img src="../../_assets/19.svg" height="16px"> | [님 게임](https://acmicpc.net/problem/11694) | - | |
@@ -116,7 +116,7 @@
 | 38 | <img src="../../_assets/20.svg" height="16px"> | [내적](https://acmicpc.net/problem/24894) | - | |
 | 39 | <img src="../../_assets/20.svg" height="16px"> | [돌고래 사진](https://acmicpc.net/problem/32126) | - | |
 | 40 | <img src="../../_assets/21.svg" height="16px"> | [넓이](https://acmicpc.net/problem/1077) | https://archive.topcoder.com/ProblemStatement/pm/4559 | |
-| 41 | <img src="../../_assets/21.svg" height="16px"> | [제곱 ㄴㄴ](https://acmicpc.net/problem/1557) | https://archive.topcoder.com/ProblemStatement/pm/2342 | |
+| 41 | <img src="../../_assets/21.svg" height="16px"> | [제곱 ㄴㄴ](https://acmicpc.net/problem/1557) | https://jungol.co.kr/problem/4230 | |
 | 42 | <img src="../../_assets/21.svg" height="16px"> | [Queries](https://acmicpc.net/problem/1792) | https://qoj.ac/problem/12689 | |
 | 43 | <img src="../../_assets/21.svg" height="16px"> | [거리](https://acmicpc.net/problem/1830) | - | |
 | 44 | <img src="../../_assets/21.svg" height="16px"> | [Balls](https://acmicpc.net/problem/5254) | https://www.luogu.com.cn/problem/P8067 | |
@@ -134,6 +134,6 @@
 | 56 | <img src="../../_assets/22.svg" height="16px"> | [Split the sequence](https://acmicpc.net/problem/10067) | https://qoj.ac/problem/276 | |
 | 57 | <img src="../../_assets/22.svg" height="16px"> | [트리와 쿼리 9](https://acmicpc.net/problem/13518) | https://qoj.ac/problem/18812 | |
 | 58 | <img src="../../_assets/22.svg" height="16px"> | [이항 계수 6](https://acmicpc.net/problem/14854) | - | |
-| 59 | <img src="../../_assets/22.svg" height="16px"> | [Avoiding Airports](https://acmicpc.net/problem/15111) | https://codeforces.com/gym/101615/problem/H | |
+| 59 | <img src="../../_assets/22.svg" height="16px"> | [Avoiding Airports](https://acmicpc.net/problem/15111) | https://jungol.co.kr/problem/13960 | |
 | 60 | <img src="../../_assets/22.svg" height="16px"> | [Inversions](https://acmicpc.net/problem/16418) | https://codeforces.com/gym/101982/problem/I | |
 | 61 | <img src="../../_assets/22.svg" height="16px"> | [울타리](https://acmicpc.net/problem/19586) | - | |
