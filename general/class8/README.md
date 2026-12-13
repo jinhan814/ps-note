@@ -99,7 +99,7 @@
 | 21 | <img src="../../_assets/21.svg" height="16px"> | [Jong Hyok and String](https://acmicpc.net/problem/19515) | https://qoj.ac/problem/12930 | |
 | 22 | <img src="../../_assets/21.svg" height="16px"> | [물건 가져가기](https://acmicpc.net/problem/19579) | - | |
 | 23 | <img src="../../_assets/21.svg" height="16px"> | [The Center Must Stand Out](https://acmicpc.net/problem/24915) | https://jungol.co.kr/problem/6122 | |
-| 24 | <img src="../../_assets/21.svg" height="16px"> | [Homework Farming](https://solved.ac/p/100910) | - | |
+| 24 | <img src="../../_assets/21.svg" height="16px"> | [Homework Farming](https://doj.kr/ko/problems/910) | https://doj.kr/ko/problems/910 | |
 | 25 | <img src="../../_assets/22.svg" height="16px"> | [Antenna](https://acmicpc.net/problem/3333) | https://qoj.ac/problem/17234 | |
 | 26 | <img src="../../_assets/22.svg" height="16px"> | [Machine Works](https://acmicpc.net/problem/4220) | https://qoj.ac/problem/10468 | |
 | 27 | <img src="../../_assets/22.svg" height="16px"> | [Yin and Yang](https://acmicpc.net/problem/5825) | https://qoj.ac/problem/21359 | |
@@ -113,7 +113,7 @@
 | 35 | <img src="../../_assets/22.svg" height="16px"> | [Moving Logs](https://acmicpc.net/problem/23244) | https://qoj.ac/problem/25793 | |
 | 36 | <img src="../../_assets/22.svg" height="16px"> | [가채점](https://acmicpc.net/problem/25546) | - | |
 | 37 | <img src="../../_assets/22.svg" height="16px"> | [Empty Quadrilaterals](https://acmicpc.net/problem/26104) | https://qoj.ac/problem/5079 | |
-| 38 | <img src="../../_assets/22.svg" height="16px"> | [Zygarde Gyeonggwak Forme](https://solved.ac/p/100751) | - | |
+| 38 | <img src="../../_assets/22.svg" height="16px"> | [Zygarde Gyeonggwak Forme](https://doj.kr/ko/problems/751) | https://doj.kr/ko/problems/751 | |
 | 39 | <img src="../../_assets/23.svg" height="16px"> | [Mothy](https://acmicpc.net/problem/2125) | https://codeforces.com/gym/101467/problem/E | |
 | 40 | <img src="../../_assets/23.svg" height="16px"> | [Palindromes](https://acmicpc.net/problem/10066) | https://qoj.ac/problem/275 | |
 | 41 | <img src="../../_assets/23.svg" height="16px"> | [트리와 쿼리 4](https://acmicpc.net/problem/13513) | https://qoj.ac/problem/18807 | |
