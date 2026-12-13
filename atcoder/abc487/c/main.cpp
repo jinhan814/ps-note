@@ -2,7 +2,7 @@
 using namespace std;
 
 auto sol = [](int n, auto v) {
-	vector d(n, vector(n, -1)); d[0][0] = 0;
+	vector d(n, vector(n, -1)); d[0][0] = 1;
 	vector q(1, pair(0, 0));
 	while (q.size()) {
 		vector nq(0, pair(0, 0));
