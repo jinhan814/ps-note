@@ -40,8 +40,8 @@
 | 27 | <img src="../../_assets/19.svg" height="16px"> | [장비를 정지합니다](https://acmicpc.net/problem/7981) | https://qoj.ac/problem/11576 | [source code](./hydra/main.cpp) |
 | 28 | <img src="../../_assets/21.svg" height="16px"> | [Hamsters](https://acmicpc.net/problem/8190) | https://qoj.ac/problem/571 | [source code](./hamsters/main.cpp) |
 | 29 | <img src="../../_assets/18.svg" height="16px"> | [Lollipop](https://acmicpc.net/problem/8203) | https://qoj.ac/problem/9509 | [source code](./lollipop/main.cpp) |
-| 30 | <img src="../../_assets/22.svg" height="16px"> | [Cloakroom](https://acmicpc.net/problem/8227) | https://qoj.ac/problem/13302 | [source code](./cloakroom/main.cpp) |
-| 31 | <img src="../../_assets/18.svg" height="16px"> | [Red John Game](https://acmicpc.net/problem/9270) | https://qoj.ac/problem/15747 | [source code](./red-john-game/main.cpp) |
+| 30 | <img src="../../_assets/21.svg" height="16px"> | [Cloakroom](https://acmicpc.net/problem/8227) | https://qoj.ac/problem/13302 | [source code](./cloakroom/main.cpp) |
+| 31 | <img src="../../_assets/19.svg" height="16px"> | [Red John Game](https://acmicpc.net/problem/9270) | https://qoj.ac/problem/15747 | [source code](./red-john-game/main.cpp) |
 | 32 | <img src="../../_assets/21.svg" height="16px"> | [小籠包 (Xiao Long Bao)](https://acmicpc.net/problem/10044) | https://qoj.ac/problem/23838 | [source code](./xiao-long-bao/main.cpp) |
 | 33 | <img src="../../_assets/17.svg" height="16px"> | [Computer Network](https://acmicpc.net/problem/10094) | https://jungol.co.kr/problem/3725 | [source code](./computer-network/main.cpp) |
 | 34 | <img src="../../_assets/18.svg" height="16px"> | [Lazy Fox](https://acmicpc.net/problem/10108) | https://qoj.ac/problem/20423 | [source code](./lazy-fox/main.cpp) |
@@ -124,7 +124,7 @@
 | 111 | <img src="../../_assets/20.svg" height="16px"> | [King](https://acmicpc.net/problem/23458) | https://qoj.ac/problem/5045 | [source code](./king/main.cpp) |
 | 112 | <img src="../../_assets/20.svg" height="16px"> | [Misunderstood Missing](https://acmicpc.net/problem/23668) | https://qoj.ac/problem/10210 | |
 | 113 | <img src="../../_assets/18.svg" height="16px"> | [Vertex Merge Game](https://acmicpc.net/problem/23736) | - | [source code](./vertex-merge-game/main.cpp) |
-| 114 | <img src="../../_assets/20.svg" height="16px"> | [Leader-based Team Distribution](https://acmicpc.net/problem/23750) | - | |
+| 114 | <img src="../../_assets/21.svg" height="16px"> | [Leader-based Team Distribution](https://acmicpc.net/problem/23750) | - | |
 | 115 | <img src="../../_assets/18.svg" height="16px"> | [카드컨트롤 (Hard)](https://acmicpc.net/problem/23755) | - | [source code](./card-control-hard/main.cpp) |
 | 116 | <img src="../../_assets/20.svg" height="16px"> | [괄호 문자열 이동하기](https://acmicpc.net/problem/23763) | - | [source code](./moving-bracket-string/main.cpp) |
 | 117 | <img src="../../_assets/20.svg" height="16px"> | [Paired Up](https://acmicpc.net/problem/23872) | https://qoj.ac/problem/2152 | [source code](./paired-up/main.cpp) |
@@ -143,7 +143,7 @@
 | 130 | <img src="../../_assets/18.svg" height="16px"> | [GCD Harmony](https://acmicpc.net/problem/25229) | https://qoj.ac/problem/4229 | |
 | 131 | <img src="../../_assets/22.svg" height="16px"> | [편지 배달](https://acmicpc.net/problem/25322) | https://jungol.co.kr/problem/9748 | |
 | 132 | <img src="../../_assets/16.svg" height="16px"> | [수 정렬하기, 근데 이제 제곱수를 곁들인](https://acmicpc.net/problem/25323) | https://jungol.co.kr/problem/9749 | [source code](./sort-with-squares/main.cpp) |
-| 133 | <img src="../../_assets/22.svg" height="16px"> | [니은숲 예술가](https://acmicpc.net/problem/25384) | https://qoj.ac/problem/16888 | [source code](./nieun-forest-artist/main.cpp) |
+| 133 | <img src="../../_assets/21.svg" height="16px"> | [니은숲 예술가](https://acmicpc.net/problem/25384) | https://qoj.ac/problem/16888 | [source code](./nieun-forest-artist/main.cpp) |
 | 134 | <img src="../../_assets/20.svg" height="16px"> | [대충 카드로 몬스터 잡는 게임](https://acmicpc.net/problem/25389) | https://qoj.ac/problem/16893 | [source code](./card-monster-game/main.cpp) |
 | 135 | <img src="../../_assets/22.svg" height="16px"> | [Traveling Junkman Problem](https://acmicpc.net/problem/25390) | https://qoj.ac/problem/16894 | |
 | 136 | <img src="../../_assets/23.svg" height="16px"> | [디지털 회로](https://acmicpc.net/problem/25441) | https://qoj.ac/problem/4564 | |
@@ -173,7 +173,7 @@
 | 160 | <img src="../../_assets/22.svg" height="16px"> | [Introversion](https://acmicpc.net/problem/30327) | https://qoj.ac/problem/15189 | [source code](./introversion/main.cpp) |
 | 161 | <img src="../../_assets/18.svg" height="16px"> | [Server Overload](https://acmicpc.net/problem/30452) | https://qoj.ac/problem/25819 | [source code](./server-overload/main.cpp) |
 | 162 | <img src="../../_assets/17.svg" height="16px"> | [Sakura Reflection](https://acmicpc.net/problem/30788) | - | [source code](./sakura-reflection/main.cpp) |
-| 163 | <img src="../../_assets/18.svg" height="16px"> | [M. S. I. S.](https://acmicpc.net/problem/30859) | https://qoj.ac/problem/7952 | [source code](./msis/main.cpp) |
+| 163 | <img src="../../_assets/19.svg" height="16px"> | [M. S. I. S.](https://acmicpc.net/problem/30859) | https://qoj.ac/problem/7952 | [source code](./msis/main.cpp) |
 | 164 | <img src="../../_assets/19.svg" height="16px"> | [Special Numbers](https://acmicpc.net/problem/30861) | https://qoj.ac/problem/7954 | [source code](./special-numbers/main.cpp) |
 | 165 | <img src="../../_assets/17.svg" height="16px"> | [두 팀으로 나누기](https://acmicpc.net/problem/30896) | - | [source code](./split-two-teams/main.cpp) |
 | 166 | <img src="../../_assets/21.svg" height="16px"> | [C.S.G.](https://acmicpc.net/problem/31007) | - | |

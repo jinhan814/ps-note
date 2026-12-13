@@ -27,7 +27,7 @@
 | 14 | <img src="../../_assets/23.svg" height="16px"> | [Insider’s Information](https://acmicpc.net/problem/11474) | https://qoj.ac/problem/12743 | |
 | 15 | <img src="../../_assets/20.svg" height="16px"> | [ENDOR](https://acmicpc.net/problem/11814) | https://qoj.ac/problem/13773 | |
 | 16 | <img src="../../_assets/16.svg" height="16px"> | [짝합 수열](https://acmicpc.net/problem/12103) | https://qoj.ac/problem/11571 | [source code](./k-even-sequence/main.cpp) |
-| 17 | <img src="../../_assets/25.svg" height="16px"> | [Merlin QA](https://acmicpc.net/problem/12126) | https://qoj.ac/problem/5985 | |
+| 17 | <img src="../../_assets/24.svg" height="16px"> | [Merlin QA](https://acmicpc.net/problem/12126) | https://qoj.ac/problem/5985 | |
 | 18 | <img src="../../_assets/14.svg" height="16px"> | [좋아하는 배열](https://acmicpc.net/problem/12911) | https://archive.topcoder.com/ProblemStatement/pm/14186 | |
 | 19 | <img src="../../_assets/22.svg" height="16px"> | [이진 탐색](https://acmicpc.net/problem/13121) | - | |
 | 20 | <img src="../../_assets/23.svg" height="16px"> | [보드 색칠하기](https://acmicpc.net/problem/13444) | https://archive.topcoder.com/ProblemStatement/pm/11534 | |
@@ -101,7 +101,7 @@
 | 88 | <img src="../../_assets/16.svg" height="16px"> | [Y](https://acmicpc.net/problem/24545) | - | [source code](./y/main.cpp) |
 | 89 | <img src="../../_assets/21.svg" height="16px"> | [XOR Island](https://acmicpc.net/problem/24592) | https://qoj.ac/problem/2906 | |
 | 90 | <img src="../../_assets/21.svg" height="16px"> | [Soccer Match](https://acmicpc.net/problem/24707) | https://qoj.ac/problem/2605 | |
-| 91 | <img src="../../_assets/23.svg" height="16px"> | [Team Change](https://acmicpc.net/problem/24761) | https://qoj.ac/problem/2968 | |
+| 91 | <img src="../../_assets/22.svg" height="16px"> | [Team Change](https://acmicpc.net/problem/24761) | https://qoj.ac/problem/2968 | |
 | 92 | <img src="../../_assets/18.svg" height="16px"> | [용암 점프](https://acmicpc.net/problem/24916) | - | [source code](./lava-jump/main.cpp) |
 | 93 | <img src="../../_assets/24.svg" height="16px"> | [Planning Railroad Discontinuation](https://acmicpc.net/problem/24961) | https://qoj.ac/problem/3798 | |
 | 94 | <img src="../../_assets/20.svg" height="16px"> | [마법 구슬 찾기](https://acmicpc.net/problem/25022) | https://qoj.ac/problem/4098 | |
@@ -181,7 +181,7 @@
 | 168 | <img src="../../_assets/21.svg" height="16px"> | [자동 광고 배치 시스템](https://acmicpc.net/problem/34096) | https://qoj.ac/problem/17986 | |
 | 169 | <img src="../../_assets/23.svg" height="16px"> | [Ambulance](https://acmicpc.net/problem/34106) | https://qoj.ac/problem/11404 | |
 | 170 | <img src="../../_assets/23.svg" height="16px"> | [안정적인 구조](https://acmicpc.net/problem/34140) | https://qoj.ac/problem/17851 | |
-| 171 | <img src="../../_assets/22.svg" height="16px"> | [거짓말쟁이](https://acmicpc.net/problem/34149) | - | |
+| 171 | <img src="../../_assets/23.svg" height="16px"> | [거짓말쟁이](https://acmicpc.net/problem/34149) | - | |
 | 172 | <img src="../../_assets/21.svg" height="16px"> | [감그레이](https://acmicpc.net/problem/34159) | - | |
 | 173 | <img src="../../_assets/19.svg" height="16px"> | [콜라가 좋아](https://acmicpc.net/problem/34164) | - | [source code](./i-like-cola/main.cpp) |
 | 174 | <img src="../../_assets/21.svg" height="16px"> | [Souvenirs](https://acmicpc.net/problem/34214) | https://qoj.ac/problem/13902 | |
