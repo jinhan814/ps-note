@@ -87,7 +87,7 @@
 | 9 | <img src="../../_assets/20.svg" height="16px"> | [구간 합 최대? 2](https://acmicpc.net/problem/15561) | - | |
 | 10 | <img src="../../_assets/20.svg" height="16px"> | [전깃줄 연결](https://acmicpc.net/problem/25492) | - | |
 | 11 | <img src="../../_assets/21.svg" height="16px"> | [스타 대결](https://acmicpc.net/problem/1031) | https://www.luogu.com.cn/problem/P1418 | |
-| 12 | <img src="../../_assets/21.svg" height="16px"> | [Just A Few More Triangles!](https://acmicpc.net/problem/5051) | https://open.kattis.com/problems/moretriangles | |
+| 12 | <img src="../../_assets/21.svg" height="16px"> | [Just A Few More Triangles!](https://acmicpc.net/problem/5051) | https://codeforces.com/gym/100494/problem/J | |
 | 13 | <img src="../../_assets/21.svg" height="16px"> | [Key](https://acmicpc.net/problem/7501) | https://eolymp.com/en/problems/1241 | |
 | 14 | <img src="../../_assets/21.svg" height="16px"> | [Tile Cutting](https://acmicpc.net/problem/10793) | https://qoj.ac/problem/4685 | |
 | 15 | <img src="../../_assets/21.svg" height="16px"> | [Horses](https://acmicpc.net/problem/10922) | https://qoj.ac/problem/2788 | |

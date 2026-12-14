@@ -35,7 +35,7 @@
 | 20 | <img src="../../_assets/18.svg" height="16px"> | [책 구매하기 3](https://acmicpc.net/problem/11407) | - | |
 | 21 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 5](https://acmicpc.net/problem/11408) | - | |
 | 22 | <img src="../../_assets/18.svg" height="16px"> | [XOR](https://acmicpc.net/problem/12844) | - | |
-| 23 | <img src="../../_assets/18.svg" height="16px"> | [다각형 게임](https://acmicpc.net/problem/13034) | https://archive.topcoder.com/ProblemStatement/pm/13204 | |
+| 23 | <img src="../../_assets/18.svg" height="16px"> | [다각형 게임](https://acmicpc.net/problem/13034) | https://www.spoj.com/problems/HCT00001/ | |
 | 24 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 1](https://acmicpc.net/problem/13537) | https://qoj.ac/problem/18759 | [source code](./sequence-and-query-1/main.cpp) |
 | 25 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 3](https://acmicpc.net/problem/13544) | https://qoj.ac/problem/18761 | |
 | 26 | <img src="../../_assets/18.svg" height="16px"> | [주식회사 승범이네](https://acmicpc.net/problem/16404) | https://qoj.ac/problem/16671 | |

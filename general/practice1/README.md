@@ -17,7 +17,7 @@
 | 4 | <img src="../../_assets/18.svg" height="16px"> | [랩싸기](https://acmicpc.net/problem/1804) | https://qoj.ac/problem/22630 | [source code](./lazy-cows/main.cpp) |
 | 5 | <img src="../../_assets/18.svg" height="16px"> | [두 수열](https://acmicpc.net/problem/2192) | https://www.luogu.com.cn/problem/P1846 | [source code](./two-sequences/main.cpp) |
 | 6 | <img src="../../_assets/19.svg" height="16px"> | [트리 만들기](https://acmicpc.net/problem/2255) | - | [source code](./tree-making/main.cpp) |
-| 7 | <img src="../../_assets/23.svg" height="16px"> | [거울2](https://acmicpc.net/problem/2347) | https://dmoj.ca/problem/btoi01p3 | |
+| 7 | <img src="../../_assets/23.svg" height="16px"> | [거울2](https://acmicpc.net/problem/2347) | https://www.luogu.com.cn/problem/P10612 | |
 | 8 | <img src="../../_assets/20.svg" height="16px"> | [신호 장애](https://acmicpc.net/problem/2431) | https://qoj.ac/problem/16241 | [source code](./signal-interference/main.cpp) |
 | 9 | <img src="../../_assets/17.svg" height="16px"> | [초고속철도](https://acmicpc.net/problem/2543) | https://qoj.ac/problem/23509 | [source code](./high-speed-rail/main.cpp) |
 | 10 | <img src="../../_assets/16.svg" height="16px"> | [2,3 거듭제곱의 합](https://acmicpc.net/problem/2727) | https://qoj.ac/problem/1473 | [source code](./sum-of-powers-of-2-3/main.cpp) |
