@@ -35,9 +35,9 @@
 | 20 | <img src="../../_assets/20.svg" height="16px"> | [트리와 쿼리 1](https://acmicpc.net/problem/13510) | https://qoj.ac/problem/18804 | |
 | 21 | <img src="../../_assets/20.svg" height="16px"> | [수열과 쿼리 13](https://acmicpc.net/problem/13925) | https://qoj.ac/problem/18771 | |
 | 22 | <img src="../../_assets/20.svg" height="16px"> | [티떱랜드](https://acmicpc.net/problem/14177) | https://codeforces.com/contest/321/problem/E | |
-| 23 | <img src="../../_assets/20.svg" height="16px"> | [큰 수 곱셈 (2)](https://acmicpc.net/problem/15576) | - | |
+| 23 | <img src="../../_assets/20.svg" height="16px"> | [큰 수 곱셈 (2)](https://acmicpc.net/problem/15576) | https://eolymp.com/en/problems/317 | |
 | 24 | <img src="../../_assets/20.svg" height="16px"> | [Boomerangs](https://acmicpc.net/problem/16583) | https://qoj.ac/problem/13163 | |
-| 25 | <img src="../../_assets/20.svg" height="16px"> | [연속합과 쿼리](https://acmicpc.net/problem/16993) | - | |
+| 25 | <img src="../../_assets/20.svg" height="16px"> | [연속합과 쿼리](https://acmicpc.net/problem/16993) | https://www.spoj.com/problems/GSS1/ | |
 | 26 | <img src="../../_assets/20.svg" height="16px"> | [르모앙의 추측](https://acmicpc.net/problem/17134) | - | |
 | 27 | <img src="../../_assets/20.svg" height="16px"> | [Needle](https://acmicpc.net/problem/20176) | https://qoj.ac/problem/2529 | |
 | 28 | <img src="../../_assets/20.svg" height="16px"> | [반 나누기 (Hard)](https://acmicpc.net/problem/31397) | - | |
@@ -46,7 +46,7 @@
 | 31 | <img src="../../_assets/21.svg" height="16px"> | [Wall](https://acmicpc.net/problem/10070) | https://qoj.ac/problem/1147 | |
 | 32 | <img src="../../_assets/21.svg" height="16px"> | [금광](https://acmicpc.net/problem/10167) | https://qoj.ac/problem/23200 | [source code](./gold-mine/main.cpp) |
 | 33 | <img src="../../_assets/21.svg" height="16px"> | [Branch Assignment](https://acmicpc.net/problem/12766) | https://qoj.ac/problem/4363 | |
-| 34 | <img src="../../_assets/21.svg" height="16px"> | [반평면 땅따먹기](https://acmicpc.net/problem/12795) | - | |
+| 34 | <img src="../../_assets/21.svg" height="16px"> | [반평면 땅따먹기](https://acmicpc.net/problem/12795) | https://cses.fi/problemset/task/3429 | |
 | 35 | <img src="../../_assets/21.svg" height="16px"> | [Range GCD](https://acmicpc.net/problem/12858) | - | |
 | 36 | <img src="../../_assets/21.svg" height="16px"> | [수열과 쿼리 10](https://acmicpc.net/problem/13557) | https://qoj.ac/problem/18768 | |
 | 37 | <img src="../../_assets/21.svg" height="16px"> | [gcd(n, k) = 1](https://acmicpc.net/problem/13926) | - | |
@@ -82,12 +82,12 @@
 | 4 | <img src="../../_assets/20.svg" height="16px"> | [STEP](https://acmicpc.net/problem/2849) | https://qoj.ac/problem/17010 | |
 | 5 | <img src="../../_assets/20.svg" height="16px"> | [Crucial Links](https://acmicpc.net/problem/5651) | - | |
 | 6 | <img src="../../_assets/20.svg" height="16px"> | [Divisions](https://acmicpc.net/problem/10854) | https://qoj.ac/problem/19166 | |
-| 7 | <img src="../../_assets/20.svg" height="16px"> | [수열의 OR 점수](https://acmicpc.net/problem/13262) | - | |
+| 7 | <img src="../../_assets/20.svg" height="16px"> | [수열의 OR 점수](https://acmicpc.net/problem/13262) | https://www.codechef.com/problems/CHEFAOR | |
 | 8 | <img src="../../_assets/20.svg" height="16px"> | [트리와 쿼리 3](https://acmicpc.net/problem/13512) | https://qoj.ac/problem/18806 | |
 | 9 | <img src="../../_assets/20.svg" height="16px"> | [구간 합 최대? 2](https://acmicpc.net/problem/15561) | - | |
 | 10 | <img src="../../_assets/20.svg" height="16px"> | [전깃줄 연결](https://acmicpc.net/problem/25492) | - | |
-| 11 | <img src="../../_assets/21.svg" height="16px"> | [스타 대결](https://acmicpc.net/problem/1031) | - | |
-| 12 | <img src="../../_assets/21.svg" height="16px"> | [Just A Few More Triangles!](https://acmicpc.net/problem/5051) | https://codeforces.com/gym/100494/problem/J | |
+| 11 | <img src="../../_assets/21.svg" height="16px"> | [스타 대결](https://acmicpc.net/problem/1031) | https://www.luogu.com.cn/problem/P1418 | |
+| 12 | <img src="../../_assets/21.svg" height="16px"> | [Just A Few More Triangles!](https://acmicpc.net/problem/5051) | https://open.kattis.com/problems/moretriangles | |
 | 13 | <img src="../../_assets/21.svg" height="16px"> | [Key](https://acmicpc.net/problem/7501) | https://eolymp.com/en/problems/1241 | |
 | 14 | <img src="../../_assets/21.svg" height="16px"> | [Tile Cutting](https://acmicpc.net/problem/10793) | https://qoj.ac/problem/4685 | |
 | 15 | <img src="../../_assets/21.svg" height="16px"> | [Horses](https://acmicpc.net/problem/10922) | https://qoj.ac/problem/2788 | |

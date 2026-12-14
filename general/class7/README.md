@@ -38,7 +38,7 @@
 | 23 | <img src="../../_assets/18.svg" height="16px"> | [다각형 게임](https://acmicpc.net/problem/13034) | https://archive.topcoder.com/ProblemStatement/pm/13204 | |
 | 24 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 1](https://acmicpc.net/problem/13537) | https://qoj.ac/problem/18759 | [source code](./sequence-and-query-1/main.cpp) |
 | 25 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 3](https://acmicpc.net/problem/13544) | https://qoj.ac/problem/18761 | |
-| 26 | <img src="../../_assets/18.svg" height="16px"> | [주식회사 승범이네](https://acmicpc.net/problem/16404) | - | |
+| 26 | <img src="../../_assets/18.svg" height="16px"> | [주식회사 승범이네](https://acmicpc.net/problem/16404) | https://qoj.ac/problem/16671 | |
 | 27 | <img src="../../_assets/18.svg" height="16px"> | [핌버](https://acmicpc.net/problem/16877) | https://www.spoj.com/problems/ADAFIMBR/ | |
 | 28 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 20](https://acmicpc.net/problem/16903) | https://qoj.ac/problem/18778 | |
 | 29 | <img src="../../_assets/18.svg" height="16px"> | [성대나라의 물탱크](https://acmicpc.net/problem/18227) | - | |
@@ -77,7 +77,7 @@
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
 | 1 | <img src="../../_assets/16.svg" height="16px"> | [팰린드롬??](https://acmicpc.net/problem/11046) | - | |
-| 2 | <img src="../../_assets/16.svg" height="16px"> | [가장 긴 팰린드롬 부분 문자열](https://acmicpc.net/problem/13275) | - | |
+| 2 | <img src="../../_assets/16.svg" height="16px"> | [가장 긴 팰린드롬 부분 문자열](https://acmicpc.net/problem/13275) | https://www.spoj.com/problems/LPS/ | |
 | 3 | <img src="../../_assets/16.svg" height="16px"> | [통신망 분할](https://acmicpc.net/problem/17398) | - | |
 | 4 | <img src="../../_assets/17.svg" height="16px"> | [부분 염기서열](https://acmicpc.net/problem/2020) | - | |
 | 5 | <img src="../../_assets/17.svg" height="16px"> | [Polygon](https://acmicpc.net/problem/2244) | https://qoj.ac/problem/13804 | |
@@ -106,7 +106,7 @@
 | 28 | <img src="../../_assets/19.svg" height="16px"> | [Repeated Substrings](https://acmicpc.net/problem/10413) | https://jungol.co.kr/problem/18450 | |
 | 29 | <img src="../../_assets/19.svg" height="16px"> | [두부장수 장홍준 2](https://acmicpc.net/problem/11111) | - | |
 | 30 | <img src="../../_assets/19.svg" height="16px"> | [격자 0 만들기](https://acmicpc.net/problem/11495) | https://jungol.co.kr/problem/10977 | |
-| 31 | <img src="../../_assets/19.svg" height="16px"> | [님 게임](https://acmicpc.net/problem/11694) | - | |
+| 31 | <img src="../../_assets/19.svg" height="16px"> | [님 게임](https://acmicpc.net/problem/11694) | https://lightoj.com/problem/1253 | |
 | 32 | <img src="../../_assets/19.svg" height="16px"> | [Blowing Candles](https://acmicpc.net/problem/15420) | https://qoj.ac/problem/3183 | |
 | 33 | <img src="../../_assets/19.svg" height="16px"> | [트리와 색깔](https://acmicpc.net/problem/15899) | https://jungol.co.kr/problem/3602 | |
 | 34 | <img src="../../_assets/19.svg" height="16px"> | [줄넘기](https://acmicpc.net/problem/24941) | - | |

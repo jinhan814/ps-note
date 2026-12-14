@@ -56,7 +56,7 @@
 | 41 | <img src="../../_assets/25.svg" height="16px"> | [Jungle Outpost](https://acmicpc.net/problem/3527) | https://jungol.co.kr/problem/12565 | |
 | 42 | <img src="../../_assets/25.svg" height="16px"> | [Fireworks](https://acmicpc.net/problem/12736) | https://qoj.ac/problem/3 | |
 | 43 | <img src="../../_assets/25.svg" height="16px"> | [트리와 쿼리 11](https://acmicpc.net/problem/13539) | https://qoj.ac/problem/18814 | |
-| 44 | <img src="../../_assets/25.svg" height="16px"> | [5차원 구사과 초콜릿](https://acmicpc.net/problem/13727) | - | |
+| 44 | <img src="../../_assets/25.svg" height="16px"> | [5차원 구사과 초콜릿](https://acmicpc.net/problem/13727) | https://www.codechef.com/problems/DMCS | |
 | 45 | <img src="../../_assets/25.svg" height="16px"> | [Dev, Please Add This!](https://acmicpc.net/problem/14737) | https://qoj.ac/problem/18881 | |
 | 46 | <img src="../../_assets/25.svg" height="16px"> | [Revenge of the Broken Door](https://acmicpc.net/problem/15521) | https://atcoder.jp/contests/jag2017autumn/tasks/jag2017autumn_d | |
 | 47 | <img src="../../_assets/25.svg" height="16px"> | [Four-Coloring](https://acmicpc.net/problem/16746) | https://qoj.ac/problem/3318 | |
