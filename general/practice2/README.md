@@ -111,7 +111,7 @@
 | 98 | <img src="../../_assets/16.svg" height="16px"> | [조약돌](https://acmicpc.net/problem/25378) | https://qoj.ac/problem/23318 | |
 | 99 | <img src="../../_assets/20.svg" height="16px"> | [구간 나누기](https://acmicpc.net/problem/25414) | https://codeforces.com/gym/103202/problem/L | |
 | 100 | <img src="../../_assets/19.svg" height="16px"> | [Just Another Edge](https://acmicpc.net/problem/26411) | https://qoj.ac/problem/9366 | |
-| 101 | <img src="../../_assets/21.svg" height="16px"> | [Sloppy city planning](https://acmicpc.net/problem/26468) | https://www.luogu.com.cn/problem/P18293 | |
+| 101 | <img src="../../_assets/21.svg" height="16px"> | [Sloppy city planning](https://acmicpc.net/problem/26468) | https://qoj.ac/problem/10061 | |
 | 102 | <img src="../../_assets/13.svg" height="16px"> | [시로코와 은행털기](https://acmicpc.net/problem/26607) | - | [source code](./shiroko-bank-robbery/main.cpp) |
 | 103 | <img src="../../_assets/20.svg" height="16px"> | [White-Black Tree](https://acmicpc.net/problem/26860) | https://qoj.ac/problem/4589 | |
 | 104 | <img src="../../_assets/16.svg" height="16px"> | [Dice Grid](https://acmicpc.net/problem/26866) | https://qoj.ac/problem/5269 | [source code](./dice-grid/main.cpp) |
