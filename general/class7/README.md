@@ -54,7 +54,7 @@
 | 39 | <img src="../../_assets/19.svg" height="16px"> | [고속도로](https://acmicpc.net/problem/10254) | https://judge.yosupo.jp/problem/furthest_pair | |
 | 40 | <img src="../../_assets/19.svg" height="16px"> | [Egg](https://acmicpc.net/problem/11012) | https://jungol.co.kr/problem/8401 | |
 | 41 | <img src="../../_assets/19.svg" height="16px"> | [No Cheating (Large)](https://acmicpc.net/problem/11014) | https://qoj.ac/problem/5769 | |
-| 42 | <img src="../../_assets/19.svg" height="16px"> | [서로 다른 부분 문자열의 개수 2](https://acmicpc.net/problem/11479) | https://atcoder.jp/contests/practice2/tasks/practice2_i | |
+| 42 | <img src="../../_assets/19.svg" height="16px"> | [서로 다른 부분 문자열의 개수 2](https://acmicpc.net/problem/11479) | https://judge.yosupo.jp/problem/number_of_substrings | |
 | 43 | <img src="../../_assets/19.svg" height="16px"> | [Wall Making Game](https://acmicpc.net/problem/11717) | https://qoj.ac/problem/137 | [source code](./wall-making-game/main.cpp) |
 | 44 | <img src="../../_assets/19.svg" height="16px"> | [나무 자르기](https://acmicpc.net/problem/13263) | https://codeforces.com/contest/319/problem/C | |
 | 45 | <img src="../../_assets/19.svg" height="16px"> | [수열과 쿼리 5](https://acmicpc.net/problem/13547) | https://qoj.ac/problem/18763 | |
