@@ -65,7 +65,7 @@
 | 50 | <img src="../../_assets/23.svg" height="16px"> | [공룡 발자국](https://acmicpc.net/problem/15974) | https://qoj.ac/problem/23255 | [source code](./dinosaur-footprint/main.cpp) |
 | 51 | <img src="../../_assets/23.svg" height="16px"> | [Coloring Roads](https://acmicpc.net/problem/16181) | https://qoj.ac/problem/17862 | |
 | 52 | <img src="../../_assets/23.svg" height="16px"> | [히스토그램에서 가장 큰 직사각형과 쿼리](https://acmicpc.net/problem/16977) | https://codeforces.com/contest/484/problem/E | |
-| 53 | <img src="../../_assets/23.svg" height="16px"> | [최단경로와 쿼리](https://acmicpc.net/problem/18253) | - | |
+| 53 | <img src="../../_assets/23.svg" height="16px"> | [최단경로와 쿼리](https://acmicpc.net/problem/18253) | https://qoj.ac/problem/671 | |
 | 54 | <img src="../../_assets/23.svg" height="16px"> | [바보 자물쇠](https://acmicpc.net/problem/28329) | https://qoj.ac/problem/19963 | |
 | 55 | <img src="../../_assets/24.svg" height="16px"> | [Hard Life](https://acmicpc.net/problem/3611) | https://jungol.co.kr/problem/12518 | |
 | 56 | <img src="../../_assets/24.svg" height="16px"> | [Holiday](https://acmicpc.net/problem/10076) | https://qoj.ac/problem/1151 | |

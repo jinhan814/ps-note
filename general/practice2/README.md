@@ -109,7 +109,7 @@
 | 96 | <img src="../../_assets/20.svg" height="16px"> | [Leaderboard Effect](https://acmicpc.net/problem/25230) | https://qoj.ac/problem/4230 | |
 | 97 | <img src="../../_assets/21.svg" height="16px"> | [트리 자르기 게임](https://acmicpc.net/problem/25349) | - | |
 | 98 | <img src="../../_assets/16.svg" height="16px"> | [조약돌](https://acmicpc.net/problem/25378) | https://qoj.ac/problem/23318 | |
-| 99 | <img src="../../_assets/20.svg" height="16px"> | [구간 나누기](https://acmicpc.net/problem/25414) | - | |
+| 99 | <img src="../../_assets/20.svg" height="16px"> | [구간 나누기](https://acmicpc.net/problem/25414) | https://codeforces.com/gym/103202/problem/L | |
 | 100 | <img src="../../_assets/19.svg" height="16px"> | [Just Another Edge](https://acmicpc.net/problem/26411) | https://qoj.ac/problem/9366 | |
 | 101 | <img src="../../_assets/21.svg" height="16px"> | [Sloppy city planning](https://acmicpc.net/problem/26468) | https://www.luogu.com.cn/problem/P18293 | |
 | 102 | <img src="../../_assets/13.svg" height="16px"> | [시로코와 은행털기](https://acmicpc.net/problem/26607) | - | [source code](./shiroko-bank-robbery/main.cpp) |
