@@ -64,19 +64,19 @@
 | 49 | <img src="../../_assets/25.svg" height="16px"> | [꽃집](https://acmicpc.net/problem/17439) | - | |
 | 50 | <img src="../../_assets/25.svg" height="16px"> | [수열과 쿼리 26](https://acmicpc.net/problem/17474) | https://qoj.ac/problem/18784 | |
 | 51 | <img src="../../_assets/25.svg" height="16px"> | [수열과 쿼리 28](https://acmicpc.net/problem/17476) | https://qoj.ac/problem/18786 | |
-| 52 | <img src="../../_assets/25.svg" height="16px"> | [Game with Polynomials 2](https://acmicpc.net/problem/18168) | - | |
+| 52 | <img src="../../_assets/25.svg" height="16px"> | [Game with Polynomials 2](https://acmicpc.net/problem/18168) | https://qoj.ac/problem/622 | |
 | 53 | <img src="../../_assets/25.svg" height="16px"> | [LCS 5](https://acmicpc.net/problem/18438) | - | |
 | 54 | <img src="../../_assets/25.svg" height="16px"> | [Monster Hunter](https://acmicpc.net/problem/18596) | https://qoj.ac/problem/7588 | |
 | 55 | <img src="../../_assets/26.svg" height="16px"> | [Cave](https://acmicpc.net/problem/1868) | https://qoj.ac/problem/11880 | |
 | 56 | <img src="../../_assets/26.svg" height="16px"> | [Escape](https://acmicpc.net/problem/9539) | https://qoj.ac/problem/12582 | |
 | 57 | <img src="../../_assets/26.svg" height="16px"> | [Black and White Boxes](https://acmicpc.net/problem/13409) | https://qoj.ac/problem/183 | |
 | 58 | <img src="../../_assets/26.svg" height="16px"> | [수열과 쿼리 25](https://acmicpc.net/problem/17473) | https://qoj.ac/problem/18783 | |
-| 59 | <img src="../../_assets/26.svg" height="16px"> | [LCS 6](https://acmicpc.net/problem/18439) | - | |
+| 59 | <img src="../../_assets/26.svg" height="16px"> | [LCS 6](https://acmicpc.net/problem/18439) | https://www.spoj.com/problems/LCS0/en/ | |
 | 60 | <img src="../../_assets/26.svg" height="16px"> | [Fast Spanning Tree](https://acmicpc.net/problem/18473) | https://qoj.ac/problem/7415 | |
 | 61 | <img src="../../_assets/26.svg" height="16px"> | [Keys](https://acmicpc.net/problem/22024) | https://qoj.ac/problem/1141 | |
 | 62 | <img src="../../_assets/27.svg" height="16px"> | [Bimatching](https://acmicpc.net/problem/16661) | https://qoj.ac/problem/5390 | |
 | 63 | <img src="../../_assets/27.svg" height="16px"> | [조작된 ㄱ 폭탄 게임](https://acmicpc.net/problem/18945) | - | |
-| 64 | <img src="../../_assets/28.svg" height="16px"> | [꺾이지 않는 마음 3](https://acmicpc.net/problem/26144) | - | |
+| 64 | <img src="../../_assets/28.svg" height="16px"> | [꺾이지 않는 마음 3](https://acmicpc.net/problem/26144) | https://qoj.ac/problem/6032 | |
 
 ---
 
@@ -85,7 +85,7 @@
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
 | 1 | <img src="../../_assets/21.svg" height="16px"> | [연금술](https://acmicpc.net/problem/12797) | - | |
-| 2 | <img src="../../_assets/22.svg" height="16px"> | [부분 수열 XOR합](https://acmicpc.net/problem/14878) | - | |
+| 2 | <img src="../../_assets/22.svg" height="16px"> | [부분 수열 XOR합](https://acmicpc.net/problem/14878) | https://www.hackerrank.com/challenges/xor-subsequence/problem | |
 | 3 | <img src="../../_assets/22.svg" height="16px"> | [Feast](https://acmicpc.net/problem/19672) | https://qoj.ac/problem/201 | |
 | 4 | <img src="../../_assets/23.svg" height="16px"> | [Domes](https://acmicpc.net/problem/23194) | https://qoj.ac/problem/2162 | |
 | 5 | <img src="../../_assets/24.svg" height="16px"> | [2circles](https://acmicpc.net/problem/5255) | https://qoj.ac/problem/286 | |
@@ -104,7 +104,7 @@
 | 18 | <img src="../../_assets/26.svg" height="16px"> | [Channel](https://acmicpc.net/problem/17426) | https://qoj.ac/problem/13134 | |
 | 19 | <img src="../../_assets/26.svg" height="16px"> | [Sightseeing in Kyoto](https://acmicpc.net/problem/24943) | https://qoj.ac/problem/3502 | |
 | 20 | <img src="../../_assets/26.svg" height="16px"> | [하늘아 군대 잘 가고](https://acmicpc.net/problem/31548) | - | |
-| 21 | <img src="../../_assets/27.svg" height="16px"> | [N! mod P (3)](https://acmicpc.net/problem/17468) | - | |
+| 21 | <img src="../../_assets/27.svg" height="16px"> | [N! mod P (3)](https://acmicpc.net/problem/17468) | https://dmoj.ca/problem/factorial3 | |
 | 22 | <img src="../../_assets/27.svg" height="16px"> | [LCS 7](https://acmicpc.net/problem/18440) | - | |
 | 23 | <img src="../../_assets/27.svg" height="16px"> | [Sky Walking](https://acmicpc.net/problem/19928) | https://qoj.ac/problem/2675 | |
 | 24 | <img src="../../_assets/27.svg" height="16px"> | [매운 음식을 못 먹는 재우가 비빔냉면을 먹으면?](https://acmicpc.net/problem/32239) | - | |

@@ -11,7 +11,7 @@
 
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
-| 1 | <img src="../../_assets/23.svg" height="16px"> | [이진 수열 회전](https://acmicpc.net/problem/2340) | - | |
+| 1 | <img src="../../_assets/23.svg" height="16px"> | [이진 수열 회전](https://acmicpc.net/problem/2340) | http://bailian.openjudge.cn/practice/1147?lang=en_US | |
 | 2 | <img src="../../_assets/22.svg" height="16px"> | [레스토랑](https://acmicpc.net/problem/2889) | https://qoj.ac/problem/17059 | |
 | 3 | <img src="../../_assets/15.svg" height="16px"> | [혼란](https://acmicpc.net/problem/3037) | https://qoj.ac/problem/17566 | [source code](./zbrka/main.cpp) |
 | 4 | <img src="../../_assets/21.svg" height="16px"> | [Driving Exam](https://acmicpc.net/problem/8150) | https://qoj.ac/problem/12698 | |
@@ -37,7 +37,7 @@
 | 24 | <img src="../../_assets/23.svg" height="16px"> | [Soccer](https://acmicpc.net/problem/14422) | https://qoj.ac/problem/3144 | |
 | 25 | <img src="../../_assets/16.svg" height="16px"> | [우물](https://acmicpc.net/problem/14432) | - | [source code](./well/main.cpp) |
 | 26 | <img src="../../_assets/23.svg" height="16px"> | [Unbalanced Parentheses](https://acmicpc.net/problem/14516) | https://qoj.ac/problem/6454 | |
-| 27 | <img src="../../_assets/19.svg" height="16px"> | [동전 교환과 쿼리](https://acmicpc.net/problem/14849) | https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2226 | [source code](./coin-changing-again/main.cpp) |
+| 27 | <img src="../../_assets/19.svg" height="16px"> | [동전 교환과 쿼리](https://acmicpc.net/problem/14849) | https://www.luogu.com.cn/problem/P1450 | [source code](./coin-changing-again/main.cpp) |
 | 28 | <img src="../../_assets/18.svg" height="16px"> | [Mate](https://acmicpc.net/problem/15496) | https://qoj.ac/problem/13698 | [source code](./mate/main.cpp) |
 | 29 | <img src="../../_assets/16.svg" height="16px"> | [Pixel Triangles](https://acmicpc.net/problem/16572) | - | |
 | 30 | <img src="../../_assets/22.svg" height="16px"> | [Eulerian Flight Tour](https://acmicpc.net/problem/16743) | https://qoj.ac/problem/3315 | |
