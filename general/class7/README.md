@@ -30,7 +30,7 @@
 | 15 | <img src="../../_assets/18.svg" height="16px"> | [Asteroids](https://acmicpc.net/problem/1867) | https://qoj.ac/problem/22729 | |
 | 16 | <img src="../../_assets/18.svg" height="16px"> | [도시 왕복하기 2](https://acmicpc.net/problem/2316) | - | |
 | 17 | <img src="../../_assets/18.svg" height="16px"> | [Suffix Array](https://acmicpc.net/problem/9248) | - | |
-| 18 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 3](https://acmicpc.net/problem/11377) | - | |
+| 18 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 3](https://acmicpc.net/problem/11377) | https://codeforces.com/gym/101981/problem/I | |
 | 19 | <img src="../../_assets/18.svg" height="16px"> | [책 구매하기](https://acmicpc.net/problem/11405) | https://www.luogu.com.cn/problem/P4015 | |
 | 20 | <img src="../../_assets/18.svg" height="16px"> | [책 구매하기 3](https://acmicpc.net/problem/11407) | - | |
 | 21 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 5](https://acmicpc.net/problem/11408) | - | |

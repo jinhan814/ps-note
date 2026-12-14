@@ -97,7 +97,7 @@
 | 11 | <img src="../../_assets/23.svg" height="16px"> | [점봉은 무거워](https://acmicpc.net/problem/33048) | - | |
 | 12 | <img src="../../_assets/23.svg" height="16px"> | [새로운 인연](https://acmicpc.net/problem/34205) | https://qoj.ac/problem/16596 | |
 | 13 | <img src="../../_assets/24.svg" height="16px"> | [동전 던지기](https://acmicpc.net/problem/14853) | https://codeforces.com/problemsets/acmsguru/problem/99999/498 | |
-| 14 | <img src="../../_assets/24.svg" height="16px"> | [피보나치 수의 최대공약수의 합](https://acmicpc.net/problem/17372) | - | |
+| 14 | <img src="../../_assets/24.svg" height="16px"> | [피보나치 수의 최대공약수의 합](https://acmicpc.net/problem/17372) | https://codeforces.com/gym/103462/problem/B | |
 | 15 | <img src="../../_assets/24.svg" height="16px"> | [파리채 만들기](https://acmicpc.net/problem/17441) | - | |
 | 16 | <img src="../../_assets/24.svg" height="16px"> | [Distributing Candies](https://acmicpc.net/problem/22023) | https://qoj.ac/problem/1140 | |
 | 17 | <img src="../../_assets/24.svg" height="16px"> | [짧은 코드로 빠르게 많은 소수 세기](https://acmicpc.net/problem/30919) | https://www.luogu.com.cn/problem/P7884 | |

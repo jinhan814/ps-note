@@ -47,7 +47,7 @@
 | 32 | <img src="../../_assets/21.svg" height="16px"> | [금광](https://acmicpc.net/problem/10167) | https://qoj.ac/problem/23200 | [source code](./gold-mine/main.cpp) |
 | 33 | <img src="../../_assets/21.svg" height="16px"> | [Branch Assignment](https://acmicpc.net/problem/12766) | https://qoj.ac/problem/4363 | |
 | 34 | <img src="../../_assets/21.svg" height="16px"> | [반평면 땅따먹기](https://acmicpc.net/problem/12795) | https://cses.fi/problemset/task/3429 | |
-| 35 | <img src="../../_assets/21.svg" height="16px"> | [Range GCD](https://acmicpc.net/problem/12858) | - | |
+| 35 | <img src="../../_assets/21.svg" height="16px"> | [Range GCD](https://acmicpc.net/problem/12858) | https://codeforces.com/gym/104313/problem/H | |
 | 36 | <img src="../../_assets/21.svg" height="16px"> | [수열과 쿼리 10](https://acmicpc.net/problem/13557) | https://qoj.ac/problem/18768 | |
 | 37 | <img src="../../_assets/21.svg" height="16px"> | [gcd(n, k) = 1](https://acmicpc.net/problem/13926) | - | |
 | 38 | <img src="../../_assets/21.svg" height="16px"> | [수열과 쿼리 18](https://acmicpc.net/problem/14504) | https://qoj.ac/problem/18776 | |
