@@ -35,7 +35,7 @@
 | 20 | <img src="../../_assets/20.svg" height="16px"> | [트리와 쿼리 1](https://acmicpc.net/problem/13510) | https://qoj.ac/problem/18804 | |
 | 21 | <img src="../../_assets/20.svg" height="16px"> | [수열과 쿼리 13](https://acmicpc.net/problem/13925) | https://qoj.ac/problem/18771 | |
 | 22 | <img src="../../_assets/20.svg" height="16px"> | [티떱랜드](https://acmicpc.net/problem/14177) | https://codeforces.com/contest/321/problem/E | |
-| 23 | <img src="../../_assets/20.svg" height="16px"> | [큰 수 곱셈 (2)](https://acmicpc.net/problem/15576) | https://jungol.co.kr/problem/3282 | |
+| 23 | <img src="../../_assets/20.svg" height="16px"> | [큰 수 곱셈 (2)](https://acmicpc.net/problem/15576) | https://judge.yosupo.jp/problem/multiplication_of_big_integers | |
 | 24 | <img src="../../_assets/20.svg" height="16px"> | [Boomerangs](https://acmicpc.net/problem/16583) | https://qoj.ac/problem/13163 | |
 | 25 | <img src="../../_assets/20.svg" height="16px"> | [연속합과 쿼리](https://acmicpc.net/problem/16993) | https://www.spoj.com/problems/GSS1/ | |
 | 26 | <img src="../../_assets/20.svg" height="16px"> | [르모앙의 추측](https://acmicpc.net/problem/17134) | - | |

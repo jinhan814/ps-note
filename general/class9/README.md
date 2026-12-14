@@ -100,7 +100,7 @@
 | 14 | <img src="../../_assets/24.svg" height="16px"> | [피보나치 수의 최대공약수의 합](https://acmicpc.net/problem/17372) | https://codeforces.com/gym/103462/problem/B | |
 | 15 | <img src="../../_assets/24.svg" height="16px"> | [파리채 만들기](https://acmicpc.net/problem/17441) | - | |
 | 16 | <img src="../../_assets/24.svg" height="16px"> | [Distributing Candies](https://acmicpc.net/problem/22023) | https://qoj.ac/problem/1140 | |
-| 17 | <img src="../../_assets/24.svg" height="16px"> | [짧은 코드로 빠르게 많은 소수 세기](https://acmicpc.net/problem/30919) | https://www.luogu.com.cn/problem/P7884 | |
+| 17 | <img src="../../_assets/24.svg" height="16px"> | [짧은 코드로 빠르게 많은 소수 세기](https://acmicpc.net/problem/30919) | https://judge.yosupo.jp/problem/counting_primes | |
 | 18 | <img src="../../_assets/25.svg" height="16px"> | [Hey, Better Bettor](https://acmicpc.net/problem/8878) | https://qoj.ac/problem/8853 | |
 | 19 | <img src="../../_assets/25.svg" height="16px"> | [Two Antennas](https://acmicpc.net/problem/17671) | https://qoj.ac/problem/65 | |
 | 20 | <img src="../../_assets/25.svg" height="16px"> | [Intersection is Not Allowed!](https://acmicpc.net/problem/19514) | https://qoj.ac/problem/12929 | |
