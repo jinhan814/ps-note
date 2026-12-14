@@ -30,7 +30,7 @@
 | 15 | <img src="../../_assets/18.svg" height="16px"> | [Asteroids](https://acmicpc.net/problem/1867) | https://qoj.ac/problem/22729 | |
 | 16 | <img src="../../_assets/18.svg" height="16px"> | [도시 왕복하기 2](https://acmicpc.net/problem/2316) | - | |
 | 17 | <img src="../../_assets/18.svg" height="16px"> | [Suffix Array](https://acmicpc.net/problem/9248) | https://www.luogu.com.cn/problem/P10469 | |
-| 18 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 3](https://acmicpc.net/problem/11377) | https://codeforces.com/gym/101981/problem/I | |
+| 18 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 3](https://acmicpc.net/problem/11377) | https://qoj.ac/problem/8979 | |
 | 19 | <img src="../../_assets/18.svg" height="16px"> | [책 구매하기](https://acmicpc.net/problem/11405) | https://www.luogu.com.cn/problem/P4015 | |
 | 20 | <img src="../../_assets/18.svg" height="16px"> | [책 구매하기 3](https://acmicpc.net/problem/11407) | - | |
 | 21 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 5](https://acmicpc.net/problem/11408) | - | |
@@ -43,7 +43,7 @@
 | 28 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 20](https://acmicpc.net/problem/16903) | https://qoj.ac/problem/18778 | |
 | 29 | <img src="../../_assets/18.svg" height="16px"> | [성대나라의 물탱크](https://acmicpc.net/problem/18227) | - | |
 | 30 | <img src="../../_assets/19.svg" height="16px"> | [학교 가지마!](https://acmicpc.net/problem/1420) | - | |
-| 31 | <img src="../../_assets/19.svg" height="16px"> | [가장 가까운 두 점](https://acmicpc.net/problem/2261) | https://cses.fi/problemset/task/2194 | |
+| 31 | <img src="../../_assets/19.svg" height="16px"> | [가장 가까운 두 점](https://acmicpc.net/problem/2261) | https://www.spoj.com/problems/CLOSPT/ | |
 | 32 | <img src="../../_assets/19.svg" height="16px"> | [Team Selection](https://acmicpc.net/problem/2336) | https://www.spoj.com/problems/NKTEAM/ | |
 | 33 | <img src="../../_assets/19.svg" height="16px"> | [PATULJCI](https://acmicpc.net/problem/2912) | https://qoj.ac/problem/17034 | |
 | 34 | <img src="../../_assets/19.svg" height="16px"> | [단방향 링크 네트워크](https://acmicpc.net/problem/3295) | https://jungol.co.kr/problem/11364 | |
@@ -58,7 +58,7 @@
 | 43 | <img src="../../_assets/19.svg" height="16px"> | [Wall Making Game](https://acmicpc.net/problem/11717) | https://qoj.ac/problem/137 | [source code](./wall-making-game/main.cpp) |
 | 44 | <img src="../../_assets/19.svg" height="16px"> | [나무 자르기](https://acmicpc.net/problem/13263) | https://codeforces.com/contest/319/problem/C | |
 | 45 | <img src="../../_assets/19.svg" height="16px"> | [수열과 쿼리 5](https://acmicpc.net/problem/13547) | https://qoj.ac/problem/18763 | |
-| 46 | <img src="../../_assets/19.svg" height="16px"> | [서로 다른 수와 쿼리 1](https://acmicpc.net/problem/14897) | https://www.spoj.com/problems/DQUERY/ | |
+| 46 | <img src="../../_assets/19.svg" height="16px"> | [서로 다른 수와 쿼리 1](https://acmicpc.net/problem/14897) | https://judge.yosupo.jp/problem/static_range_count_distinct | |
 | 47 | <img src="../../_assets/19.svg" height="16px"> | [하늘에서 떨어지는 1, 2, ..., R-L+1개의 별](https://acmicpc.net/problem/17353) | - | |
 | 48 | <img src="../../_assets/19.svg" height="16px"> | [별 포획](https://acmicpc.net/problem/30681) | - | |
 | 49 | <img src="../../_assets/20.svg" height="16px"> | [Mafia](https://acmicpc.net/problem/1210) | https://www.spoj.com/problems/MAFBOI08/en/ | |
