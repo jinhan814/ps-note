@@ -87,7 +87,7 @@
 | 9 | <img src="../../_assets/17.svg" height="16px"> | [팰린팰린드롬](https://acmicpc.net/problem/34154) | - | |
 | 10 | <img src="../../_assets/18.svg" height="16px"> | [PLAĆE](https://acmicpc.net/problem/2820) | https://qoj.ac/problem/16671 | |
 | 11 | <img src="../../_assets/18.svg" height="16px"> | [Antisymmetry](https://acmicpc.net/problem/8189) | https://qoj.ac/problem/570 | |
-| 12 | <img src="../../_assets/18.svg" height="16px"> | [최장 공통 부분 문자열](https://acmicpc.net/problem/9249) | - | |
+| 12 | <img src="../../_assets/18.svg" height="16px"> | [최장 공통 부분 문자열](https://acmicpc.net/problem/9249) | https://www.codechef.com/problems/SSTORY | |
 | 13 | <img src="../../_assets/18.svg" height="16px"> | [Attacking rooks](https://acmicpc.net/problem/9525) | https://qoj.ac/problem/26233 | |
 | 14 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 4](https://acmicpc.net/problem/11378) | https://qoj.ac/problem/8979 | |
 | 15 | <img src="../../_assets/18.svg" height="16px"> | [달리는 게임](https://acmicpc.net/problem/11388) | https://oj.uz/problem/view/kriii3_E | |
@@ -128,7 +128,7 @@
 | 50 | <img src="../../_assets/21.svg" height="16px"> | [Balance Beam](https://acmicpc.net/problem/16760) | https://qoj.ac/problem/1697 | |
 | 51 | <img src="../../_assets/21.svg" height="16px"> | [룩, 비숍, 킹, 나이트, 궁전 게임](https://acmicpc.net/problem/16880) | https://www.spoj.com/problems/ADAXMAS/ | |
 | 52 | <img src="../../_assets/21.svg" height="16px"> | [Disposable Switches](https://acmicpc.net/problem/18083) | https://qoj.ac/problem/2413 | |
-| 53 | <img src="../../_assets/21.svg" height="16px"> | [선분 교차 4](https://acmicpc.net/problem/20150) | - | |
+| 53 | <img src="../../_assets/21.svg" height="16px"> | [선분 교차 4](https://acmicpc.net/problem/20150) | https://eolymp.com/en/problems/1505 | |
 | 54 | <img src="../../_assets/21.svg" height="16px"> | [Nile](https://acmicpc.net/problem/32266) | https://qoj.ac/problem/9236 | |
 | 55 | <img src="../../_assets/22.svg" height="16px"> | [GCD Determinant](https://acmicpc.net/problem/3752) | https://codeforces.com/gym/101462/problem/H | |
 | 56 | <img src="../../_assets/22.svg" height="16px"> | [Split the sequence](https://acmicpc.net/problem/10067) | https://qoj.ac/problem/276 | |

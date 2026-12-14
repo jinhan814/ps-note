@@ -19,7 +19,7 @@
 | 4 | <img src="../../_assets/21.svg" height="16px"> | [Highest Tower](https://acmicpc.net/problem/13361) | https://qoj.ac/problem/4766 | |
 | 5 | <img src="../../_assets/21.svg" height="16px"> | [산만한 고양이](https://acmicpc.net/problem/14866) | https://qoj.ac/problem/23245 | |
 | 6 | <img src="../../_assets/21.svg" height="16px"> | [프로그래밍 대결](https://acmicpc.net/problem/15504) | https://github.com/jwvg0425/SoftCon/tree/master | [source code](./programming-competition/main.cpp) |
-| 7 | <img src="../../_assets/21.svg" height="16px"> | [제271회 웰노운컵](https://acmicpc.net/problem/16225) | - | |
+| 7 | <img src="../../_assets/21.svg" height="16px"> | [제271회 웰노운컵](https://acmicpc.net/problem/16225) | https://pintia.cn/problem-sets/91827364500/exam/problems/type/7?problemSetProblemId=91827370009 | |
 | 8 | <img src="../../_assets/21.svg" height="16px"> | [King Kog’s Reception](https://acmicpc.net/problem/16670) | https://qoj.ac/problem/5399 | |
 | 9 | <img src="../../_assets/21.svg" height="16px"> | [라면 사기 (Small)](https://acmicpc.net/problem/18185) | - | |
 | 10 | <img src="../../_assets/21.svg" height="16px"> | [보급](https://acmicpc.net/problem/25382) | https://qoj.ac/problem/23322 | |
