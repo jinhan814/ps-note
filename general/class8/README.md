@@ -57,7 +57,7 @@
 | 42 | <img src="../../_assets/21.svg" height="16px"> | [Star Trek](https://acmicpc.net/problem/17526) | https://qoj.ac/problem/28605 | |
 | 43 | <img src="../../_assets/21.svg" height="16px"> | [Confuzzle](https://acmicpc.net/problem/20297) | - | |
 | 44 | <img src="../../_assets/21.svg" height="16px"> | [루트 노드가 많은 트리일수록 좋은 트리이다](https://acmicpc.net/problem/24272) | - | |
-| 45 | <img src="../../_assets/21.svg" height="16px"> | [🍕😋🤮](https://acmicpc.net/problem/33949) | - | |
+| 45 | <img src="../../_assets/21.svg" height="16px"> | [🍕😋🤮](https://acmicpc.net/problem/33949) | - | [source code](./pizza-yum/main.cpp) |
 | 46 | <img src="../../_assets/22.svg" height="16px"> | [Salesman](https://acmicpc.net/problem/5466) | https://qoj.ac/problem/12792 | [source code](./salesman/main.cpp) |
 | 47 | <img src="../../_assets/22.svg" height="16px"> | [경주](https://acmicpc.net/problem/5820) | https://qoj.ac/problem/2002 | [source code](./race/main.cpp) |
 | 48 | <img src="../../_assets/22.svg" height="16px"> | [Meteors](https://acmicpc.net/problem/8217) | https://qoj.ac/problem/320 | |
