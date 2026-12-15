@@ -22,7 +22,7 @@
 | 7 | <img src="../../_assets/19.svg" height="16px"> | [파일 합치기 2](https://acmicpc.net/problem/13974) | https://jungol.co.kr/problem/11382 | |
 | 8 | <img src="../../_assets/19.svg" height="16px"> | [트리의 외심](https://acmicpc.net/problem/17399) | - | |
 | 9 | <img src="../../_assets/19.svg" height="16px"> | [점프](https://acmicpc.net/problem/17613) | https://qoj.ac/problem/23277 | [source code](./jump/main.cpp) |
-| 10 | <img src="../../_assets/20.svg" height="16px"> | [크루스칼의 공](https://acmicpc.net/problem/1396) | https://open.kattis.com/problems/tollroads | |
+| 10 | <img src="../../_assets/20.svg" height="16px"> | [크루스칼의 공](https://acmicpc.net/problem/1396) | https://qoj.ac/problem/5492 | |
 | 11 | <img src="../../_assets/20.svg" height="16px"> | [Beetle](https://acmicpc.net/problem/2419) | https://qoj.ac/problem/16239 | |
 | 12 | <img src="../../_assets/20.svg" height="16px"> | [Factoring Large Numbers](https://acmicpc.net/problem/4149) | https://judge.yosupo.jp/problem/factorize | [source code](./factoring-large-numbers/main.cpp) |
 | 13 | <img src="../../_assets/20.svg" height="16px"> | [問題 ４](https://acmicpc.net/problem/5615) | https://qoj.ac/problem/23749 | |
@@ -57,7 +57,7 @@
 | 42 | <img src="../../_assets/21.svg" height="16px"> | [Star Trek](https://acmicpc.net/problem/17526) | https://qoj.ac/problem/28605 | |
 | 43 | <img src="../../_assets/21.svg" height="16px"> | [Confuzzle](https://acmicpc.net/problem/20297) | - | |
 | 44 | <img src="../../_assets/21.svg" height="16px"> | [루트 노드가 많은 트리일수록 좋은 트리이다](https://acmicpc.net/problem/24272) | - | |
-| 45 | <img src="../../_assets/21.svg" height="16px"> | [🍕😋🤮](https://acmicpc.net/problem/33949) | - | [source code](./pizza-yum/main.cpp) |
+| 45 | <img src="../../_assets/21.svg" height="16px"> | [🍕😋🤮](https://acmicpc.net/problem/33949) | https://doj.kr/ko/problems/198 | [source code](./pizza-yum/main.cpp) |
 | 46 | <img src="../../_assets/22.svg" height="16px"> | [Salesman](https://acmicpc.net/problem/5466) | https://qoj.ac/problem/12792 | [source code](./salesman/main.cpp) |
 | 47 | <img src="../../_assets/22.svg" height="16px"> | [경주](https://acmicpc.net/problem/5820) | https://qoj.ac/problem/2002 | [source code](./race/main.cpp) |
 | 48 | <img src="../../_assets/22.svg" height="16px"> | [Meteors](https://acmicpc.net/problem/8217) | https://qoj.ac/problem/320 | |

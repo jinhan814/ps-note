@@ -136,4 +136,4 @@
 | 58 | <img src="../../_assets/22.svg" height="16px"> | [이항 계수 6](https://acmicpc.net/problem/14854) | https://judge.yosupo.jp/problem/binomial_coefficient | |
 | 59 | <img src="../../_assets/22.svg" height="16px"> | [Avoiding Airports](https://acmicpc.net/problem/15111) | https://jungol.co.kr/problem/13960 | |
 | 60 | <img src="../../_assets/22.svg" height="16px"> | [Inversions](https://acmicpc.net/problem/16418) | https://codeforces.com/gym/101982/problem/I | |
-| 61 | <img src="../../_assets/22.svg" height="16px"> | [울타리](https://acmicpc.net/problem/19586) | https://open.kattis.com/problems/fenceortho | |
+| 61 | <img src="../../_assets/22.svg" height="16px"> | [울타리](https://acmicpc.net/problem/19586) | https://qoj.ac/problem/19496 | |
