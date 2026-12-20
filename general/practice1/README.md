@@ -59,7 +59,7 @@
 | 46 | <img src="../../_assets/23.svg" height="16px"> | [Boat](https://acmicpc.net/problem/12735) | https://qoj.ac/problem/2 | |
 | 47 | <img src="../../_assets/22.svg" height="16px"> | [Balanced Diet](https://acmicpc.net/problem/12765) | https://qoj.ac/problem/4362 | |
 | 48 | <img src="../../_assets/17.svg" height="16px"> | [Fox and Card Game](https://acmicpc.net/problem/12885) | https://codeforces.com/contest/388/problem/C | [source code](./fox-and-card-game/main.cpp) |
-| 49 | <img src="../../_assets/15.svg" height="16px"> | [별 모으기](https://acmicpc.net/problem/12923) | https://qoj.ac/contest/1173/problem/5885 | [source code](./kingdom-rush/main.cpp) |
+| 49 | <img src="../../_assets/15.svg" height="16px"> | [별 모으기](https://acmicpc.net/problem/12923) | https://qoj.ac/problem/5885 | [source code](./kingdom-rush/main.cpp) |
 | 50 | <img src="../../_assets/20.svg" height="16px"> | [Popeala](https://acmicpc.net/problem/13191) | https://qoj.ac/problem/5535 | [source code](./popeala/main.cpp) |
 | 51 | <img src="../../_assets/22.svg" height="16px"> | [Skinny Polygon](https://acmicpc.net/problem/13407) | https://qoj.ac/problem/181 | |
 | 52 | <img src="../../_assets/20.svg" height="16px"> | [Windy Path](https://acmicpc.net/problem/13740) | https://jungol.co.kr/problem/22963 | [source code](./windy-path/main.cpp) |
@@ -116,11 +116,11 @@
 | 103 | <img src="../../_assets/17.svg" height="16px"> | [Reverse Game](https://acmicpc.net/problem/21906) | https://qoj.ac/problem/1644 | [source code](./reverse-game/main.cpp) |
 | 104 | <img src="../../_assets/17.svg" height="16px"> | [헬기 착륙장](https://acmicpc.net/problem/22348) | https://qoj.ac/problem/19946 | [source code](./helipad/main.cpp) |
 | 105 | <img src="../../_assets/19.svg" height="16px"> | [돌 가져가기](https://acmicpc.net/problem/22354) | https://qoj.ac/problem/18488 | |
-| 106 | <img src="../../_assets/23.svg" height="16px"> | [Rabbit Jumping](https://acmicpc.net/problem/22593) | https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2384 | |
+| 106 | <img src="../../_assets/23.svg" height="16px"> | [Rabbit Jumping](https://acmicpc.net/problem/22593) | https://onlinejudge.u-aizu.ac.jp/problems/2384 | |
 | 107 | <img src="../../_assets/18.svg" height="16px"> | [나의 라임 오렌지 나무](https://acmicpc.net/problem/22900) | - | [source code](./my-lime-orange-tree/main.cpp) |
 | 108 | <img src="../../_assets/20.svg" height="16px"> | [Hidden Pancakes](https://acmicpc.net/problem/22911) | https://qoj.ac/problem/12460 | [source code](./hidden-pancakes/main.cpp) |
 | 109 | <img src="../../_assets/17.svg" height="16px"> | [달팽이는 그늘에서 쉬고 싶다](https://acmicpc.net/problem/22977) | - | [source code](./snail-wants-to-rest/main.cpp) |
-| 110 | <img src="../../_assets/19.svg" height="16px"> | [Secret Sequence](https://acmicpc.net/problem/23072) | https://scc21.kattis.com/contests/scc21/problems/secretsequence | [source code](./secret-sequence/main.cpp) |
+| 110 | <img src="../../_assets/19.svg" height="16px"> | [Secret Sequence](https://acmicpc.net/problem/23072) | https://open.kattis.com/problems/secretsequence | [source code](./secret-sequence/main.cpp) |
 | 111 | <img src="../../_assets/20.svg" height="16px"> | [King](https://acmicpc.net/problem/23458) | https://qoj.ac/problem/5045 | [source code](./king/main.cpp) |
 | 112 | <img src="../../_assets/20.svg" height="16px"> | [Misunderstood Missing](https://acmicpc.net/problem/23668) | https://qoj.ac/problem/10210 | |
 | 113 | <img src="../../_assets/18.svg" height="16px"> | [Vertex Merge Game](https://acmicpc.net/problem/23736) | - | [source code](./vertex-merge-game/main.cpp) |

@@ -61,7 +61,7 @@
 | 46 | <img src="../../_assets/19.svg" height="16px"> | [서로 다른 수와 쿼리 1](https://acmicpc.net/problem/14897) | https://judge.yosupo.jp/problem/static_range_count_distinct | |
 | 47 | <img src="../../_assets/19.svg" height="16px"> | [하늘에서 떨어지는 1, 2, ..., R-L+1개의 별](https://acmicpc.net/problem/17353) | - | |
 | 48 | <img src="../../_assets/19.svg" height="16px"> | [별 포획](https://acmicpc.net/problem/30681) | - | |
-| 49 | <img src="../../_assets/20.svg" height="16px"> | [Mafia](https://acmicpc.net/problem/1210) | https://www.spoj.com/problems/MAFBOI08/en/ | |
+| 49 | <img src="../../_assets/20.svg" height="16px"> | [Mafia](https://acmicpc.net/problem/1210) | https://www.spoj.com/problems/MAFBOI08/ | |
 | 50 | <img src="../../_assets/20.svg" height="16px"> | [Rectangles](https://acmicpc.net/problem/7626) | https://judge.yosupo.jp/problem/area_of_union_of_rectangles | |
 | 51 | <img src="../../_assets/20.svg" height="16px"> | [The Big Painting](https://acmicpc.net/problem/10538) | https://qoj.ac/problem/4510 | |
 | 52 | <img src="../../_assets/20.svg" height="16px"> | [수열과 쿼리 6](https://acmicpc.net/problem/13548) | https://qoj.ac/problem/18764 | |

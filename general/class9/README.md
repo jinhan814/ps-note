@@ -53,7 +53,7 @@
 | 38 | <img src="../../_assets/22.svg" height="16px"> | [시장조성하기](https://acmicpc.net/problem/34057) | https://qoj.ac/problem/17970 | |
 | 39 | <img src="../../_assets/23.svg" height="16px"> | [싼 비용](https://acmicpc.net/problem/1144) | https://archive.topcoder.com/ProblemStatement/pm/6482 | |
 | 40 | <img src="../../_assets/23.svg" height="16px"> | [harbingers](https://acmicpc.net/problem/3319) | https://jungol.co.kr/problem/4982 | [source code](./harbingers/main.cpp) |
-| 41 | <img src="../../_assets/23.svg" height="16px"> | [Shortest paths](https://acmicpc.net/problem/5250) | https://jungol.co.kr/problem/8304 | |
+| 41 | <img src="../../_assets/23.svg" height="16px"> | [Shortest paths](https://acmicpc.net/problem/5250) | https://jungol.co.kr/problem/2848 | |
 | 42 | <img src="../../_assets/23.svg" height="16px"> | [Ploughing](https://acmicpc.net/problem/8131) | https://qoj.ac/problem/481 | [source code](./ploughing/main.cpp) |
 | 43 | <img src="../../_assets/23.svg" height="16px"> | [Ice Skates](https://acmicpc.net/problem/8177) | https://qoj.ac/problem/592 | [source code](./ice-skates/main.cpp) |
 | 44 | <img src="../../_assets/23.svg" height="16px"> | [Boat](https://acmicpc.net/problem/12735) | https://qoj.ac/problem/2 | |

@@ -14,7 +14,7 @@
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
 | 1 | <img src="../../_assets/22.svg" height="16px"> | [Traffic](https://acmicpc.net/problem/3311) | https://qoj.ac/problem/14958 | |
-| 2 | <img src="../../_assets/22.svg" height="16px"> | [Critical Projects](https://acmicpc.net/problem/12823) | https://github.com/trojsten/vpcpc | |
+| 2 | <img src="../../_assets/22.svg" height="16px"> | [Critical Projects](https://acmicpc.net/problem/12823) | https://github.com/trojsten/vpcpc/blob/master/booklet/statements/day4-critical.tex | |
 | 3 | <img src="../../_assets/22.svg" height="16px"> | [Selling RNA Strands](https://acmicpc.net/problem/12898) | https://qoj.ac/problem/5551 | |
 | 4 | <img src="../../_assets/22.svg" height="16px"> | [블록 4](https://acmicpc.net/problem/15572) | - | |
 | 5 | <img src="../../_assets/22.svg" height="16px"> | [Eat Economically](https://acmicpc.net/problem/17169) | https://qoj.ac/problem/18890 | |
@@ -71,7 +71,7 @@
 | 56 | <img src="../../_assets/26.svg" height="16px"> | [Escape](https://acmicpc.net/problem/9539) | https://qoj.ac/problem/12582 | |
 | 57 | <img src="../../_assets/26.svg" height="16px"> | [Black and White Boxes](https://acmicpc.net/problem/13409) | https://qoj.ac/problem/183 | |
 | 58 | <img src="../../_assets/26.svg" height="16px"> | [수열과 쿼리 25](https://acmicpc.net/problem/17473) | https://qoj.ac/problem/18783 | |
-| 59 | <img src="../../_assets/26.svg" height="16px"> | [LCS 6](https://acmicpc.net/problem/18439) | https://www.spoj.com/problems/LCS0/en/ | |
+| 59 | <img src="../../_assets/26.svg" height="16px"> | [LCS 6](https://acmicpc.net/problem/18439) | https://www.spoj.com/problems/LCS0/ | |
 | 60 | <img src="../../_assets/26.svg" height="16px"> | [Fast Spanning Tree](https://acmicpc.net/problem/18473) | https://qoj.ac/problem/7415 | |
 | 61 | <img src="../../_assets/26.svg" height="16px"> | [Keys](https://acmicpc.net/problem/22024) | https://qoj.ac/problem/1141 | |
 | 62 | <img src="../../_assets/27.svg" height="16px"> | [Bimatching](https://acmicpc.net/problem/16661) | https://qoj.ac/problem/5390 | |

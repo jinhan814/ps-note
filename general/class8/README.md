@@ -87,11 +87,11 @@
 | 9 | <img src="../../_assets/20.svg" height="16px"> | [구간 합 최대? 2](https://acmicpc.net/problem/15561) | - | |
 | 10 | <img src="../../_assets/20.svg" height="16px"> | [전깃줄 연결](https://acmicpc.net/problem/25492) | - | |
 | 11 | <img src="../../_assets/21.svg" height="16px"> | [스타 대결](https://acmicpc.net/problem/1031) | https://www.luogu.com.cn/problem/P1418 | |
-| 12 | <img src="../../_assets/21.svg" height="16px"> | [Just A Few More Triangles!](https://acmicpc.net/problem/5051) | https://codeforces.com/gym/100494/problem/J | |
+| 12 | <img src="../../_assets/21.svg" height="16px"> | [Just A Few More Triangles!](https://acmicpc.net/problem/5051) | https://jungol.co.kr/problem/15797 | |
 | 13 | <img src="../../_assets/21.svg" height="16px"> | [Key](https://acmicpc.net/problem/7501) | https://eolymp.com/en/problems/1241 | |
 | 14 | <img src="../../_assets/21.svg" height="16px"> | [Tile Cutting](https://acmicpc.net/problem/10793) | https://qoj.ac/problem/4685 | |
 | 15 | <img src="../../_assets/21.svg" height="16px"> | [Horses](https://acmicpc.net/problem/10922) | https://qoj.ac/problem/2788 | |
-| 16 | <img src="../../_assets/21.svg" height="16px"> | [CLARKSON](https://acmicpc.net/problem/11555) | - | |
+| 16 | <img src="../../_assets/21.svg" height="16px"> | [CLARKSON](https://acmicpc.net/problem/11555) | https://electicode.tj/en/problems/bkoi-2015-clarkson | |
 | 17 | <img src="../../_assets/21.svg" height="16px"> | [Circular Barn (Platinum)](https://acmicpc.net/problem/11992) | https://qoj.ac/problem/21173 | |
 | 18 | <img src="../../_assets/21.svg" height="16px"> | [가장 긴 공통부분 팰린드롬](https://acmicpc.net/problem/15893) | - | |
 | 19 | <img src="../../_assets/21.svg" height="16px"> | [수열과 쿼리 1.5](https://acmicpc.net/problem/17410) | https://oj.vnoi.info/problem/kquery2 | |
@@ -103,8 +103,8 @@
 | 25 | <img src="../../_assets/22.svg" height="16px"> | [Antenna](https://acmicpc.net/problem/3333) | https://qoj.ac/problem/17234 | |
 | 26 | <img src="../../_assets/22.svg" height="16px"> | [Machine Works](https://acmicpc.net/problem/4220) | https://qoj.ac/problem/10468 | |
 | 27 | <img src="../../_assets/22.svg" height="16px"> | [Yin and Yang](https://acmicpc.net/problem/5825) | https://qoj.ac/problem/21359 | |
-| 28 | <img src="../../_assets/22.svg" height="16px"> | [Tandem Repeats](https://acmicpc.net/problem/9483) | http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0477 | |
-| 29 | <img src="../../_assets/22.svg" height="16px"> | [Point Distance](https://acmicpc.net/problem/10638) | https://atcoder.jp/contests/JAG2013Spring/tasks/icpc2013spring_f | |
+| 28 | <img src="../../_assets/22.svg" height="16px"> | [Tandem Repeats](https://acmicpc.net/problem/9483) | https://onlinejudge.u-aizu.ac.jp/problems/0477 | |
+| 29 | <img src="../../_assets/22.svg" height="16px"> | [Point Distance](https://acmicpc.net/problem/10638) | https://atcoder.jp/contests/jag2013spring/tasks/icpc2013spring_f | |
 | 30 | <img src="../../_assets/22.svg" height="16px"> | [Maximum Profit](https://acmicpc.net/problem/12936) | https://qoj.ac/problem/12676 | |
 | 31 | <img src="../../_assets/22.svg" height="16px"> | [트리와 쿼리 5](https://acmicpc.net/problem/13514) | https://qoj.ac/problem/18808 | |
 | 32 | <img src="../../_assets/22.svg" height="16px"> | [Standing Out from the Herd](https://acmicpc.net/problem/15454) | https://qoj.ac/problem/1492 | |
@@ -114,7 +114,7 @@
 | 36 | <img src="../../_assets/22.svg" height="16px"> | [가채점](https://acmicpc.net/problem/25546) | - | |
 | 37 | <img src="../../_assets/22.svg" height="16px"> | [Empty Quadrilaterals](https://acmicpc.net/problem/26104) | https://qoj.ac/problem/5079 | |
 | 38 | <img src="../../_assets/22.svg" height="16px"> | [지가르데 경곽폼](https://doj.kr/ko/problems/751) | https://doj.kr/ko/problems/751 | |
-| 39 | <img src="../../_assets/23.svg" height="16px"> | [Mothy](https://acmicpc.net/problem/2125) | https://codeforces.com/gym/101467/problem/E | |
+| 39 | <img src="../../_assets/23.svg" height="16px"> | [Mothy](https://acmicpc.net/problem/2125) | https://jungol.co.kr/problem/2193 | |
 | 40 | <img src="../../_assets/23.svg" height="16px"> | [Palindromes](https://acmicpc.net/problem/10066) | https://qoj.ac/problem/275 | |
 | 41 | <img src="../../_assets/23.svg" height="16px"> | [트리와 쿼리 4](https://acmicpc.net/problem/13513) | https://qoj.ac/problem/18807 | |
 | 42 | <img src="../../_assets/23.svg" height="16px"> | [트리와 소수](https://acmicpc.net/problem/13854) | https://www.codechef.com/problems/PRIMEDST | |
