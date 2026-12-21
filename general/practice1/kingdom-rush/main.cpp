@@ -29,14 +29,10 @@ auto sol = [](int n, auto v) {
 
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
-	int tc; cin >> tc;
-	for (int iter = 1; iter <= tc; iter++) {
-		int n; cin >> n;
-		vector v(n, array{ 0, 0 });
-		for (int i = 0; i < n; i++) cin >> v[i][0] >> v[i][1];
-		int res = sol(n, v);
-		cout << "Case #" << iter << ": ";
-		if (res == -1) cout << "Too Bad" << '\n';
-		else cout << res << '\n';
-	}
+	int n; cin >> n;
+	vector v(n, array{ 0, 0 });
+	for (int i = 0; i < n; i++) cin >> v[i][0] >> v[i][1];
+	int res = sol(n, v);
+	if (res == -1) cout << "Too Bad" << '\n';
+	else cout << res << '\n';
 }

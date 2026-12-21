@@ -11,6 +11,11 @@ int main() {
 		string v2 = to_string(b) + to_string(a);
 		return v1 > v2;
 	});
-	for (int i = 0; i < n; i++) cout << v[i] << ' ';
-	cout << '\n';
+	if (v[0] != 0) {
+		for (int i = 0; i < n; i++) cout << v[i];
+		cout << '\n';
+	}
+	else {
+		cout << 0 << '\n';
+	}
 }

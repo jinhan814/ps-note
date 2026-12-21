@@ -88,11 +88,14 @@ auto sol = [](int n, int k, auto adj) {
 	return ret;
 };
 
-int best_path(int n, int k, int e[][2], int w[]) {
+int main() {
+	cin.tie(0)->sync_with_stdio(0);
+	int n, k; cin >> n >> k;
 	vector adj(n + 1, vector(0, pair(0, 0)));
 	for (int i = 0; i < n - 1; i++) {
-		adj[e[i][0] + 1].push_back(pair(e[i][1] + 1, w[i]));
-		adj[e[i][1] + 1].push_back(pair(e[i][0] + 1, w[i]));
+		int a, b, c; cin >> a >> b >> c;
+		adj[a + 1].push_back(pair(b + 1, c));
+		adj[b + 1].push_back(pair(a + 1, c));
 	}
-	return sol(n, k, adj);
+	cout << sol(n, k, adj) << '\n';
 }

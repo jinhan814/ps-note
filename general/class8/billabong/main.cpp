@@ -1,4 +1,3 @@
-#include"dreaming.h"
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -39,11 +38,14 @@ auto sol = [](int n, int m, int k, auto adj) {
 	return ret;
 };
 
-int travelTime(int n, int m, int k, int a[], int b[], int c[]) {
+int main() {
+	cin.tie(0)->sync_with_stdio(0);
+	int n, m, k; cin >> n >> m >> k;
 	vector adj(n + 1, vector(0, pair(0, 0)));
 	for (int i = 0; i < m; i++) {
-		adj[a[i] + 1].push_back(pair(b[i] + 1, c[i]));
-		adj[b[i] + 1].push_back(pair(a[i] + 1, c[i]));
+		int a, b, c; cin >> a >> b >> c;
+		adj[a + 1].push_back(pair(b + 1, c));
+		adj[b + 1].push_back(pair(a + 1, c));
 	}
-	return sol(n, m, k, adj);
+	cout << sol(n, m, k, adj) << '\n';
 }

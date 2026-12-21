@@ -84,7 +84,7 @@ int main() {
 	}
 	auto res = sol(q, qs);
 	for (i64 x : res) {
-		if (x == -(i64(1) << 60)) cout << "EMPTY SET" << '\n';
+		if (x == -(i64(1) << 60)) cout << "EMPTY" << '\n';
 		else cout << x << '\n';
 	}
 }

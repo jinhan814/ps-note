@@ -18,11 +18,10 @@ auto sol = [](int n) {
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	int tc; cin >> tc;
-	for (int iter = 1; iter <= tc; iter++) {
+	while (tc--) {
 		int n; cin >> n;
 		auto res = sol(n);
-		cout << iter << ' ' << res.size();
-		for (auto [a, b] : res) cout << " [" << a << ',' << b << ']';
-		cout << '\n';
+		cout << res.size() << '\n';
+		for (auto [a, b] : res) cout << a << ' ' << b << '\n';
 	}
 }
