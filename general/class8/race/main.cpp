@@ -84,7 +84,7 @@ auto sol = [](int n, int k, auto adj) {
 	};
 	int ret = 1 << 30;
 	for (int i = 1; i <= n; i++) ret = min(ret, calc(i));
-	if (ret >> 30) ret = -1;
+	if (ret == (1 << 30)) ret = -1;
 	return ret;
 };
 

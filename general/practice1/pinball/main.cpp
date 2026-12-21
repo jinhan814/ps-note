@@ -46,7 +46,7 @@ auto sol = [](int n, int m, auto v) {
 		t1.update(c, t1.query(a, b) + d);
 		t2.update(c, t2.query(a, b) + d);
 	}
-	if (ret >> 60) ret = -1;
+	if (ret == (i64(1) << 60)) ret = -1;
 	return ret;
 };
 
