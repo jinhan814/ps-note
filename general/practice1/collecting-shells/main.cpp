@@ -13,9 +13,6 @@ struct fenwick {
 		for (; i; i -= i & -i) ret += tree[i];
 		return ret;
 	}
-	i64 query(int l, int r) const {
-		return query(r) - query(l - 1);
-	}
 private:
 	int sz;
 	vector<i64> tree;
