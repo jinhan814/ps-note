@@ -25,7 +25,7 @@
 **General**
 | Category | Progress | Last Update |
 | :--- | :---: | :---: |
-| [**재밌었던 문제들 1**](./general/practice1/README.md) | 120 / 174 (68.97%) | 2026-12-13 |
+| [**재밌었던 문제들 1**](./general/practice1/README.md) | 119 / 174 (68.39%) | 2026-12-13 |
 | [**재밌었던 문제들 2**](./general/practice2/README.md) | 29 / 176 (16.48%) | 2026-12-13 |
 | [**재밌었던 문제들 3**](./general/practice3/README.md) | 17 / 23 (73.91%) | 2026-12-13 |
 | [**Class 7**](./general/class7/README.md) | 14 / 117 (11.97%) | 2026-12-22 |

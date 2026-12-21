@@ -4,7 +4,7 @@
 
 ## 📊 Progress
 
-- **진행도:** 120 / 174 (68.97%)
+- **진행도:** 119 / 174 (68.39%)
 - **마지막 업데이트:** 2026-12-13
 
 ---
@@ -127,7 +127,7 @@
 | 114 | <img src="../../_assets/21.svg" height="16px"> | [Leader-based Team Distribution](https://acmicpc.net/problem/23750) | - | |
 | 115 | <img src="../../_assets/18.svg" height="16px"> | [카드컨트롤 (Hard)](https://acmicpc.net/problem/23755) | - | [source code](./card-control-hard/main.cpp) |
 | 116 | <img src="../../_assets/20.svg" height="16px"> | [괄호 문자열 이동하기](https://acmicpc.net/problem/23763) | - | [source code](./moving-bracket-string/main.cpp) |
-| 117 | <img src="../../_assets/20.svg" height="16px"> | [Paired Up](https://acmicpc.net/problem/23872) | https://qoj.ac/problem/2152 | [source code](./paired-up/main.cpp) |
+| 117 | <img src="../../_assets/20.svg" height="16px"> | [Paired Up](https://acmicpc.net/problem/23872) | https://qoj.ac/problem/20776 | |
 | 118 | <img src="../../_assets/18.svg" height="16px"> | [Energy Stones](https://acmicpc.net/problem/23933) | https://qoj.ac/problem/24704 | |
 | 119 | <img src="../../_assets/23.svg" height="16px"> | [XCopy](https://acmicpc.net/problem/24068) | https://qoj.ac/problem/8098 | |
 | 120 | <img src="../../_assets/16.svg" height="16px"> | [解読 (Deciphering)](https://acmicpc.net/problem/24099) | https://qoj.ac/problem/23739 | [source code](./deciphering/main.cpp) |
