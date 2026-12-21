@@ -10,7 +10,7 @@
 ---
 
 | No. | Difficulty | Title | Problem Link | Source Code |
-| :---: | :---: | :--- | :--- | :---: |
+| :---: | :--- | :--- | :--- | :---: |
 | 1 | <img src="../../_assets/brown_1_4.svg" width="16px"> 538 | Frog 1 | https://atcoder.jp/contests/dp/tasks/dp_a | [source code](./a/main.cpp) |
 | 2 | <img src="../../_assets/green_0_4.svg" width="16px"> 801 | Frog 2 | https://atcoder.jp/contests/dp/tasks/dp_b | [source code](./b/main.cpp) |
 | 3 | <img src="../../_assets/green_0_4.svg" width="16px"> 877 | Vacation | https://atcoder.jp/contests/dp/tasks/dp_c | [source code](./c/main.cpp) |

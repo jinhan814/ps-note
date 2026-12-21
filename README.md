@@ -5,8 +5,8 @@
 ## 📂 Repository Structure
 
 **General**
-- [**재밌었던 문제들 1**](./general/practice1/README.md): [재밌었던 문제들 1](https://www.acmicpc.net/workbook/view/15194) + [재밌었던 DP 모음](https://www.acmicpc.net/workbook/view/19590)
-- [**재밌었던 문제들 2**](./general/practice2/README.md): [재밌었던 문제들 2](https://www.acmicpc.net/workbook/view/22476) + [재밌었던 문제들 3](https://www.acmicpc.net/workbook/view/23261) + [괜찮았던 DP 모음](https://www.acmicpc.net/workbook/view/24832)
+- [**재밌었던 문제들 1**](./general/practice1/README.md): [재밌었던 문제들 1](https://acmicpc.net/workbook/view/15194) + [재밌었던 DP 모음](https://acmicpc.net/workbook/view/19590)
+- [**재밌었던 문제들 2**](./general/practice2/README.md): [재밌었던 문제들 2](https://acmicpc.net/workbook/view/22476) + [재밌었던 문제들 3](https://acmicpc.net/workbook/view/23261) + [괜찮았던 DP 모음](https://acmicpc.net/workbook/view/24832)
 - [**재밌었던 문제들 3**](./general/practice3/README.md): 재밌었던 문제 모음 (jinhan814)
 - [**Class 7**](./general/class7/README.md): [solved.ac Class 7](https://solved.ac/class/7)
 - [**Class 8**](./general/class8/README.md): [solved.ac Class 8](https://solved.ac/class/8)
@@ -29,7 +29,7 @@
 | [**재밌었던 문제들 2**](./general/practice2/README.md) | 29 / 176 (16.48%) | 2026-12-13 |
 | [**재밌었던 문제들 3**](./general/practice3/README.md) | 17 / 23 (73.91%) | 2026-12-13 |
 | [**Class 7**](./general/class7/README.md) | 13 / 117 (11.11%) | 2026-12-13 |
-| [**Class 8**](./general/class8/README.md) | 6 / 111 (5.41%) | 2026-12-13 |
+| [**Class 8**](./general/class8/README.md) | 7 / 111 (6.31%) | 2026-12-13 |
 | [**Class 9**](./general/class9/README.md) | 13 / 95 (13.68%) | 2026-12-13 |
 | [**Class 10**](./general/class10/README.md) | 1 / 92 (1.09%) | 2026-12-13 |
 | [**EDPC**](./general/atcoder-edpc/README.md) | 26 / 26 (100.00%) | 2026-05-14 |
