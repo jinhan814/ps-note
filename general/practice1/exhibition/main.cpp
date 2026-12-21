@@ -20,7 +20,7 @@ auto sol = [](int n, auto v) {
 		}
 		int lo = -1, hi = 1 << 20;
 		while (lo + 1 < hi) {
-			int mid = lo + hi >> 1;
+			int mid = (lo + hi) / 2;
 			bool flag = true;
 			for (auto [x, y] : v) {
 				if (mn_x <= x && x <= mn_x + mid &&

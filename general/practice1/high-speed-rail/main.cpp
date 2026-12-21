@@ -14,7 +14,7 @@ auto sol = [](int n, auto v) {
 	for (int i = 1; i <= n; i++) {
 		int lo = 0, hi = i;
 		while (lo + 1 < hi) {
-			int mid = lo + hi >> 1;
+			int mid = (lo + hi) / 2;
 			if (v[mid][1] < v[i][0]) lo = mid;
 			else hi = mid;
 		}

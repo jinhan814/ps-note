@@ -6,7 +6,7 @@ using i64 = long long;
 auto calc = [](int a, int b, auto v) {
 	int lo = 1'000 * b / a, hi = 1'000'001;
 	while (lo + 1 < hi) {
-		int mid = lo + hi >> 1;
+		int mid = (lo + hi) / 2;
 		i64 acc = 0;
 		for (int i = 0; i < v.size(); i++) {
 			i64 val = i64(1'000) * v[i][1] - i64(mid) * v[i][0];

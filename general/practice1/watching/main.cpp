@@ -7,7 +7,7 @@ auto sol = [](int n, int a, int b, auto v) {
 	if (v.size() <= a + b) return 1;
 	int lo = 0, hi = 1 << 30;
 	while (lo + 1 < hi) {
-		int mid = lo + hi >> 1;
+		int mid = (lo + hi) / 2;
 		vector pa(v.size(), 0);
 		vector pb(v.size(), 0);
 		for (int i = 0, j = 0, k = 0; i < v.size(); i++) {

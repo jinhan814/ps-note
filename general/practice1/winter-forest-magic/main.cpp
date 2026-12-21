@@ -34,7 +34,7 @@ auto sol = [](int n, int q, auto adj, auto qs) {
 	auto query = [&](i64 lim) {
 		int lo = 0, hi = a.size();
 		while (lo + 1 < hi) {
-			int mid = lo + hi >> 1;
+			int mid = (lo + hi) / 2;
 			if (b[mid] >= lim) lo = mid;
 			else hi = mid;
 		}
