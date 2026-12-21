@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-auto cent_decom = [](const auto& adj) {
+auto cent_decom = [](auto adj) {
 	const int n = adj.size() - 1;
 	vector sz(n + 1, 1), dep(n + 1, 0), par(n + 1, 0);
 	auto dfs = [&](const auto& self, int cur, int prv) -> void {

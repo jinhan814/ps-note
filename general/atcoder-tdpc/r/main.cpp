@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-auto get_scc = [](const auto& adj) {
+auto get_scc = [](auto adj) {
 	int n = adj.size() - 1;
 	int dfs_cnt = 0, scc_cnt = 0;
 	vector scc(n + 1, 0), dfn(n + 1, 0), s(0, 0);
