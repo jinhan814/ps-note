@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-auto calc = [](int n, int m, int k, const auto& v) {
+auto calc = [](int n, int m, int k, auto v) {
 	vector psum(n + 1, vector(m + 1, 0));
 	vector lo(m + 1, vector(m + 1, 1));
 	vector hi(m + 1, vector(m + 1, n));
@@ -60,7 +60,7 @@ auto calc = [](int n, int m, int k, const auto& v) {
 	return ret;
 };
 
-auto sol = [](int n, int m, int k, const auto& v) {
+auto sol = [](int n, int m, int k, auto v) {
 	vector c(m + 1, vector(n + 1, 0));
 	for (int i = 1; i <= n; i++) {
 		for (int j = 1; j <= m; j++) c[j][i] = v[i][j];

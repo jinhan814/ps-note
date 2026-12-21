@@ -3,7 +3,7 @@ using namespace std;
 
 using i64 = long long;
 
-auto calc = [](const string& s, const string& t) {
+auto calc = [](string s, string t) {
 	int sz = min(s.size() - 1, t.size());
 	auto f = [&](int i) {
 		if (i < sz) return t[i];
@@ -18,7 +18,7 @@ auto calc = [](const string& s, const string& t) {
 	return t.size() - dp[2 * sz];
 };
 
-auto matmul = [](int n, const auto& a, const auto& b) {
+auto matmul = [](int n, auto a, auto b) {
 	vector c(n, vector(n, i64(1) << 60));
 	for (int i = 0; i < n; i++) {
 		for (int j = 0; j < n; j++)
