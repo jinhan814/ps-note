@@ -34,10 +34,9 @@ int main() {
 	int n, q; cin >> n >> q;
 	vector qs(q, array{ 0, 0 });
 	for (auto& [op, x] : qs) {
-		char c;
 		cin >> op;
-		if (op == 1) cin >> x, x--;
-		else cin >> c, x = c;
+		if (op == 1) { cin >> x, x--; }
+		else { char c; cin >> c, x = c; }
 	}
 	cout << sol(n, q, qs) << '\n';
 }

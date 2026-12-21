@@ -67,8 +67,7 @@ int main() {
 	vector v(n + 1, 0);
 	vector adj(n + 1, vector(0, 0));
 	for (int i = 2; i <= n; i++) {
-		int p; cin >> p;
-		cin >> v[i];
+		int p; cin >> p >> v[i];
 		adj[p].push_back(i);
 	}
 	auto [mn, opt] = sol(n, op, v, adj);
