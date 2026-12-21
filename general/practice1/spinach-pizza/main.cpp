@@ -15,7 +15,7 @@ int main() {
 	int n; cin >> n;
 	vector v(n + 1, array{ 0, 0 });
 	for (int i = 1; i <= n; i++) cin >> v[i][0] >> v[i][1];
-	vector c(n + 1, 0);
+	vector c(n + 1, false);
 	auto get = [&] {
 		vector buc(0, 0);
 		for (int i = 1; i <= n; i++) {
@@ -33,24 +33,16 @@ int main() {
 		}
 		return p;
 	};
-	if (n & 1) {
-		cout << "Beatrice" << endl;
-		for (int iter = 0; iter < n / 2; iter++) {
-			int x; cin >> x;
-			c[x] = 1;
-			int y = get();
-			cout << y << endl;
-			c[y] = 1;
+	cout << (n % 2 == 0 ? "Alberto" : "Beatrice") << endl;
+	for (int iter = 0; iter < n - 2; iter++) {
+		if (iter % 2 == n % 2) {
+			int x = get();
+			cout << x << endl;
+			c[x] = true;
 		}
-	}
-	else {
-		cout << "Alberto" << endl;
-		for (int iter = 0; iter < n / 2 - 1; iter++) {
-			int y = get();
-			cout << y << endl;
-			c[y] = 1;
+		else {
 			int x; cin >> x;
-			c[x] = 1;
+			c[x] = true;
 		}
 	}
 }
