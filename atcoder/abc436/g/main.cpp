@@ -4,7 +4,6 @@ using namespace std;
 using i64 = long long;
 
 constexpr int mod = 998'244'353;
-constexpr int g = 3;
 
 constexpr int add(int a, int b) {
 	return a + b < mod ? a + b : a + b - mod;
@@ -27,34 +26,33 @@ constexpr int pow(int x, int n) {
 	return ret;
 }
 
-auto ntt(auto& f, bool inv) {
-	int n = f.size();
-	for (int i = 1, j = 0; i < n; i++) {
-		int bit = n >> 1;
-		for (; j & bit; bit >>= 1) j ^= bit;
-		j ^= bit;
-		if (i < j) swap(f[i], f[j]);
-	}
-	for (int s = 2; s <= n; s <<= 1) {
-		int w_n = pow(g, (mod - 1) / s);
-		if (inv) w_n = pow(w_n, mod - 2);
-		for (int i = 0; i < n; i += s) {
-			int w = 1;
-			for (int j = 0; j < s / 2; j++) {
-				int a = f[i + j], b = f[i + j + s / 2];
-				f[i + j] = add(a, mul(w, b));
-				f[i + j + s / 2] = sub(a, mul(w, b));
-				w = mul(w, w_n);
+auto conv = [](auto a, auto b) {
+	auto ntt = [&](auto& f, bool inv) {
+		const int n = f.size();
+		for (int i = 1, j = 0; i < n; i++) {
+			int bit = n >> 1;
+			for (; j & bit; bit >>= 1) j ^= bit;
+			j ^= bit;
+			if (i < j) swap(f[i], f[j]);
+		}
+		for (int s = 2; s <= n; s <<= 1) {
+			int w_n = pow(3, (mod - 1) / s);
+			if (inv) w_n = pow(w_n, mod - 2);
+			for (int i = 0; i < n; i += s) {
+				int w = 1;
+				for (int j = 0; j < s / 2; j++) {
+					int a = f[i + j], b = f[i + j + s / 2];
+					f[i + j] = add(a, mul(w, b));
+					f[i + j + s / 2] = sub(a, mul(w, b));
+					w = mul(w, w_n);
+				}
 			}
 		}
-	}
-	if (inv) {
-		int inv_n = pow(n, mod - 2);
-		for (int i = 0; i < n; i++) f[i] = mul(f[i], inv_n);
-	}
-}
-
-auto conv(auto a, auto b) {
+		if (inv) {
+			int inv_n = pow(n, mod - 2);
+			for (int i = 0; i < n; i++) f[i] = mul(f[i], inv_n);
+		}
+	};
 	int n = a.size() + b.size() - 1;
 	int m = 1 << (__lg(n - 1 | 1) + 1);
 	a.resize(m);
@@ -65,7 +63,7 @@ auto conv(auto a, auto b) {
 	ntt(a, true);
 	a.resize(n);
 	return a;
-}
+};
 
 auto sol = [](int n, i64 m, auto v) {
 	vector q{ 1, mod - 1 };
