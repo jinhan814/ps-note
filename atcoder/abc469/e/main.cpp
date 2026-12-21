@@ -9,11 +9,6 @@ auto sol = [](int n, int k, string s) {
 		p[i + 1] = p[i];
 		if (s[i] == 'o') p[i + 1]++;
 	}
-	vector pos(n + 1, -1);
-	for (int i = 1, j = 1; i <= n; i++) {
-		while (j + 1 <= i && p[i] - p[j] >= k) j--;
-		if (p[i] - p[j - 1] >= k) pos[i] = j;
-	}
 	double lo = 0, hi = 1;
 	for (int iter = 0; iter < 100; iter++) {
 		double mid = (lo + hi) / 2;
