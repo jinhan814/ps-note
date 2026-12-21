@@ -14,7 +14,7 @@ struct dinic {
 		deque q{ s }; dep[s] = 1;
 		while (q.size()) {
 			int cur = q.front(); q.pop_front();
-			for (const auto& [nxt, _, res] : adj[cur]) {
+			for (auto [nxt, _, res] : adj[cur]) {
 				if (res == 0 || dep[nxt]) continue;
 				q.push_back(nxt);
 				dep[nxt] = dep[cur] + 1;
