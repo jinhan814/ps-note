@@ -38,7 +38,7 @@
 | 23 | <img src="../../_assets/23.svg" height="16px"> | [비행기 타고 가요](https://acmicpc.net/problem/18193) | - | |
 | 24 | <img src="../../_assets/23.svg" height="16px"> | [Nine Judges](https://acmicpc.net/problem/18485) | https://qoj.ac/problem/12319 | |
 | 25 | <img src="../../_assets/23.svg" height="16px"> | [Bomas](https://acmicpc.net/problem/18526) | https://qoj.ac/problem/3163 | |
-| 26 | <img src="../../_assets/24.svg" height="16px"> | [Color a Tree](https://acmicpc.net/problem/1763) | https://www.spoj.com/problems/MTREECOL/ | |
+| 26 | <img src="../../_assets/24.svg" height="16px"> | [Color a Tree](https://acmicpc.net/problem/1763) | https://www.spoj.com/problems/MTREECOL | |
 | 27 | <img src="../../_assets/24.svg" height="16px"> | [Prefixuffix](https://acmicpc.net/problem/8235) | https://qoj.ac/problem/13311 | |
 | 28 | <img src="../../_assets/24.svg" height="16px"> | [배열](https://acmicpc.net/problem/13159) | https://jungol.co.kr/problem/3310 | |
 | 29 | <img src="../../_assets/24.svg" height="16px"> | [RNG](https://acmicpc.net/problem/13725) | https://www.codechef.com/problems/RNG | |
@@ -71,7 +71,7 @@
 | 56 | <img src="../../_assets/26.svg" height="16px"> | [Escape](https://acmicpc.net/problem/9539) | https://qoj.ac/problem/12582 | |
 | 57 | <img src="../../_assets/26.svg" height="16px"> | [Black and White Boxes](https://acmicpc.net/problem/13409) | https://qoj.ac/problem/183 | |
 | 58 | <img src="../../_assets/26.svg" height="16px"> | [수열과 쿼리 25](https://acmicpc.net/problem/17473) | https://qoj.ac/problem/18783 | |
-| 59 | <img src="../../_assets/26.svg" height="16px"> | [LCS 6](https://acmicpc.net/problem/18439) | https://www.spoj.com/problems/LCS0/ | |
+| 59 | <img src="../../_assets/26.svg" height="16px"> | [LCS 6](https://acmicpc.net/problem/18439) | https://www.spoj.com/problems/LCS0 | |
 | 60 | <img src="../../_assets/26.svg" height="16px"> | [Fast Spanning Tree](https://acmicpc.net/problem/18473) | https://qoj.ac/problem/7415 | |
 | 61 | <img src="../../_assets/26.svg" height="16px"> | [Keys](https://acmicpc.net/problem/22024) | https://qoj.ac/problem/1141 | |
 | 62 | <img src="../../_assets/27.svg" height="16px"> | [Bimatching](https://acmicpc.net/problem/16661) | https://qoj.ac/problem/5390 | |

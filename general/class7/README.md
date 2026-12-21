@@ -35,16 +35,16 @@
 | 20 | <img src="../../_assets/18.svg" height="16px"> | [책 구매하기 3](https://acmicpc.net/problem/11407) | - | |
 | 21 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 5](https://acmicpc.net/problem/11408) | - | |
 | 22 | <img src="../../_assets/18.svg" height="16px"> | [XOR](https://acmicpc.net/problem/12844) | - | |
-| 23 | <img src="../../_assets/18.svg" height="16px"> | [다각형 게임](https://acmicpc.net/problem/13034) | https://www.spoj.com/problems/HCT00001/ | |
+| 23 | <img src="../../_assets/18.svg" height="16px"> | [다각형 게임](https://acmicpc.net/problem/13034) | https://www.spoj.com/problems/HCT00001 | |
 | 24 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 1](https://acmicpc.net/problem/13537) | https://qoj.ac/problem/18759 | [source code](./sequence-and-query-1/main.cpp) |
 | 25 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 3](https://acmicpc.net/problem/13544) | https://qoj.ac/problem/18761 | |
 | 26 | <img src="../../_assets/18.svg" height="16px"> | [주식회사 승범이네](https://acmicpc.net/problem/16404) | https://qoj.ac/problem/16671 | |
-| 27 | <img src="../../_assets/18.svg" height="16px"> | [핌버](https://acmicpc.net/problem/16877) | https://www.spoj.com/problems/ADAFIMBR/ | |
+| 27 | <img src="../../_assets/18.svg" height="16px"> | [핌버](https://acmicpc.net/problem/16877) | https://www.spoj.com/problems/ADAFIMBR | |
 | 28 | <img src="../../_assets/18.svg" height="16px"> | [수열과 쿼리 20](https://acmicpc.net/problem/16903) | https://qoj.ac/problem/18778 | |
 | 29 | <img src="../../_assets/18.svg" height="16px"> | [성대나라의 물탱크](https://acmicpc.net/problem/18227) | - | |
 | 30 | <img src="../../_assets/19.svg" height="16px"> | [학교 가지마!](https://acmicpc.net/problem/1420) | - | |
 | 31 | <img src="../../_assets/19.svg" height="16px"> | [가장 가까운 두 점](https://acmicpc.net/problem/2261) | https://judge.yosupo.jp/problem/closest_pair | |
-| 32 | <img src="../../_assets/19.svg" height="16px"> | [Team Selection](https://acmicpc.net/problem/2336) | https://www.spoj.com/problems/NKTEAM/ | |
+| 32 | <img src="../../_assets/19.svg" height="16px"> | [Team Selection](https://acmicpc.net/problem/2336) | https://www.spoj.com/problems/NKTEAM | |
 | 33 | <img src="../../_assets/19.svg" height="16px"> | [PATULJCI](https://acmicpc.net/problem/2912) | https://qoj.ac/problem/17034 | |
 | 34 | <img src="../../_assets/19.svg" height="16px"> | [단방향 링크 네트워크](https://acmicpc.net/problem/3295) | https://jungol.co.kr/problem/11364 | |
 | 35 | <img src="../../_assets/19.svg" height="16px"> | [Admiral](https://acmicpc.net/problem/3640) | https://qoj.ac/problem/3564 | |
@@ -61,7 +61,7 @@
 | 46 | <img src="../../_assets/19.svg" height="16px"> | [서로 다른 수와 쿼리 1](https://acmicpc.net/problem/14897) | https://judge.yosupo.jp/problem/static_range_count_distinct | |
 | 47 | <img src="../../_assets/19.svg" height="16px"> | [하늘에서 떨어지는 1, 2, ..., R-L+1개의 별](https://acmicpc.net/problem/17353) | - | |
 | 48 | <img src="../../_assets/19.svg" height="16px"> | [별 포획](https://acmicpc.net/problem/30681) | - | |
-| 49 | <img src="../../_assets/20.svg" height="16px"> | [Mafia](https://acmicpc.net/problem/1210) | https://www.spoj.com/problems/MAFBOI08/ | |
+| 49 | <img src="../../_assets/20.svg" height="16px"> | [Mafia](https://acmicpc.net/problem/1210) | https://www.spoj.com/problems/MAFBOI08 | |
 | 50 | <img src="../../_assets/20.svg" height="16px"> | [Rectangles](https://acmicpc.net/problem/7626) | https://judge.yosupo.jp/problem/area_of_union_of_rectangles | |
 | 51 | <img src="../../_assets/20.svg" height="16px"> | [The Big Painting](https://acmicpc.net/problem/10538) | https://qoj.ac/problem/4510 | |
 | 52 | <img src="../../_assets/20.svg" height="16px"> | [수열과 쿼리 6](https://acmicpc.net/problem/13548) | https://qoj.ac/problem/18764 | |
@@ -77,7 +77,7 @@
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
 | 1 | <img src="../../_assets/16.svg" height="16px"> | [팰린드롬??](https://acmicpc.net/problem/11046) | - | |
-| 2 | <img src="../../_assets/16.svg" height="16px"> | [가장 긴 팰린드롬 부분 문자열](https://acmicpc.net/problem/13275) | https://www.spoj.com/problems/LPS/ | |
+| 2 | <img src="../../_assets/16.svg" height="16px"> | [가장 긴 팰린드롬 부분 문자열](https://acmicpc.net/problem/13275) | https://www.spoj.com/problems/LPS | |
 | 3 | <img src="../../_assets/16.svg" height="16px"> | [통신망 분할](https://acmicpc.net/problem/17398) | - | |
 | 4 | <img src="../../_assets/17.svg" height="16px"> | [부분 염기서열](https://acmicpc.net/problem/2020) | - | |
 | 5 | <img src="../../_assets/17.svg" height="16px"> | [Polygon](https://acmicpc.net/problem/2244) | https://qoj.ac/problem/13804 | |
@@ -126,7 +126,7 @@
 | 48 | <img src="../../_assets/21.svg" height="16px"> | [배열의 특징](https://acmicpc.net/problem/14180) | https://codeforces.com/contest/631/problem/E | |
 | 49 | <img src="../../_assets/21.svg" height="16px"> | [부분 수열의 점수](https://acmicpc.net/problem/14240) | https://codeforces.com/contest/660/problem/F | |
 | 50 | <img src="../../_assets/21.svg" height="16px"> | [Balance Beam](https://acmicpc.net/problem/16760) | https://qoj.ac/problem/1697 | |
-| 51 | <img src="../../_assets/21.svg" height="16px"> | [룩, 비숍, 킹, 나이트, 궁전 게임](https://acmicpc.net/problem/16880) | https://www.spoj.com/problems/ADAXMAS/ | |
+| 51 | <img src="../../_assets/21.svg" height="16px"> | [룩, 비숍, 킹, 나이트, 궁전 게임](https://acmicpc.net/problem/16880) | https://www.spoj.com/problems/ADAXMAS | |
 | 52 | <img src="../../_assets/21.svg" height="16px"> | [Disposable Switches](https://acmicpc.net/problem/18083) | https://qoj.ac/problem/2413 | |
 | 53 | <img src="../../_assets/21.svg" height="16px"> | [선분 교차 4](https://acmicpc.net/problem/20150) | https://eolymp.com/problems/1505 | |
 | 54 | <img src="../../_assets/21.svg" height="16px"> | [Nile](https://acmicpc.net/problem/32266) | https://qoj.ac/problem/9236 | |

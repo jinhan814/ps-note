@@ -37,7 +37,7 @@
 | 22 | <img src="../../_assets/20.svg" height="16px"> | [티떱랜드](https://acmicpc.net/problem/14177) | https://codeforces.com/contest/321/problem/E | |
 | 23 | <img src="../../_assets/20.svg" height="16px"> | [큰 수 곱셈 (2)](https://acmicpc.net/problem/15576) | https://judge.yosupo.jp/problem/multiplication_of_big_integers | |
 | 24 | <img src="../../_assets/20.svg" height="16px"> | [Boomerangs](https://acmicpc.net/problem/16583) | https://qoj.ac/problem/13163 | |
-| 25 | <img src="../../_assets/20.svg" height="16px"> | [연속합과 쿼리](https://acmicpc.net/problem/16993) | https://www.spoj.com/problems/GSS1/ | |
+| 25 | <img src="../../_assets/20.svg" height="16px"> | [연속합과 쿼리](https://acmicpc.net/problem/16993) | https://www.spoj.com/problems/GSS1 | |
 | 26 | <img src="../../_assets/20.svg" height="16px"> | [르모앙의 추측](https://acmicpc.net/problem/17134) | - | |
 | 27 | <img src="../../_assets/20.svg" height="16px"> | [Needle](https://acmicpc.net/problem/20176) | https://qoj.ac/problem/2529 | |
 | 28 | <img src="../../_assets/20.svg" height="16px"> | [반 나누기 (Hard)](https://acmicpc.net/problem/31397) | - | |
@@ -61,7 +61,7 @@
 | 46 | <img src="../../_assets/22.svg" height="16px"> | [Salesman](https://acmicpc.net/problem/5466) | https://qoj.ac/problem/12792 | [source code](./salesman/main.cpp) |
 | 47 | <img src="../../_assets/22.svg" height="16px"> | [경주](https://acmicpc.net/problem/5820) | https://qoj.ac/problem/2002 | [source code](./race/main.cpp) |
 | 48 | <img src="../../_assets/22.svg" height="16px"> | [Meteors](https://acmicpc.net/problem/8217) | https://qoj.ac/problem/320 | |
-| 49 | <img src="../../_assets/22.svg" height="16px"> | [트리와 K번째 수](https://acmicpc.net/problem/11932) | https://www.spoj.com/problems/COT/ | |
+| 49 | <img src="../../_assets/22.svg" height="16px"> | [트리와 K번째 수](https://acmicpc.net/problem/11932) | https://www.spoj.com/problems/COT | |
 | 50 | <img src="../../_assets/22.svg" height="16px"> | [XOR 쿼리](https://acmicpc.net/problem/13538) | https://www.codechef.com/problems/XRQRS | |
 | 51 | <img src="../../_assets/22.svg" height="16px"> | [수열과 쿼리 0](https://acmicpc.net/problem/13545) | https://codeforces.com/gym/101355/problem/E | |
 | 52 | <img src="../../_assets/22.svg" height="16px"> | [수열과 쿼리 4](https://acmicpc.net/problem/13546) | https://qoj.ac/problem/18762 | |
