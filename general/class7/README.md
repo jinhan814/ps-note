@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-- **진행도:** 13 / 117 (11.11%)
-- **마지막 업데이트:** 2026-12-13
+- **진행도:** 14 / 117 (11.97%)
+- **마지막 업데이트:** 2026-12-22
 
 ---
 
@@ -98,7 +98,7 @@
 | 20 | <img src="../../_assets/18.svg" height="16px"> | [Searching for Strings](https://acmicpc.net/problem/19608) | https://qoj.ac/problem/20351 | |
 | 21 | <img src="../../_assets/18.svg" height="16px"> | [뒤집기 K](https://acmicpc.net/problem/21162) | - | |
 | 22 | <img src="../../_assets/18.svg" height="16px"> | [pqbd](https://acmicpc.net/problem/25582) | - | |
-| 23 | <img src="../../_assets/19.svg" height="16px"> | [주차장](https://acmicpc.net/problem/1348) | https://archive.topcoder.com/ProblemStatement/pm/3530 | |
+| 23 | <img src="../../_assets/19.svg" height="16px"> | [주차장](https://acmicpc.net/problem/1348) | https://archive.topcoder.com/ProblemStatement/pm/3530 | [source code](./parking/main.cpp) |
 | 24 | <img src="../../_assets/19.svg" height="16px"> | [Picture](https://acmicpc.net/problem/2185) | https://jungol.co.kr/problem/1631 | |
 | 25 | <img src="../../_assets/19.svg" height="16px"> | [숫자판 만들기](https://acmicpc.net/problem/2365) | - | |
 | 26 | <img src="../../_assets/19.svg" height="16px"> | [Crosses and Crosses](https://acmicpc.net/problem/3596) | https://codeforces.com/gym/100078/problem/C | |
