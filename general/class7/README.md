@@ -50,7 +50,7 @@
 | 35 | <img src="../../_assets/19.svg" height="16px"> | [Admiral](https://acmicpc.net/problem/3640) | https://qoj.ac/problem/3564 | |
 | 36 | <img src="../../_assets/19.svg" height="16px"> | [Cat vs. Dog](https://acmicpc.net/problem/3683) | https://qoj.ac/problem/16077 | |
 | 37 | <img src="../../_assets/19.svg" height="16px"> | [K-th Number](https://acmicpc.net/problem/7469) | https://judge.yosupo.jp/problem/range_kth_smallest | |
-| 38 | <img src="../../_assets/19.svg" height="16px"> | [Potężna tablica](https://acmicpc.net/problem/8462) | https://codeforces.com/problemset/problem/86/D | |
+| 38 | <img src="../../_assets/19.svg" height="16px"> | [Potężna tablica](https://acmicpc.net/problem/8462) | https://codeforces.com/contest/86/problem/D | |
 | 39 | <img src="../../_assets/19.svg" height="16px"> | [고속도로](https://acmicpc.net/problem/10254) | https://judge.yosupo.jp/problem/furthest_pair | |
 | 40 | <img src="../../_assets/19.svg" height="16px"> | [Egg](https://acmicpc.net/problem/11012) | https://jungol.co.kr/problem/8401 | |
 | 41 | <img src="../../_assets/19.svg" height="16px"> | [No Cheating (Large)](https://acmicpc.net/problem/11014) | https://qoj.ac/problem/5769 | |
@@ -128,7 +128,7 @@
 | 50 | <img src="../../_assets/21.svg" height="16px"> | [Balance Beam](https://acmicpc.net/problem/16760) | https://qoj.ac/problem/1697 | |
 | 51 | <img src="../../_assets/21.svg" height="16px"> | [룩, 비숍, 킹, 나이트, 궁전 게임](https://acmicpc.net/problem/16880) | https://www.spoj.com/problems/ADAXMAS/ | |
 | 52 | <img src="../../_assets/21.svg" height="16px"> | [Disposable Switches](https://acmicpc.net/problem/18083) | https://qoj.ac/problem/2413 | |
-| 53 | <img src="../../_assets/21.svg" height="16px"> | [선분 교차 4](https://acmicpc.net/problem/20150) | https://eolymp.com/en/problems/1505 | |
+| 53 | <img src="../../_assets/21.svg" height="16px"> | [선분 교차 4](https://acmicpc.net/problem/20150) | https://eolymp.com/problems/1505 | |
 | 54 | <img src="../../_assets/21.svg" height="16px"> | [Nile](https://acmicpc.net/problem/32266) | https://qoj.ac/problem/9236 | |
 | 55 | <img src="../../_assets/22.svg" height="16px"> | [GCD Determinant](https://acmicpc.net/problem/3752) | https://codeforces.com/gym/101462/problem/H | |
 | 56 | <img src="../../_assets/22.svg" height="16px"> | [Split the sequence](https://acmicpc.net/problem/10067) | https://qoj.ac/problem/276 | |

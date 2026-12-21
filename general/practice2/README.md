@@ -16,7 +16,7 @@
 | 3 | <img src="../../_assets/15.svg" height="16px"> | [혼란](https://acmicpc.net/problem/3037) | https://qoj.ac/problem/17566 | [source code](./zbrka/main.cpp) |
 | 4 | <img src="../../_assets/21.svg" height="16px"> | [Driving Exam](https://acmicpc.net/problem/8150) | https://qoj.ac/problem/12698 | |
 | 5 | <img src="../../_assets/19.svg" height="16px"> | [Temperature](https://acmicpc.net/problem/8212) | https://qoj.ac/problem/315 | [source code](./temperature/main.cpp) |
-| 6 | <img src="../../_assets/21.svg" height="16px"> | [Roboty binarne](https://acmicpc.net/problem/8458) | https://szkopul.edu.pl/problemset/problem/o4rf-EbHyBTGgvbEPvm1bH6i/site/?key=statement | |
+| 6 | <img src="../../_assets/21.svg" height="16px"> | [Roboty binarne](https://acmicpc.net/problem/8458) | https://szkopul.edu.pl/problemset/problem/o4rf-EbHyBTGgvbEPvm1bH6i/site/ | |
 | 7 | <img src="../../_assets/21.svg" height="16px"> | [Intercity](https://acmicpc.net/problem/9264) | https://qoj.ac/problem/15741 | [source code](./intercity/main.cpp) |
 | 8 | <img src="../../_assets/22.svg" height="16px"> | [Question](https://acmicpc.net/problem/10117) | https://qoj.ac/problem/13613 | |
 | 9 | <img src="../../_assets/18.svg" height="16px"> | [Self Representing Seq](https://acmicpc.net/problem/10220) | - | |
