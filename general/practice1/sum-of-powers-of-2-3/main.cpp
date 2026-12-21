@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-auto sol(int n) {
+auto sol = [](int n) {
 	vector ret(0, pair(0, 0));
 	auto rec = [&](const auto& self, int n, int a, int b) -> void {
 		while (n % 2 == 0) a++, n /= 2;
@@ -13,7 +13,7 @@ auto sol(int n) {
 	};
 	rec(rec, n, 0, 0);
 	return ret;
-}
+};
 
 int main() {
 	cin.tie(0)->sync_with_stdio(0);

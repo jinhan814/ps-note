@@ -5,10 +5,6 @@ using i64 = long long;
 
 constexpr int mod = 998'244'353;
 
-constexpr int add(int a, int b) {
-	return a + b < mod ? a + b : a + b - mod;
-}
-
 constexpr int mul(int a, int b) {
 	return i64(a) * b % mod;
 }

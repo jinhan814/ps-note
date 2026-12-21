@@ -1,8 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-using f64 = double;
-
 auto sol = [](int n, int k, string s) {
 	vector p(n + 1, 0);
 	for (int i = 0; i < n; i++) {

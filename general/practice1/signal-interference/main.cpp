@@ -1,7 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-using i64 = long long;
 using f64 = double;
 
 auto sol = [](int n, int m, auto v) {

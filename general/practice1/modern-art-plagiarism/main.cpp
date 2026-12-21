@@ -1,8 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-auto bipartite_matching = [](const auto& adj) {
-	const int n = adj.size() - 1;
+auto bipartite_matching = [](auto adj) {
+	int n = adj.size() - 1;
 	vector par(n + 1, 0), c(n + 1, 0);
 	auto dfs = [&](const auto& self, int cur) -> bool {
 		if (c[cur]++) return 0;

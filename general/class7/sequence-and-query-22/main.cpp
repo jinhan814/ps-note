@@ -24,12 +24,12 @@ private:
 
 auto sol = [](int n, int q, auto v, auto qs) {
 	vector c(0, pair(0, 0));
-	for (int i = 0, j = 0; i < q; i++) {
+	for (int i = 0; i < q; i++) {
 		if (qs[i][0] != 1) continue;
 		c.push_back(pair(qs[i][1], qs[i][2]));
 	}
 	vector buc(c.size() + 1, vector(0, 0));
-	for (int i = 0, j = 0; i < q; i++) {
+	for (int i = 0; i < q; i++) {
 		if (qs[i][0] != 2) continue;
 		buc[qs[i][1]].push_back(i);
 	}
