@@ -19,7 +19,7 @@ auto calc = [](const string& s, const string& t) {
 };
 
 auto matmul = [](int n, const auto& a, const auto& b) {
-	vector c(n, vector(n, 1LL << 60));
+	vector c(n, vector(n, i64(1) << 60));
 	for (int i = 0; i < n; i++) {
 		for (int j = 0; j < n; j++)
 			for (int k = 0; k < n; k++)
@@ -29,8 +29,8 @@ auto matmul = [](int n, const auto& a, const auto& b) {
 };
 
 auto sol = [](int n, int k, auto v) {
-	vector a(n, vector(n, 1LL << 60));
-	vector b(n, vector(n, 0LL));
+	vector a(n, vector(n, i64(1) << 60));
+	vector b(n, vector(n, i64(0)));
 	for (int i = 0; i < n; i++) {
 		a[i][i] = v[i].size();
 		for (int j = 0; j < n; j++) b[i][j] = calc(v[i], v[j]);
@@ -39,7 +39,7 @@ auto sol = [](int n, int k, auto v) {
 		if (x & 1) a = matmul(n, a, b);
 		b = matmul(n, b, b);
 	}
-	i64 ret = 1LL << 60;
+	i64 ret = i64(1) << 60;
 	for (int i = 0; i < n; i++) {
 		for (int j = 0; j < n; j++) ret = min(ret, a[i][j]);
 	}

@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-using i128 = __int128_t;
+using i128 = __int128;
 
 istream& operator>>(istream& in, i128& n) {
 	string s; in >> s;

@@ -3,7 +3,7 @@ using namespace std;
 
 using i64 = long long;
 
-template<int mod = 119 << 23 | 1, int g = 3>
+template<int mod = 998'244'353, int g = 3>
 auto conv(auto a, auto b) {
 	auto add = [&](int a, int b) {
 		return a + b < mod ? a + b : a + b - mod;

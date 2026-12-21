@@ -1,14 +1,16 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-constexpr int mod = 1e9 + 7;
+using i64 = long long;
+
+constexpr int mod = 1'000'000'007;
 
 constexpr int add(int a, int b) {
 	return a + b < mod ? a + b : a + b - mod;
 }
 
 constexpr int mul(int a, int b) {
-	return 1LL * a * b % mod;
+	return i64(a) * b % mod;
 }
 
 auto sol = [](int n) {

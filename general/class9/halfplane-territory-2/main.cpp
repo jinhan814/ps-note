@@ -8,25 +8,25 @@ struct hull {
 		while (data.size() > 1) {
 			auto [a1, b1] = data.end()[-2];
 			auto [a2, b2] = data.back();
-			i64 r1 = 1LL * (b1 - b2) * (a - a2);
-			i64 r2 = 1LL * (b2 - b) * (a2 - a1);
+			i64 r1 = i64(b1 - b2) * (a - a2);
+			i64 r2 = i64(b2 - b) * (a2 - a1);
 			if (r1 < r2) break;
 			data.pop_back();
 		}
 		data.push_back({ a, b });
 	}
 	i64 query(int x) {
-		if (data.empty()) return -(1LL << 60);
+		if (data.empty()) return -(i64(1) << 60);
 		while (data.size() > 1) {
 			auto [a1, b1] = data.end()[-2];
 			auto [a2, b2] = data.back();
-			i64 r1 = 1LL * a1 * x + b1;
-			i64 r2 = 1LL * a2 * x + b2;
+			i64 r1 = i64(a1) * x + b1;
+			i64 r2 = i64(a2) * x + b2;
 			if (r1 < r2) break;
 			data.pop_back();
 		}
 		auto [a, b] = data.back();
-		return 1LL * a * x + b;
+		return i64(a) * x + b;
 	}
 private:
 	vector<array<int, 2>> data;
@@ -64,11 +64,11 @@ auto sol = [](int q, auto qs) {
 		}
 	};
 	auto query = [&](int i, int x) {
-		i64 ret = -(1LL << 60);
+		i64 ret = -(i64(1) << 60);
 		for (i |= sz; i; i >>= 1) ret = max(ret, tree[i].query(x));
 		return ret;
 	};
-	vector res(b.size(), 0LL);
+	vector res(b.size(), i64(0));
 	for (auto [l, r] : a) push(l, r, qs[l][1], qs[l][2]);
 	for (auto [i, p] : b) res[p] = query(i, qs[i][1]);
 	return res;
@@ -84,7 +84,7 @@ int main() {
 	}
 	auto res = sol(q, qs);
 	for (i64 x : res) {
-		if (x == -(1LL << 60)) cout << "EMPTY SET" << '\n';
+		if (x == -(i64(1) << 60)) cout << "EMPTY SET" << '\n';
 		else cout << x << '\n';
 	}
 }

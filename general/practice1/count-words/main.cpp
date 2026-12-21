@@ -3,7 +3,7 @@ using namespace std;
 
 using i64 = long long;
 
-constexpr int mod = 119 << 23 | 1;
+constexpr int mod = 998'244'353;
 
 constexpr int add(int a, int b) {
 	return a + b < mod ? a + b : a + b - mod;
