@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-auto sol_0 = [](int n, int m, string a, string b) {
+auto sol0 = [](int n, int m, string a, string b) {
 	vector dp(n + 1, vector(m + 1, -1));
 	auto rec = [&](const auto& self, int i, int j) -> int {
 		if (i == 0) return j;
@@ -14,7 +14,7 @@ auto sol_0 = [](int n, int m, string a, string b) {
 	return rec(rec, n, m);
 };
 
-auto sol_1 = [](int n, int m, string a, string b) {
+auto sol1 = [](int n, int m, string a, string b) {
 	vector dp(n + 1, vector(m + 1, vector(3, -1)));
 	auto rec = [&](const auto& self, int i, int j, int p) -> int {
 		if (i == 0 && j == 0) return 0;
@@ -54,7 +54,7 @@ auto sol_1 = [](int n, int m, string a, string b) {
 	return rec(rec, n, m, 52);
 };
 
-auto sol_2 = [](int n, int m, string a, string b) {
+auto sol2 = [](int n, int m, string a, string b) {
 	vector dp(n + 1, vector(m + 1, vector(5 * 5, -1)));
 	auto f = [](int x, int p1, int p2) {
 		if (x == p1 || x == p2) return 52;
@@ -111,7 +111,7 @@ auto sol_2 = [](int n, int m, string a, string b) {
 	return rec(rec, n, m, 52, 52);
 };
 
-auto sol_3 = [](int n, int m, string a, string b) {
+auto sol3 = [](int n, int m, string a, string b) {
 	vector dp(n + 1, vector(m + 1, vector(7 * 7 * 7, -1)));
 	auto f = [](int x, int p1, int p2, int p3) {
 		if (x == p1 || x == p2 || x == p3) return 52;
@@ -193,10 +193,10 @@ auto sol_3 = [](int n, int m, string a, string b) {
 auto sol = [](int n, int m, int k, string a, string b) {
 	for (char& c : a) c = c >= 'a' ? c - 'a' : c - 'A' + 26;
 	for (char& c : b) c = c >= 'a' ? c - 'a' : c - 'A' + 26;
-	if (k == 0) return sol_0(n, m, a, b);
-	if (k == 1) return sol_1(n, m, a, b);
-	if (k == 2) return sol_2(n, m, a, b);
-	if (k == 3) return sol_3(n, m, a, b);
+	if (k == 0) return sol0(n, m, a, b);
+	if (k == 1) return sol1(n, m, a, b);
+	if (k == 2) return sol2(n, m, a, b);
+	if (k == 3) return sol3(n, m, a, b);
 	assert(0);
 	return -1;
 };

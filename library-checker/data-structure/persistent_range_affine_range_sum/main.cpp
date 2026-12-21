@@ -50,7 +50,7 @@ auto sol = [](int n, int q, auto v, auto qs) {
 		tree[i][0] = add(tree[i][0], mul(lazy[i][1], r - l + 1));
 		lazy[i] = array{ 1, 0 };
 	};
-	auto update_1 = [&](int node, int l, int r, int a, int b) {
+	auto update1 = [&](int node, int l, int r, int a, int b) {
 		tree.push_back(tree[node]);
 		lazy.push_back(lazy[node]);
 		node = tree.size() - 1;
@@ -70,7 +70,7 @@ auto sol = [](int n, int q, auto v, auto qs) {
 		rec(rec, node, 0, n - 1);
 		return node;
 	};
-	auto update_2 = [&](int node1, int node2, int l, int r) {
+	auto update2 = [&](int node1, int node2, int l, int r) {
 		tree.push_back(tree[node1]);
 		lazy.push_back(lazy[node1]);
 		node1 = tree.size() - 1;
@@ -112,12 +112,12 @@ auto sol = [](int n, int q, auto v, auto qs) {
 	};
 	vector ret(0, 0);
 	for (int i = 0; i < n; i++) {
-		root[0] = update_1(root[0], i, i, 0, v[i]);
+		root[0] = update1(root[0], i, i, 0, v[i]);
 	}
 	for (int iter = 0; iter < q; iter++) {
 		auto [op, a, b, c, d, e] = qs[iter];
-		if (op == 0) root[iter + 1] = update_1(root[a + 1], b, c - 1, d, e);
-		if (op == 1) root[iter + 1] = update_2(root[a + 1], root[b + 1], c, d - 1);
+		if (op == 0) root[iter + 1] = update1(root[a + 1], b, c - 1, d, e);
+		if (op == 1) root[iter + 1] = update2(root[a + 1], root[b + 1], c, d - 1);
 		if (op == 2) ret.push_back(query(root[a + 1], b, c - 1));
 	}
 	return ret;
