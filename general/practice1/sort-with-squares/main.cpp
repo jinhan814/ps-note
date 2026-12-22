@@ -1,8 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-using i64 = long long;
 using i128 = __int128;
+using i64 = long long;
 
 auto sol = [](int n, auto v) {
 	auto c = v;
