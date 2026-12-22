@@ -37,7 +37,7 @@ using mint = modint<998'244'353>;
 struct segtree {
 	segtree(int n) : sz(1 << (__lg(n - 1 | 1) + 1)), d1(sz << 1), d2(sz << 1), lazy(sz << 1) {}
 	void update(int l, int r, mint x) {
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> void {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			push(node, node_l, node_r);
 			if (node_r < l || r < node_l) return;
 			if (l <= node_l && node_r <= r) {

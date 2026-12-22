@@ -19,7 +19,7 @@ struct segtree {
 		vector buc(0, tuple(0, line(0, 0), 0, 0));
 		int lim = tree.size();
 		int cnt = 0;
-		auto rec = [&](const auto& self, int node, int node_l, int node_r, line hi) -> void {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r, line hi) {
 			if (node < lim) {
 				buc.push_back(tuple(node, tree[node], l[node], r[node]));
 			}

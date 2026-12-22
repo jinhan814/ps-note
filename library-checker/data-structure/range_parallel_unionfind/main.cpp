@@ -30,7 +30,7 @@ private:
 auto sol = [](int n, int q, auto v, auto qs) {
 	vector uf(19, union_find(n));
 	int acc = 0;
-	auto rec = [&](const auto& self, int bit, int a, int b) -> void {
+	auto rec = [&](const auto& self, int bit, int a, int b) {
 		if (uf[bit].find(a) == uf[bit].find(b)) return;
 		if (bit == 0) {
 			a = uf[bit].find(a);

@@ -14,7 +14,7 @@ auto sol = [](string a, string b) {
 		return ret;
 	};
 	string ret;
-	auto trace = [&](const auto& self, int i, int j) -> void {
+	auto trace = [&](const auto& self, int i, int j) {
 		if (i < 0 || j < 0) return;
 		int val = rec(rec, i, j);
 		if (rec(rec, i - 1, j) == val) {

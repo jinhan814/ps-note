@@ -46,7 +46,7 @@ auto sol = [](int n, int k, auto adj) {
 		dp[0] = 0;
 		for (auto [nxt, cost] : adj[cur]) {
 			if (f(nxt)) continue;
-			auto calc = [&](const auto& self, int cur, int prv, int dep, int acc) -> void {
+			auto calc = [&](const auto& self, int cur, int prv, int dep, int acc) {
 				if (acc > k) return;
 				ret = min(ret, dp[k - acc] + dep);
 				for (auto [nxt, cost] : adj[cur]) {
@@ -55,7 +55,7 @@ auto sol = [](int n, int k, auto adj) {
 					self(self, nxt, cur, dep + 1, acc + cost);
 				}
 			};
-			auto push = [&](const auto& self, int cur, int prv, int dep, int acc) -> void {
+			auto push = [&](const auto& self, int cur, int prv, int dep, int acc) {
 				if (acc > k) return;
 				dp[acc] = min(dp[acc], dep);
 				for (auto [nxt, cost] : adj[cur]) {
@@ -69,7 +69,7 @@ auto sol = [](int n, int k, auto adj) {
 		}
 		for (auto [nxt, cost] : adj[cur]) {
 			if (f(nxt)) continue;
-			auto push = [&](const auto& self, int cur, int prv, int dep, int acc) -> void {
+			auto push = [&](const auto& self, int cur, int prv, int dep, int acc) {
 				if (acc > k) return;
 				dp[acc] = 1 << 30;
 				for (auto [nxt, cost] : adj[cur]) {

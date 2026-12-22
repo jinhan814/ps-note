@@ -21,7 +21,7 @@ struct segtree {
 		while (i >>= 1) tree[i] = tree[i << 1] + tree[i << 1 | 1];
 	}
 	void update(int l, int r, int x) {
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> void {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			push(node);
 			if (node_r < l || r < node_l) return;
 			if (l <= node_l && node_r <= r) {

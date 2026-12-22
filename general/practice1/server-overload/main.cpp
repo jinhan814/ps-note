@@ -20,7 +20,7 @@ auto sol = [](int n, int k, auto v) {
 		int sz = c.size() - 1 + n / 3;
 		if (sz > k) sz = k;
 		vector nc(sz + 1, i64(0));
-		auto rec = [&](const auto& self, int l, int r, int opt_l, int opt_r) -> void {
+		auto rec = [&](const auto& self, int l, int r, int opt_l, int opt_r) {
 			if (l > r) return;
 			int mid = (l + r) / 2;
 			int opt = -1;

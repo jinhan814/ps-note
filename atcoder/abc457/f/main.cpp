@@ -16,7 +16,7 @@ constexpr int mul(int a, int b) {
 struct segtree {
 	segtree(int n) : sz(1 << (__lg(n - 1 | 1) + 1)), tree(sz << 1), lazy(sz << 1, 1) {}
 	void update_mul(int l, int r, int x) {
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> void {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			push(node);
 			if (r < node_l || node_r < l) return;
 			if (l <= node_l && node_r <= r) {
@@ -31,7 +31,7 @@ struct segtree {
 		rec(rec, 1, 1, sz);
 	}
 	void update_add(int i, int x) {
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> void {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			push(node);
 			if (node_l == node_r) {
 				tree[node] = add(tree[node], x);
