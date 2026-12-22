@@ -22,7 +22,7 @@ struct segtree {
 		rec(rec, 1, 0, sz - 1);
 	}
 	i64 query(int l, int r) {
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> i64 {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			push(node);
 			if (node_r < l || r < node_l) return i64(1) << 60;
 			if (l <= node_l && node_r <= r) return tree[node];

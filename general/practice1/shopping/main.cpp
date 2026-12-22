@@ -3,7 +3,7 @@ using namespace std;
 
 auto sol = [](int n, int m, auto v) {
 	vector dp(n, vector(m, vector(32, -1)));
-	auto rec = [&](const auto& self, int x, int y, int f1, int f2, int f3, int f4, int f5) -> int {
+	auto rec = [&](const auto& self, int x, int y, int f1, int f2, int f3, int f4, int f5) {
 		if (x == n - 1 && y == m - 1) return v[x][y] != '.' && !f4 ? v[x][y] - '0' : 0;
 		int& ret = dp[x][y][f1 | f2 << 1 | f3 << 2 | f4 << 3 | f5 << 4];
 		if (ret != -1) return ret;

@@ -3,7 +3,7 @@ using namespace std;
 
 auto sol0 = [](int n, int m, string a, string b) {
 	vector dp(n + 1, vector(m + 1, -1));
-	auto rec = [&](const auto& self, int i, int j) -> int {
+	auto rec = [&](const auto& self, int i, int j) {
 		if (i == 0) return j;
 		if (j == 0) return i;
 		int& ret = dp[i][j];
@@ -16,7 +16,7 @@ auto sol0 = [](int n, int m, string a, string b) {
 
 auto sol1 = [](int n, int m, string a, string b) {
 	vector dp(n + 1, vector(m + 1, vector(3, -1)));
-	auto rec = [&](const auto& self, int i, int j, int p) -> int {
+	auto rec = [&](const auto& self, int i, int j, int p) {
 		if (i == 0 && j == 0) return 0;
 		int k;
 		if (i > 0 && a[i - 1] == p) k = 0;
@@ -60,7 +60,7 @@ auto sol2 = [](int n, int m, string a, string b) {
 		if (x == p1 || x == p2) return 52;
 		return p1;
 	};
-	auto rec = [&](const auto& self, int i, int j, int p1, int p2) -> int {
+	auto rec = [&](const auto& self, int i, int j, int p1, int p2) {
 		if (i == 0 && j == 0) return 0;
 		int k1;
 		if (i > 0 && a[i - 1] == p1) k1 = 0;
@@ -122,7 +122,7 @@ auto sol3 = [](int n, int m, string a, string b) {
 		if (x == p3) return p1;
 		return p2;
 	};
-	auto rec = [&](const auto& self, int i, int j, int p1, int p2, int p3) -> int {
+	auto rec = [&](const auto& self, int i, int j, int p1, int p2, int p3) {
 		if (i == 0 && j == 0) return 0;
 		int k1;
 		if (i > 0 && a[i - 1] == p1) k1 = 0;

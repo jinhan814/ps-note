@@ -3,7 +3,7 @@ using namespace std;
 
 auto sol = [](int n, int m, auto adj) {
 	vector dp(n + 1, -1);
-	auto rec = [&](const auto& self, int cur) -> int {
+	auto rec = [&](const auto& self, int cur) {
 		int& ret = dp[cur];
 		if (ret != -1) return ret;
 		ret = 0;

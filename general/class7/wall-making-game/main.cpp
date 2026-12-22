@@ -3,7 +3,7 @@ using namespace std;
 
 auto sol = [](int n, int m, auto v) {
 	vector g(n, vector(m, vector(n, vector(m, -1))));
-	auto rec = [&](const auto& self, int x1, int y1, int x2, int y2) -> int {
+	auto rec = [&](const auto& self, int x1, int y1, int x2, int y2) {
 		if (x1 > x2 || y1 > y2) return 0;
 		int& ret = g[x1][y1][x2][y2];
 		if (ret != -1) return ret;

@@ -77,7 +77,7 @@ struct segtree {
 		}
 	}
 	i64 query(int x) const {
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> i64 {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			if (node_r - node_l == 1) return tree[node].get(x);
 			i64 ret = tree[node].get(x);
 			int mid = (node_l + node_r) >> 1;

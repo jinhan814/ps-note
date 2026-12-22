@@ -5,7 +5,7 @@ auto sol = [](int n, int q, auto qs) {
 	vector p(n + 1, -1);
 	vector c(n + 1, 0);
 	vector d(n + 1, 0);
-	auto find = [&](const auto& self, int i) -> int {
+	auto find = [&](const auto& self, int i) {
 		if (p[i] < 0) return i;
 		if (p[p[i]] < 0) return p[i];
 		int ret = self(self, p[i]);

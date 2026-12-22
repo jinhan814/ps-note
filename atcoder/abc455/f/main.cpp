@@ -54,7 +54,7 @@ struct segtree {
 		rec(rec, 1, 1, sz);
 	}
 	mint query1(int l, int r) {
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> mint {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			push(node, node_l, node_r);
 			if (node_r < l || r < node_l) return mint(0);
 			if (l <= node_l && node_r <= r) return d1[node];
@@ -66,7 +66,7 @@ struct segtree {
 		return rec(rec, 1, 1, sz);
 	}
 	mint query2(int l, int r) {
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> mint {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			push(node, node_l, node_r);
 			if (node_r < l || r < node_l) return mint(0);
 			if (l <= node_l && node_r <= r) return d2[node];

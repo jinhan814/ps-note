@@ -17,7 +17,7 @@ auto sol = [](int n, int a, int b, auto v) {
 			pb[i] = k;
 		}
 		vector dp(a + 1, vector(b + 1, -1));
-		auto rec = [&](const auto& self, int x, int y) -> int {
+		auto rec = [&](const auto& self, int x, int y) {
 			int& ret = dp[x][y];
 			if (ret != -1) return ret;
 			ret = 0;

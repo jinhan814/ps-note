@@ -3,7 +3,7 @@ using namespace std;
 
 auto sol = [](string a, string b) {
 	vector dp(a.size(), vector(b.size(), -1));
-	auto rec = [&](const auto& self, int i, int j) -> int {
+	auto rec = [&](const auto& self, int i, int j) {
 		if (i < 0 || j < 0) return 0;
 		int& ret = dp[i][j];
 		if (ret != -1) return ret;

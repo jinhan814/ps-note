@@ -42,7 +42,7 @@ auto sol = [](int n, int m, auto v) {
 	vector c(m, vector(m, 0));
 	for (int i = 0; i < m; i++) {
 		vector dp(1 << m, vector(m, -1));
-		auto rec = [&](const auto& self, int mask, int cur) -> int {
+		auto rec = [&](const auto& self, int mask, int cur) {
 			if (mask == 1 << i) return 1;
 			int& ret = dp[mask][cur];
 			if (ret != -1) return ret;

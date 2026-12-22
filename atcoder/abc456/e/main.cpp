@@ -6,7 +6,7 @@ auto sol = [](int n, int m, int k, auto v, auto adj) {
 		adj[i].push_back(i);
 	}
 	vector c(n + 1, vector(k, 0));
-	auto rec = [&](const auto& self, int cur, int i) -> bool {
+	auto rec = [&](const auto& self, int cur, int i) {
 		c[cur][i] = 1;
 		int ni = i + 1 < k ? i + 1 : 0;
 		for (int nxt : adj[cur]) {

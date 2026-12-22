@@ -4,7 +4,7 @@ using namespace std;
 using i64 = long long;
 
 auto sol = [](int n, auto p, auto v) {
-	auto rec = [&](const auto& self, int l, int r) -> vector<i64> {
+	auto rec = [&](const auto& self, int l, int r) {
 		if (l > r) return vector(1, i64(0));
 		int pos = l;
 		for (int i = l; i <= r; i++) {

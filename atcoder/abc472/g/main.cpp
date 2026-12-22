@@ -6,7 +6,7 @@ auto sol = [](int n, int m, auto v) {
 	auto f = [&](int i, int j) {
 		return v[i][j] == '+' ? 1 : -1;
 	};
-	auto rec = [&](const auto& self, int i, int j, int mask) -> int {
+	auto rec = [&](const auto& self, int i, int j, int mask) {
 		if (j == m) i++, j = 0;
 		if (i == n) return 0;
 		if (dp[i][j].count(mask)) return dp[i][j][mask];

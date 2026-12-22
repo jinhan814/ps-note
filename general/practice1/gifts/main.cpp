@@ -15,7 +15,7 @@ auto sol = [](int n, int m, int k, auto v) {
 	};
 	map cache{ pair(tuple(0, 0, 0, vector(0, pair(0, 0))), 0) };
 	cache.clear();
-	auto rec = [&](const auto& self, int x, int y, int k, auto buc) -> int {
+	auto rec = [&](const auto& self, int x, int y, int k, auto buc) {
 		buc = conv(x, y, k, buc);
 		if (cache.count(tuple(x, y, k, buc))) return cache[tuple(x, y, k, buc)];
 		int ret = -1;

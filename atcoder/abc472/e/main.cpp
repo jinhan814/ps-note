@@ -5,7 +5,7 @@ auto sol = [](int n, int m, auto adj) {
 	vector par(n + 1, -1);
 	vector c(n + 1, -1);
 	int a = -1, b = -1;
-	auto rec = [&](const auto& self, int cur, int col) -> bool {
+	auto rec = [&](const auto& self, int cur, int col) {
 		c[cur] = col;
 		for (int nxt : adj[cur]) {
 			if (c[nxt] != -1) {

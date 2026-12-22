@@ -13,7 +13,7 @@ auto sol = [](int n, int m, auto v) {
 		if (v[i][0] == 2) d[j] |= 2;
 	}
 	vector dp(c.size(), vector(m + 1, array{ -1, -1, -1, -1 }));
-	auto rec = [&](const auto& self, int i, int j, int s) -> int {
+	auto rec = [&](const auto& self, int i, int j, int s) {
 		if (i == c.size()) return 0;
 		int& ret = dp[i][j][s - 1];
 		if (ret != -1) return ret;

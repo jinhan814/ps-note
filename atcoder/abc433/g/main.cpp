@@ -69,7 +69,7 @@ auto sol = [](string s) {
 		buc[lcp[i]].push_back(i);
 		tree.update(i, lcp[i]);
 	}
-	auto rec = [&](const auto& self, int l, int r, int x) -> bool {
+	auto rec = [&](const auto& self, int l, int r, int x) {
 		if (l == r) return false;
 		auto it = lower_bound(buc[x].begin(), buc[x].end(), l);
 		vector cand(1, l - 1);

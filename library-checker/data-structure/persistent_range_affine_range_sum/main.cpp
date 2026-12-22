@@ -99,7 +99,7 @@ auto sol = [](int n, int q, auto v, auto qs) {
 		tree.push_back(tree[node]);
 		lazy.push_back(lazy[node]);
 		node = tree.size() - 1;
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> int {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			push(node, node_l, node_r);
 			if (node_r < l || r < node_l) return 0;
 			if (l <= node_l && node_r <= r) return tree[node][0];

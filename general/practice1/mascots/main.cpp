@@ -33,7 +33,7 @@ auto sol = [](int n, int m, int k, auto v) {
 		return mul(v1, pow(v2, mod - 2));
 	};
 	vector dp(n + 1, vector(m + 1, -1));
-	auto rec = [&](const auto& self, int i, int j) -> int {
+	auto rec = [&](const auto& self, int i, int j) {
 		if (i == n && j == m) return 1;
 		int& ret = dp[i][j];
 		if (ret != -1) return ret;

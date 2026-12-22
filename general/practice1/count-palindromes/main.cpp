@@ -11,7 +11,7 @@ auto sol = [](int n, int lim, auto v) {
 	vector rv = v;
 	for (int i = 0; i < n; i++) reverse(rv[i].begin(), rv[i].end());
 	vector dp(lim + 1, vector(n, vector(16, vector(2, -1))));
-	auto rec = [&](const auto& self, int len, int i, int j, int f) -> int {
+	auto rec = [&](const auto& self, int len, int i, int j, int f) {
 		int& ret = dp[len][i][j][f];
 		if (ret != -1) return ret;
 		ret = 0;

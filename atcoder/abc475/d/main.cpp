@@ -12,7 +12,7 @@ auto is_prime = [](int n) {
 
 auto sol = [](string s) {
 	vector v(26, -1);
-	auto rec = [&](const auto& self, int p, int mask) -> int {
+	auto rec = [&](const auto& self, int p, int mask) {
 		if (p == s.size()) {
 			int val = 0;
 			for (char c : s) val = 10 * val + v[c - 'a'];

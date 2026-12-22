@@ -16,7 +16,7 @@ int main() {
 	int n, q; cin >> n >> q;
 	vector p(n + 1, -1);
 	vector v(n + 1, 0);
-	auto find = [&](const auto& self, int i) -> int {
+	auto find = [&](const auto& self, int i) {
 		if (p[i] == -1) return i;
 		if (p[p[i]] == -1) return p[i];
 		self(self, p[i]);

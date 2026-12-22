@@ -11,7 +11,7 @@ auto sol = [](int n, auto v) {
 		i64 dy = v[i][1] - v[j][1];
 		return sqrt(dx * dx + dy * dy);
 	};
-	auto rec = [&](const auto& self, int l, int r) -> f64 {
+	auto rec = [&](const auto& self, int l, int r) {
 		if (r - l + 1 < 3) return 1e18;
 		int mid = (l + r) / 2;
 		f64 ret = min(self(self, l, mid), self(self, mid + 1, r));

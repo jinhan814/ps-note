@@ -3,7 +3,7 @@ using namespace std;
 
 auto sol = [](auto v) {
 	vector dp(9, vector(9, vector(1 << 13, -1)));
-	auto rec = [&](const auto& self, int x, int y, int mask) -> int {
+	auto rec = [&](const auto& self, int x, int y, int mask) {
 		if (y == 9) x++, y = 0;
 		if (x == 9) return mask == 0 ? 0 : 1 << 30;
 		int& ret = dp[x][y][mask];

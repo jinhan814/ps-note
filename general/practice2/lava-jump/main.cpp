@@ -5,7 +5,7 @@ auto sol = [](int n, auto v) {
 	if (n > 22) return vector(n, false);
 	vector dp(2 * n * n, false);
 	vector c(2 * n * n, false);
-	auto rec = [&](const auto& self, int i, int j, int f) -> bool {
+	auto rec = [&](const auto& self, int i, int j, int f) {
 		int p = (i * n + j) * 2 + f;
 		if (c[p]) return dp[p];
 		c[p] = true;

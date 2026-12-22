@@ -44,7 +44,7 @@ struct segtree {
 		rec(rec, 1, 1, sz);
 	}
 	int query(int i) {
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> int {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			push(node);
 			if (node_l == node_r) return tree[node];
 			int mid = (node_l + node_r) / 2;

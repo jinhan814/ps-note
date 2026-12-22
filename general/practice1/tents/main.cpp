@@ -19,7 +19,7 @@ constexpr int mul(int a, int b) {
 
 auto sol = [](int n, int m) {
 	vector dp(n + 1, vector(m + 1, -1));
-	auto rec = [&](const auto& self, int n, int m) -> int {
+	auto rec = [&](const auto& self, int n, int m) {
 		if (n <= 0 || m <= 0) return 1;
 		int& ret = dp[n][m];
 		if (ret != -1) return ret;

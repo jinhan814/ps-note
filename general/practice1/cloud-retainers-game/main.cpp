@@ -15,7 +15,7 @@ auto sol = [](int n, int m, int k, auto a, auto b) {
 		if (v1 != v2) buc[v2].push_back(i);
 	}
 	vector dp(c.size(), array{ -1, -1 });
-	auto rec = [&](const auto& self, int i, int f) -> int {
+	auto rec = [&](const auto& self, int i, int f) {
 		int& ret = dp[i][f];
 		if (ret != -1) return ret;
 		int pos = (c[i][0] + c[i][1] * (f == 0 ? -1 : 1)) % (2 * k);

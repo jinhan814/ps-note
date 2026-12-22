@@ -36,14 +36,14 @@ auto sol = [](int n, int m, int s, int t, int a, int b, auto adj) {
 	}
 	vector dp1(n + 1, i64(-1));
 	vector dp2(n + 1, i64(-1));
-	auto f = [&](const auto& self, int cur) -> i64 {
+	auto f = [&](const auto& self, int cur) {
 		i64& ret = dp1[cur];
 		if (ret != -1) return ret;
 		ret = c[cur];
 		for (auto [nxt, cost] : g1[cur]) ret = min(ret, self(self, nxt));
 		return ret;
 	};
-	auto g = [&](const auto& self, int cur) -> i64 {
+	auto g = [&](const auto& self, int cur) {
 		i64& ret = dp2[cur];
 		if (ret != -1) return ret;
 		ret = c[cur];

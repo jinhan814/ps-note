@@ -9,7 +9,7 @@ constexpr int add(int a, int b) {
 
 auto sol = [](int n, auto v) {
 	vector dp(1 << n, -1);
-	auto rec = [&](const auto& self, int i, int mask) -> int {
+	auto rec = [&](const auto& self, int i, int mask) {
 		if (i == n) return 1;
 		int& ret = dp[mask];
 		if (ret != -1) return ret;

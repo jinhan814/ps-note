@@ -42,7 +42,7 @@ auto sol = [](int n, auto adj) {
 		g[i].erase(unique(g[i].begin(), g[i].end()), g[i].end());
 	}
 	vector dp(scc_cnt + 1, vector(scc_cnt + 1, -1));
-	auto rec = [&](const auto& self, int a, int b) -> int {
+	auto rec = [&](const auto& self, int a, int b) {
 		if (a < b) swap(a, b);
 		int& ret = dp[a][b];
 		if (ret != -1) return ret;

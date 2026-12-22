@@ -10,7 +10,7 @@ auto sol = [](int n, auto v) {
 		}
 	}
 	vector dp(n, vector(n + 1, -1));
-	auto rec = [&](const auto& self, int i, int j) -> int {
+	auto rec = [&](const auto& self, int i, int j) {
 		if (i == n) return 0;
 		int& ret = dp[i][j];
 		if (ret != -1) return ret;

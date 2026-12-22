@@ -7,7 +7,7 @@ int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	vector c1(1'000'001, i64(0)); c1[1] = 1;
 	map c2{ pair(1, i64(1)) };
-	auto rec = [&](const auto& self, int n) -> i64 {
+	auto rec = [&](const auto& self, int n) {
 		i64 ret = n <= 1'000'000 ? c1[n] : c2[n];
 		if (ret) return ret;
 		int i = 2;
