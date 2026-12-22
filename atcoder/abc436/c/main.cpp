@@ -2,8 +2,7 @@
 using namespace std;
 
 auto sol = [](int n, int m, auto v) {
-	set s{ pair(0, 0) };
-	s.clear();
+	set s{ pair(0, 0) }; s.clear();
 	for (auto [a, b] : v) {
 		bool flag = true;
 		for (int dx = -1; dx <= 1; dx++) {
@@ -16,7 +15,7 @@ auto sol = [](int n, int m, auto v) {
 		}
 		if (flag) s.insert(pair(a, b));
 	}
-	return int(s.size());
+	return s.size();
 };
 
 int main() {
