@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-- **진행도:** 6 / 7 (85.71%)
-- **마지막 업데이트:** 2026-12-21
+- **진행도:** 7 / 7 (100.00%)
+- **마지막 업데이트:** 2026-12-22
 
 ---
 
@@ -17,4 +17,4 @@
 | D | <img src="../../_assets/cyan_1_4.svg" width="16px"> 1340 | Two stamps | https://atcoder.jp/contests/abc487/tasks/abc487_d | [source code](./d/main.cpp) |
 | E | <img src="../../_assets/blue_0_4.svg" width="16px"> 1608 | D//v//sible | https://atcoder.jp/contests/abc487/tasks/abc487_e | [source code](./e/main.cpp) |
 | F | <img src="../../_assets/blue_2_4.svg" width="16px"> 1787 | Uninchet | https://atcoder.jp/contests/abc487/tasks/abc487_f | [source code](./f/main.cpp) |
-| G | <img src="../../_assets/yellow_3_4.svg" width="16px"> 2316 | D///v///s///ble | https://atcoder.jp/contests/abc487/tasks/abc487_g | |
+| G | <img src="../../_assets/yellow_3_4.svg" width="16px"> 2316 | D///v///s///ble | https://atcoder.jp/contests/abc487/tasks/abc487_g | [source code](./g/main.cpp) |
