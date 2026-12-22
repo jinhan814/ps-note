@@ -28,7 +28,7 @@ auto conv = [](auto a, auto b) {
 	return ret;
 };
 
-auto sol = [](int k, int n) {
+auto sol = [](int n, int k) {
 	vector a(k, 1);
 	vector q(k + 1, sub(0, 1));
 	q[0] = 1;
@@ -47,6 +47,6 @@ auto sol = [](int k, int n) {
 
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
-	int k, n; cin >> k >> n;
-	cout << sol(k, n) << '\n';
+	int n, k; cin >> k >> n;
+	cout << sol(n, k) << '\n';
 }
