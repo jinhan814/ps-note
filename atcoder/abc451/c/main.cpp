@@ -1,12 +1,11 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
-	cin.tie(0)->sync_with_stdio(0);
-	int q; cin >> q;
+auto sol = [](int q, auto qs) {
 	priority_queue<int, vector<int>, greater<>> pq;
-	while (q--) {
-		int op, x; cin >> op >> x;
+	vector ret(q, 0);
+	for (int i = 0; i < q; i++) {
+		auto [op, x] = qs[i];
 		if (op == 1) {
 			pq.push(x);
 		}
@@ -15,6 +14,16 @@ int main() {
 				pq.pop();
 			}
 		}
-		cout << pq.size() << '\n';
+		ret[i] = pq.size();
 	}
+	return ret;
+};
+
+int main() {
+	cin.tie(0)->sync_with_stdio(0);
+	int q; cin >> q;
+	vector qs(q, array{ 0, 0 });
+	for (int i = 0; i < q; i++) cin >> qs[i][0] >> qs[i][1];
+	auto res = sol(q, qs);
+	for (int x : res) cout << x << '\n';
 }

@@ -1,8 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
-	cin.tie(0)->sync_with_stdio(0);
+auto sol = [](int x, int q, auto qs) {
 	priority_queue<int> pq1;
 	priority_queue<int, vector<int>, greater<>> pq2;
 	auto push = [&](int x) {
@@ -17,13 +16,22 @@ int main() {
 			pq2.push(v1);
 		}
 	};
-	int x; cin >> x;
 	push(x);
-	int q; cin >> q;
-	while (q--) {
-		int a, b; cin >> a >> b;
+	vector ret(q, 0);
+	for (int i = 0; i < q; i++) {
+		auto [a, b] = qs[i];
 		push(a);
 		push(b);
-		cout << pq1.top() << '\n';
+		ret[i] = pq1.top();
 	}
+	return ret;
+};
+
+int main() {
+	cin.tie(0)->sync_with_stdio(0);
+	int x, q; cin >> x >> q;
+	vector qs(q, array{ 0, 0 });
+	for (int i = 0; i < q; i++) cin >> qs[i][0] >> qs[i][1];
+	auto res = sol(x, q, qs);
+	for (int x : res) cout << x << '\n';
 }

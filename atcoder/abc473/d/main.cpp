@@ -1,9 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
-	cin.tie(0)->sync_with_stdio(0);
-	int n, k; cin >> n >> k;
+auto sol = [](int n, int k) {
 	vector v(0, 0);
 	vector buc(k + 1, vector(0, vector(0, 0)));
 	auto rec = [&](const auto& self, int i, int val) {
@@ -18,8 +16,15 @@ int main() {
 		}
 	};
 	rec(rec, 2, k);
+	return buc;
+};
+
+int main() {
+	cin.tie(0)->sync_with_stdio(0);
+	int n, k; cin >> n >> k;
+	auto res = sol(n, k);
 	for (int i = 0; i <= k; i++) {
-		for (auto v : buc[i]) {
+		for (auto v : res[i]) {
 			cout << i;
 			for (int x : v) cout << ' ' << x;
 			cout << '\n';

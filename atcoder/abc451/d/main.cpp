@@ -3,8 +3,7 @@ using namespace std;
 
 using i64 = long long;
 
-int main() {
-	cin.tie(0)->sync_with_stdio(0);
+auto sol = [](int n) {
 	vector p(10, 1);
 	for (int i = 1; i < 10; i++) p[i] = p[i - 1] * 10;
 	vector c(30, 0);
@@ -21,6 +20,11 @@ int main() {
 	rec(rec, 0);
 	sort(cand.begin(), cand.end());
 	cand.erase(unique(cand.begin(), cand.end()), cand.end());
+	return cand[n];
+};
+
+int main() {
+	cin.tie(0)->sync_with_stdio(0);
 	int n; cin >> n;
-	cout << cand[n] << '\n';
+	cout << sol(n) << '\n';
 }

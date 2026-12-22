@@ -3,9 +3,7 @@ using namespace std;
 
 using i64 = long long;
 
-int main() {
-	cin.tie(0)->sync_with_stdio(0);
-	int n, q; cin >> n >> q;
+auto sol = [](int n, int q, auto qs) {
 	int sz = 1 << (__lg(n - 1 | 1) + 1);
 	vector tree(sz << 1, pair(i64(0), 0));
 	vector lazy(sz << 1, pair(i64(0), pair(0, 0)));
@@ -78,19 +76,24 @@ int main() {
 		};
 		return rec(rec, 1, 1, sz);
 	};
-	while (q--) {
-		int op; cin >> op;
-		if (op == 1) {
-			int l, r, x; cin >> l >> r >> x;
-			update1(l, r, x);
-		}
-		else if (op == 2) {
-			int l, r; cin >> l >> r;
-			update2(l, r);
-		}
-		else {
-			int l, r; cin >> l >> r;
-			cout << query(l, r).first << '\n';
-		}
+	vector ret(0, i64(0));
+	for (auto [op, l, r, x] : qs) {
+		if (op == 1) update1(l, r, x);
+		else if (op == 2) update2(l, r);
+		else ret.push_back(query(l, r).first);
 	}
+	return ret;
+};
+
+int main() {
+	cin.tie(0)->sync_with_stdio(0);
+	int n, q; cin >> n >> q;
+	vector qs(q, array{ 0, 0, 0, 0 });
+	for (int i = 0; i < q; i++) {
+		auto& [op, l, r, x] = qs[i];
+		cin >> op >> l >> r;
+		if (op == 1) cin >> x;
+	}
+	auto res = sol(n, q, qs);
+	for (i64 x : res) cout << x << '\n';
 }
