@@ -4,13 +4,13 @@ using namespace std;
 struct node {
 	node() : mn(0), acc(0) {}
 	node(char c) : mn(c == 'A' ? 1 : -1), acc(c == 'A' ? 1 : -1) {}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		node ret;
 		ret.mn = min(mn, acc + x.mn);
 		ret.acc = acc + x.acc;
 		return ret;
 	}
-	bool operator() () const {
+	bool operator()() const {
 		return mn >= 0;
 	}
 private:

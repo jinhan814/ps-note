@@ -6,7 +6,7 @@ struct node {
 	node() : cnt(0), val(-1) {}
 	node(int x) : cnt(1), val(x) {}
 	node(int cnt, int val) : cnt(cnt), val(val) {}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		if (val == x.val) return node(cnt + x.cnt, val);
 		if (cnt == x.cnt) return node();
 		if (cnt > x.cnt) return node(cnt - x.cnt, val);

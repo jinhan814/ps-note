@@ -8,7 +8,7 @@ constexpr i64 inf = i64(1) << 60;
 struct node {
 	node() : v0(inf), v1(inf), v2(inf), v3(inf), flag(true) {}
 	node(int x) : v0(0), v1(inf), v2(inf), v3(x), flag(false) {}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		if (flag) return x;
 		if (x.flag) return *this;
 		node ret;

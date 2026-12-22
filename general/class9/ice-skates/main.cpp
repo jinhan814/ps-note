@@ -6,7 +6,7 @@ using i64 = long long;
 struct node {
 	node() : l(0), r(0), s(0), mx(0), flag(true) {}
 	node(i64 x) : l(x), r(x), s(x), mx(x), flag(false) {}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		if (flag) return x;
 		if (x.flag) return *this;
 		node ret;

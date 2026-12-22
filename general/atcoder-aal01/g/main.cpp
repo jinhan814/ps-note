@@ -14,20 +14,20 @@ struct modint {
 		return ret;
 	}
 	modint inv() const { return pow(*this, mod - 2); }
-	modint operator- () const { return r ? mod - r : 0; }
-	modint operator+ (const modint& x) const { return modint(*this) += x; }
-	modint operator- (const modint& x) const { return modint(*this) -= x; }
-	modint operator* (const modint& x) const { return modint(*this) *= x; }
-	modint operator/ (const modint& x) const { return modint(*this) /= x; }
-	modint& operator+= (const modint& x) { r = r - mod < -x.r ? r + x.r : r - mod + x.r; return *this; }
-	modint& operator-= (const modint& x) { r = r < x.r ? r - x.r + mod : r - x.r; return *this; }
-	modint& operator*= (const modint& x) { r = i64(r) * x.r % mod; return *this; }
-	modint& operator/= (const modint& x) { return *this *= x.inv(); }
-	bool operator== (const modint& x) const { return r == x.r; }
-	bool operator!= (const modint& x) const { return r != x.r; }
+	modint operator-() const { return r ? mod - r : 0; }
+	modint operator+(const modint& x) const { return modint(*this) += x; }
+	modint operator-(const modint& x) const { return modint(*this) -= x; }
+	modint operator*(const modint& x) const { return modint(*this) *= x; }
+	modint operator/(const modint& x) const { return modint(*this) /= x; }
+	modint& operator+=(const modint& x) { r = r - mod < -x.r ? r + x.r : r - mod + x.r; return *this; }
+	modint& operator-=(const modint& x) { r = r < x.r ? r - x.r + mod : r - x.r; return *this; }
+	modint& operator*=(const modint& x) { r = i64(r) * x.r % mod; return *this; }
+	modint& operator/=(const modint& x) { return *this *= x.inv(); }
+	bool operator==(const modint& x) const { return r == x.r; }
+	bool operator!=(const modint& x) const { return r != x.r; }
 	operator int() const { return r; }
-	friend istream& operator>> (istream& in, modint& x) { i64 t; in >> t; x = modint(t); return in; }
-	friend ostream& operator<< (ostream& out, const modint& x) { return out << x.r; }
+	friend istream& operator>>(istream& in, modint& x) { i64 t; in >> t; x = modint(t); return in; }
+	friend ostream& operator<<(ostream& out, const modint& x) { return out << x.r; }
 private:
 	int r;
 };
@@ -36,7 +36,7 @@ using mint = modint<998'244'353>;
 
 struct node {
 	node() {}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		node ret;
 		ret.v1 = v1 + x.v1;
 		ret.v2 = v2 + x.v2;

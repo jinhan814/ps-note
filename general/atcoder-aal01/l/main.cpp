@@ -6,7 +6,7 @@ using i64 = long long;
 struct node {
 	node() : acc(0), mx(-(i64(1) << 60)) {}
 	node(int x) : acc(x), mx(x) {}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		node ret;
 		ret.acc = acc + x.acc;
 		ret.mx = max(mx, acc + x.mx);

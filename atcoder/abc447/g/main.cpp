@@ -9,7 +9,7 @@ struct node {
 		if (a > b) swap(a, b);
 		v.push_back(pair(x, pair(a, b)));
 	}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		auto c = v;
 		for (auto p : x.v) c.push_back(p);
 		sort(c.begin(), c.end(), greater{});

@@ -23,7 +23,7 @@ struct node {
 			for (int k = i; k < j; k++) v[k] = v[k + sz] = i;
 		}
 	}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		if (sz == -1) return x;
 		if (x.sz == -1) return *this;
 		union_find uf(4 * sz);

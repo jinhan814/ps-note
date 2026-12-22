@@ -7,7 +7,7 @@ struct info {
 	int mn, cnt;
 	info() : mn(0), cnt(0) {}
 	info(int a, int b) : mn(a), cnt(b) {}
-	info operator+ (const info& x) const {
+	info operator+(const info& x) const {
 		if (mn < x.mn) return *this;
 		if (mn > x.mn) return x;
 		return info(mn, cnt + x.cnt);

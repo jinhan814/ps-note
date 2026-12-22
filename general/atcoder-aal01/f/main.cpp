@@ -4,7 +4,7 @@ using namespace std;
 struct node {
 	node() : sz(0), vl(-1), vr(-1), l(0), r(0), mx(0) {}
 	node(int x) : sz(1), vl(x), vr(x), l(1), r(1), mx(1) {}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		node ret;
 		ret.sz = sz + x.sz;
 		ret.vl = vl;

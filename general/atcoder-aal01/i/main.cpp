@@ -12,7 +12,7 @@ struct node {
 		r1 = r2 = max(x, 0);
 		mx1 = mx2 = max(x, 0);
 	}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		node ret;
 		ret.s1 = s1 + x.s1;
 		ret.l1 = max(l1, s1 + x.l1);

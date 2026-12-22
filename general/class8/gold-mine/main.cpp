@@ -7,7 +7,7 @@ struct node {
 	i64 l, r, s, mx;
 	node() : node(0) {}
 	node(i64 x) : l(x), r(x), s(x), mx(x) {}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		node ret;
 		ret.l = max(l, s + x.l);
 		ret.r = max(r + x.s, x.r);

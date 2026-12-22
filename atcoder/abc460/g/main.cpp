@@ -16,7 +16,7 @@ struct node {
 		l_val = r_val = val;
 		flag = false;
 	}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		if (flag) return x;
 		if (x.flag) return *this;
 		node ret;

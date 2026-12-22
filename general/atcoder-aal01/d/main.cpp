@@ -6,7 +6,7 @@ using i64 = long long;
 struct node {
 	node() : cnt(0), v0(0), v1(0), v2(0) {}
 	node(int x) : cnt(0), v0(x == 0), v1(x == 1), v2(x == 2) {}
-	node operator+ (const node& x) const {
+	node operator+(const node& x) const {
 		node ret;
 		ret.cnt = cnt + x.cnt + i64(v1) * x.v0 + i64(v2) * (x.v0 + x.v1);
 		ret.v0 = v0 + x.v0;
