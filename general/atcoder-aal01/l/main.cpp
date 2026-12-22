@@ -27,7 +27,7 @@ auto sol = [](int n, int q, auto v, auto qs) {
 	vector tree(sz << 1, array{ node(), node(), node() });
 	vector lazy(sz << 1, array{ 0, 1, 2 });
 	for (int i = 1; i <= n; i++) {
-		int p = sz | i - 1;
+		int p = (i - 1) | sz;
 		tree[p][0] = node(v[i][0]);
 		tree[p][1] = node(v[i][1]);
 		tree[p][2] = node(v[i][2]);

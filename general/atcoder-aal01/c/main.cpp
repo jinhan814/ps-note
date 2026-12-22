@@ -13,7 +13,7 @@ auto sol = [](int n, int q, auto v, auto qs) {
 	auto query1 = [&](int i, i64 x) {
 		--i |= sz;
 		while (tree[i] < x) {
-			if ((i & i + 1) == 0) return n + 1;
+			if ((i & (i + 1)) == 0) return n + 1;
 			x -= tree[i++];
 			if (~i & 1) i >>= 1;
 		}

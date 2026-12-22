@@ -66,7 +66,7 @@ auto sol = [](int n, int q, auto adj, auto qs) {
 	vector tree(sz << 1, pair(-1, -1));
 	vector c(n + 1, false);
 	for (int i = 1; i <= n; i++) {
-		tree[i - 1 | sz] = pair(i, -1);
+		tree[(i - 1) | sz] = pair(i, -1);
 		c[i] = true;
 	}
 	for (int i = sz - 1; i >= 1; i--) {
