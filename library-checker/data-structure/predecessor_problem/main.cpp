@@ -21,14 +21,14 @@ struct segtree {
 	int get_prv(int i) const {
 		if (!query(0, i)) return -1;
 		i |= sz;
-		while (!tree[i]) i = i - 1 >> 1;
+		while (!tree[i]) i = (i - 1) >> 1;
 		while (i < sz) i = i << 1 | tree[i << 1 | 1];
 		return i - sz;
 	}
 	int get_nxt(int i) const {
 		if (!query(i, sz - 1)) return -1;
 		i |= sz;
-		while (!tree[i]) i = i + 1 >> 1;
+		while (!tree[i]) i = (i + 1) >> 1;
 		while (i < sz) i = i << 1 | !tree[i << 1];
 		return i - sz;
 	}

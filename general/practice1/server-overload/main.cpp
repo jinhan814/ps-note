@@ -22,7 +22,7 @@ auto sol = [](int n, int k, auto v) {
 		vector nc(sz + 1, i64(0));
 		auto rec = [&](const auto& self, int l, int r, int opt_l, int opt_r) -> void {
 			if (l > r) return;
-			int mid = l + r >> 1;
+			int mid = (l + r) / 2;
 			int opt = -1;
 			for (int i = opt_l; i <= opt_r; i++) {
 				int j = mid - i;

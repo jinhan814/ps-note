@@ -5,8 +5,8 @@ auto sol = [](int n, int q, auto v, auto qs) {
 	int sz = 1 << (__lg(n - 1 | 1) + 1);
 	vector tree(sz << 1, array{ 0, 0 });
 	auto merge = [&](auto a, auto b) {
-		int v1 = !b[0] || a[0] && v[a[0]] < v[b[0]] ? a[0] : b[0];
-		int v2 = !b[1] || a[1] && v[a[1]] > v[b[1]] ? a[1] : b[1];
+		int v1 = !b[0] || (a[0] && v[a[0]] < v[b[0]]) ? a[0] : b[0];
+		int v2 = !b[1] || (a[1] && v[a[1]] > v[b[1]]) ? a[1] : b[1];
 		return array{ v1, v2 };
 	};
 	auto update = [&](int i) {

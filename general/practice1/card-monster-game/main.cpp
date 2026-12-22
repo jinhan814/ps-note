@@ -12,7 +12,7 @@ struct segtree {
 				push(node);
 				return;
 			}
-			int mid = node_l + node_r >> 1;
+			int mid = (node_l + node_r) >> 1;
 			self(self, node << 1, node_l, mid);
 			self(self, node << 1 | 1, mid + 1, node_r);
 			tree[node] = max(tree[node << 1], tree[node << 1 | 1]);
@@ -24,7 +24,7 @@ struct segtree {
 			push(node);
 			if (node_r < l || r < node_l) return 0;
 			if (l <= node_l && node_r <= r) return tree[node];
-			int mid = node_l + node_r >> 1;
+			int mid = (node_l + node_r) >> 1;
 			int res_l = self(self, node << 1, node_l, mid);
 			int res_r = self(self, node << 1 | 1, mid + 1, node_r);
 			return max(res_l, res_r);
