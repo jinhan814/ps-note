@@ -36,7 +36,6 @@ using mint = modint<998'244'353>;
 
 struct node {
 	node() {}
-	node(mint x) : v1(x), v2(x * x), v3(x * x * x), v4(x * x * x * x) {}
 	node operator+ (const node& x) const {
 		node ret;
 		ret.v1 = v1 + x.v1;

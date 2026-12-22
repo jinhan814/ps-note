@@ -6,7 +6,6 @@ auto naive = [](int n, auto a, auto b) {
 	iota(p.begin(), p.end(), 0);
 	int ret = 0;
 	do {
-		vector v(n, 0);
 		int acc = 0;
 		for (int i = 0; i < n; i++) {
 			for (int j = 0; j < n; j++) {
