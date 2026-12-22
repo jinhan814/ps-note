@@ -45,7 +45,7 @@ auto sol = [](int n, int op, auto v, auto adj) {
 			p2[iter - 1] = p2[iter] + acc[i];
 		}
 		i64 ret = 0;
-		i64 mn = i64(1) << 60;
+		i64 mn = 4e18;
 		for (int iter = 0; iter < adj[cur].size(); iter++) {
 			int i = adj[cur][iter];
 			ret += dp[i] + p1[iter] * acc[i];
