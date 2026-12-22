@@ -32,7 +32,7 @@ auto sol = [](int n, auto v) {
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	int n; cin >> n;
-	vector v(n, string(0, 0));
+	vector v(n, string{});
 	for (int i = 0; i < n; i++) cin >> v[i];
 	auto res = sol(n, v);
 	for (int i = 0; i <= 2 * n - 2; i++) cout << res[i] << '\n';

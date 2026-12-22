@@ -2,9 +2,9 @@
 using namespace std;
 
 auto sol = [](int n, int k) {
-	if (n % 2 == 0) return string(0, 0);
-	if (k % 2 == 1) return string(0, 0);
-	if (k < n - 1 || k > (n * n - 1) / 2) return string(0, 0);
+	if (n % 2 == 0) return string{};
+	if (k % 2 == 1) return string{};
+	if (k < n - 1 || k > (n * n - 1) / 2) return string{};
 	int x = ((n * n - 1) / 2 - k) / 2;
 	int q = x / ((n - 1) / 2);
 	int r = x % ((n - 1) / 2);

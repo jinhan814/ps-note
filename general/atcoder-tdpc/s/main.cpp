@@ -18,7 +18,7 @@ auto sol = [](int n, int m) {
 	for (int iter = 0; iter < m; iter++) {
 		for (int i = 0; i < n; i++) {
 			if (iter == 0 && i == 0) continue;
-			map ndp{ pair(string(0, 0), 0) };
+			map ndp{ pair(string{}, 0) };
 			ndp.clear();
 			auto update = [&](string s, int val) {
 				s = conv(s);

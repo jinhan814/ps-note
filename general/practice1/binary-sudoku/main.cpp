@@ -33,7 +33,7 @@ auto sol = [](auto v) {
 
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
-	vector v(9, string(0, 0));
+	vector v(9, string{});
 	for (int i = 0; i < 9; i++) cin >> v[i];
 	cout << sol(v) << '\n';
 }

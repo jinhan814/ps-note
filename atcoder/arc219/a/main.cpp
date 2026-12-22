@@ -13,13 +13,13 @@ auto sol = [](int n, int m, auto v) {
 		for (int i = 0; i < m; i++) s[i] ^= 1;
 		return s;
 	}
-	return string(0, 0);
+	return string{};
 };
 
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	int n, m; cin >> n >> m;
-	vector v(n, string(0, 0));
+	vector v(n, string{});
 	for (int i = 0; i < n; i++) cin >> v[i];
 	string res = sol(n, m, v);
 	if (res.size()) {

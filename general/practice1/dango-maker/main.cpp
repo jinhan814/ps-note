@@ -37,7 +37,7 @@ auto sol = [](int n, int m, auto v) {
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	int n, m; cin >> n >> m;
-	vector v(n, string(0, 0));
+	vector v(n, string{});
 	for (int i = 0; i < n; i++) cin >> v[i];
 	cout << sol(n, m, v) << '\n';
 }

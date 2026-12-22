@@ -49,7 +49,7 @@ auto sol = [](int n, int m, auto v) {
 		}
 		return false;
 	};
-	vector c(1, string(0, 0));
+	vector c(1, string{});
 	for (int i = 0; i < v.size(); i++) {
 		string s;
 		for (char x : v[i]) {
@@ -79,7 +79,7 @@ auto sol = [](int n, int m, auto v) {
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	int n, m; cin >> n >> m;
-	vector v(m, string(0, 0));
+	vector v(m, string{});
 	for (int i = 0; i < m; i++) cin >> v[i];
 	cout << sol(n, m, v) << '\n';
 }

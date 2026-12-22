@@ -9,7 +9,7 @@ auto sol = [](string s) {
 	sort(cand.begin(), cand.end(), [&](int i, int j) {
 		return cnt[i] > cnt[j];
 	});
-	if (cnt[cand[0]] > (s.size() + 1) / 2) return string(0, 0);
+	if (cnt[cand[0]] > (s.size() + 1) / 2) return string{};
 	string ret(s.size(), 0);
 	int p = 0;
 	for (int i : cand) {
