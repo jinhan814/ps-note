@@ -5,8 +5,8 @@ using i64 = long long;
 
 auto sol = [](int n, auto v) {
 	vector dp(n, vector(n, i64(1) << 60));
-	auto rec = [&](const auto& self, int l, int r) -> i64 {
-		if (l == r) return v[l];
+	auto rec = [&](const auto& self, int l, int r) {
+		if (l == r) return i64(v[l]);
 		i64& ret = dp[l][r];
 		if (ret != i64(1) << 60) return ret;
 		i64 v1 = v[l] - self(self, l + 1, r);
