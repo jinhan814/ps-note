@@ -23,9 +23,9 @@ auto sol = [](string a, string b, int q, auto qs) {
 		i64 v3 = dp[i - 1][2] + dp[i - 2][2];
 		dp.push_back(array{ v1, v2, v3 });
 	}
-	auto rec = [&](const auto& self, int dep, i64 n, int x) -> i64 {
-		if (dep == 0) return pa[n][x];
-		if (dep == 1) return pb[n][x];
+	auto rec = [&](const auto& self, int dep, i64 n, int x) {
+		if (dep == 0) return i64(pa[n][x]);
+		if (dep == 1) return i64(pb[n][x]);
 		if (n <= dp[dep - 1][0]) return self(self, dep - 1, n, x);
 		i64 v1 = pa[a.size()][x] * dp[dep - 1][1];
 		i64 v2 = pb[b.size()][x] * dp[dep - 1][2];
