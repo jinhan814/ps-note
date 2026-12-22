@@ -41,7 +41,7 @@
 | 28 | <img src="../../_assets/21.svg" height="16px"> | [Hamsters](https://acmicpc.net/problem/8190) | https://qoj.ac/problem/571 | [source code](./hamsters/main.cpp) |
 | 29 | <img src="../../_assets/18.svg" height="16px"> | [Lollipop](https://acmicpc.net/problem/8203) | https://qoj.ac/problem/9509 | [source code](./lollipop/main.cpp) |
 | 30 | <img src="../../_assets/21.svg" height="16px"> | [Cloakroom](https://acmicpc.net/problem/8227) | https://qoj.ac/problem/13302 | [source code](./cloakroom/main.cpp) |
-| 31 | <img src="../../_assets/19.svg" height="16px"> | [Red John Game](https://acmicpc.net/problem/9270) | https://qoj.ac/problem/15747 | [source code](./red-john-game/main.cpp) |
+| 31 | <img src="../../_assets/18.svg" height="16px"> | [Red John Game](https://acmicpc.net/problem/9270) | https://qoj.ac/problem/15747 | [source code](./red-john-game/main.cpp) |
 | 32 | <img src="../../_assets/21.svg" height="16px"> | [小籠包 (Xiao Long Bao)](https://acmicpc.net/problem/10044) | https://qoj.ac/problem/23838 | [source code](./xiao-long-bao/main.cpp) |
 | 33 | <img src="../../_assets/17.svg" height="16px"> | [Computer Network](https://acmicpc.net/problem/10094) | https://jungol.co.kr/problem/3725 | [source code](./computer-network/main.cpp) |
 | 34 | <img src="../../_assets/18.svg" height="16px"> | [Lazy Fox](https://acmicpc.net/problem/10108) | https://qoj.ac/problem/20423 | [source code](./lazy-fox/main.cpp) |
@@ -151,7 +151,7 @@
 | 138 | <img src="../../_assets/16.svg" height="16px"> | [곰곰이와 테트리스](https://acmicpc.net/problem/26074) | - | [source code](./gomgom-tetris/main.cpp) |
 | 139 | <img src="../../_assets/12.svg" height="16px"> | [곰곰아 선 넘지마](https://acmicpc.net/problem/26075) | - | [source code](./gomgom-dont-cross-the-line/main.cpp) |
 | 140 | <img src="../../_assets/21.svg" height="16px"> | [슈퍼 블랙잭](https://acmicpc.net/problem/26096) | - | |
-| 141 | <img src="../../_assets/18.svg" height="16px"> | [High-quality Tree](https://acmicpc.net/problem/26181) | https://qoj.ac/problem/5157 | [source code](./high-quality-tree/main.cpp) |
+| 141 | <img src="../../_assets/17.svg" height="16px"> | [High-quality Tree](https://acmicpc.net/problem/26181) | https://qoj.ac/problem/5157 | [source code](./high-quality-tree/main.cpp) |
 | 142 | <img src="../../_assets/22.svg" height="16px"> | [겨울 숲과 마법 불꽃](https://acmicpc.net/problem/26221) | - | [source code](./winter-forest-magic/main.cpp) |
 | 143 | <img src="../../_assets/21.svg" height="16px"> | [Long Nim](https://acmicpc.net/problem/26249) | https://qoj.ac/problem/18173 | [source code](./long-nim/main.cpp) |
 | 144 | <img src="../../_assets/19.svg" height="16px"> | [Bribing Friends](https://acmicpc.net/problem/26969) | https://qoj.ac/problem/20812 | |

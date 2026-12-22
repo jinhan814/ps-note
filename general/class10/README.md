@@ -13,13 +13,13 @@
 
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
-| 1 | <img src="../../_assets/22.svg" height="16px"> | [Traffic](https://acmicpc.net/problem/3311) | https://qoj.ac/problem/14958 | |
-| 2 | <img src="../../_assets/22.svg" height="16px"> | [Critical Projects](https://acmicpc.net/problem/12823) | https://github.com/trojsten/vpcpc/blob/master/booklet/statements/day4-critical.tex | |
-| 3 | <img src="../../_assets/22.svg" height="16px"> | [Selling RNA Strands](https://acmicpc.net/problem/12898) | https://qoj.ac/problem/5551 | |
-| 4 | <img src="../../_assets/22.svg" height="16px"> | [블록 4](https://acmicpc.net/problem/15572) | - | |
-| 5 | <img src="../../_assets/22.svg" height="16px"> | [Eat Economically](https://acmicpc.net/problem/17169) | https://qoj.ac/problem/18890 | |
-| 6 | <img src="../../_assets/22.svg" height="16px"> | [Parklife](https://acmicpc.net/problem/17517) | https://qoj.ac/problem/3046 | |
-| 7 | <img src="../../_assets/22.svg" height="16px"> | [Isolated Island](https://acmicpc.net/problem/30906) | https://qoj.ac/problem/7915 | |
+| 1 | <img src="../../_assets/21.svg" height="16px"> | [Isolated Island](https://acmicpc.net/problem/30906) | https://qoj.ac/problem/7915 | |
+| 2 | <img src="../../_assets/22.svg" height="16px"> | [Traffic](https://acmicpc.net/problem/3311) | https://qoj.ac/problem/14958 | |
+| 3 | <img src="../../_assets/22.svg" height="16px"> | [Critical Projects](https://acmicpc.net/problem/12823) | https://github.com/trojsten/vpcpc/blob/master/booklet/statements/day4-critical.tex | |
+| 4 | <img src="../../_assets/22.svg" height="16px"> | [Selling RNA Strands](https://acmicpc.net/problem/12898) | https://qoj.ac/problem/5551 | |
+| 5 | <img src="../../_assets/22.svg" height="16px"> | [블록 4](https://acmicpc.net/problem/15572) | - | |
+| 6 | <img src="../../_assets/22.svg" height="16px"> | [Eat Economically](https://acmicpc.net/problem/17169) | https://qoj.ac/problem/18890 | |
+| 7 | <img src="../../_assets/22.svg" height="16px"> | [Parklife](https://acmicpc.net/problem/17517) | https://qoj.ac/problem/3046 | |
 | 8 | <img src="../../_assets/23.svg" height="16px"> | [Racing Car Trail](https://acmicpc.net/problem/3419) | https://qoj.ac/problem/15983 | |
 | 9 | <img src="../../_assets/23.svg" height="16px"> | [Robotic Sort](https://acmicpc.net/problem/3444) | https://qoj.ac/problem/16135 | |
 | 10 | <img src="../../_assets/23.svg" height="16px"> | [Bytean Road Race](https://acmicpc.net/problem/7907) | https://qoj.ac/problem/11581 | |
