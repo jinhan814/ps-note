@@ -24,8 +24,8 @@ auto bipartite_matching = [](auto adj) {
 };
 
 auto sol = [](int n1, int n2, auto g1, auto g2) {
-	map cache{ pair(array{ 0, 0, 0, 0 }, 0) };
-	auto rec = [&](const auto& self, int c1, int p1, int c2, int p2) -> bool {
+	map cache{ pair(array{ 0, 0, 0, 0 }, false) };
+	auto rec = [&](const auto& self, int c1, int p1, int c2, int p2) {
 		if (cache.count({ c1, p1, c2, p2 })) return cache[{ c1, p1, c2, p2 }];
 		vector buc1(0, 0), buc2(0, 0);
 		for (int x : g1[c1]) if (x != p1) buc1.push_back(x);
