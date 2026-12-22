@@ -35,11 +35,11 @@ private:
 auto sol = [](int q, auto qs) {
 	vector a(0, array{ 0, 0 });
 	vector b(0, array{ 0, 0 });
-	vector c(q, 0);
+	vector c(q, false);
 	for (int i = 0; i < q; i++) {
 		if (qs[i][0] != 2) continue;
 		a.push_back({ qs[i][1] - 1, i - 1 });
-		c[qs[i][1] - 1] = 1;
+		c[qs[i][1] - 1] = true;
 	}
 	for (int i = 0; i < q; i++) {
 		if (qs[i][0] != 1 || c[i]) continue;

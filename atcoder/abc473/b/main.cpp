@@ -2,11 +2,11 @@
 using namespace std;
 
 auto sol = [](int n, auto v) {
-	vector c(101, 0);
-	for (int x : v) c[x] ^= 1;
+	vector c(101, false);
+	for (int x : v) c[x] = !c[x];
 	int ret = 0;
 	for (int i = 1; i <= 100; i++) {
-		if (c[i] == 0) continue;
+		if (!c[i]) continue;
 		ret += i;
 	}
 	return ret;

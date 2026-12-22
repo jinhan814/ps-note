@@ -115,8 +115,8 @@ auto sol = [](int n, int a, int b, auto v) {
 		}
 	}
 	auto [cnt, v1, v2] = flow.min_cut(s, t);
-	vector p(n * n + 2, 0);
-	for (int i : v1) p[i] = 1;
+	vector p(n * n + 2, false);
+	for (int i : v1) p[i] = true;
 	for (int i = 0; i < n; i++) {
 		for (int j = 0; j < n; j++) {
 			if (v[i][j] == '#') continue;
