@@ -89,7 +89,7 @@
 | 11 | <img src="../../_assets/18.svg" height="16px"> | [Antisymmetry](https://acmicpc.net/problem/8189) | https://qoj.ac/problem/570 | |
 | 12 | <img src="../../_assets/18.svg" height="16px"> | [최장 공통 부분 문자열](https://acmicpc.net/problem/9249) | https://judge.yosupo.jp/problem/longest_common_substring | |
 | 13 | <img src="../../_assets/18.svg" height="16px"> | [Attacking rooks](https://acmicpc.net/problem/9525) | https://qoj.ac/problem/26233 | |
-| 14 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 4](https://acmicpc.net/problem/11378) | https://qoj.ac/problem/8979 | |
+| 14 | <img src="../../_assets/18.svg" height="16px"> | [열혈강호 4](https://acmicpc.net/problem/11378) | - | |
 | 15 | <img src="../../_assets/18.svg" height="16px"> | [달리는 게임](https://acmicpc.net/problem/11388) | https://oj.uz/problem/view/kriii3_E | |
 | 16 | <img src="../../_assets/18.svg" height="16px"> | [님 게임 홀짝](https://acmicpc.net/problem/11871) | - | |
 | 17 | <img src="../../_assets/18.svg" height="16px"> | [돌아온 떡파이어](https://acmicpc.net/problem/15718) | - | |

@@ -11,7 +11,7 @@
 
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :--- | :--- | :--- | :---: |
-| A | <img src="../../_assets/gray_0_4.svg" width="16px"> 40 | Append | https://atcoder.jp/contests/abc443/tasks/abc443_a | [source code](./a/main.cpp) |
+| A | <img src="../../_assets/gray_0_4.svg" width="16px"> 40 | Append s | https://atcoder.jp/contests/abc443/tasks/abc443_a | [source code](./a/main.cpp) |
 | B | <img src="../../_assets/gray_1_4.svg" width="16px"> 87 | Setsubun | https://atcoder.jp/contests/abc443/tasks/abc443_b | [source code](./b/main.cpp) |
 | C | <img src="../../_assets/gray_2_4.svg" width="16px"> 235 | Chokutter Addiction | https://atcoder.jp/contests/abc443/tasks/abc443_c | [source code](./c/main.cpp) |
 | D | <img src="../../_assets/green_0_4.svg" width="16px"> 837 | Pawn Line | https://atcoder.jp/contests/abc443/tasks/abc443_d | [source code](./d/main.cpp) |
