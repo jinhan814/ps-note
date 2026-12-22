@@ -20,7 +20,7 @@ auto sol = [](int n, auto v) {
 		c.push_back(c.back() / 10);
 		c[c.size() - 2] %= 10;
 	}
-	string ret(0, 0);
+	string ret;
 	for (int i = c.size() - 1; i >= 0; i--) {
 		ret.push_back(c[i] + 48);
 	}
