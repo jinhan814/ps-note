@@ -18,7 +18,7 @@ auto sol = [](int n, int q, auto qs) {
 	for (auto [a, b, c, d] : qs) {
 		buc[a].push_back(tuple(b, d, 1));
 		buc[c + 1].push_back(tuple(b, d, -1));
-	};
+	}
 	int sz = 1 << (__lg(n - 1 | 1) + 1);
 	vector tree(sz << 1, pair(0, 0));
 	vector lazy(sz << 1, 0);

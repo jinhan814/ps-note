@@ -16,7 +16,7 @@ constexpr int mul(int a, int b) {
 struct node {
 	node() : a(1), b(0) {}
 	node(int a, int b) : a(a), b(b) {}
-	node operator+(const node& x) const {
+	node operator+ (const node& x) const {
 		node ret;
 		ret.a = mul(a, x.a);
 		ret.b = add(mul(b, x.a), x.b);

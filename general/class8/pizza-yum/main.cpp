@@ -13,10 +13,10 @@ struct node {
 		ret.sz = sz + x.sz;
 		ret.mn = min({ mn, x.mn, mn_r + x.mn_l });
 		ret.mn_l = min(mn_l, acc + x.mn_l);
-		ret.mn_r = min(x.mn_r, mn_r + x.acc);;
+		ret.mn_r = min(x.mn_r, mn_r + x.acc);
 		ret.mx = max({ mx, x.mx, mx_r + x.mx_l });
 		ret.mx_l = max(mx_l, acc + x.mx_l);
-		ret.mx_r = max(x.mx_r, mx_r + x.acc);;
+		ret.mx_r = max(x.mx_r, mx_r + x.acc);
 		ret.acc = acc + x.acc;
 		return ret;
 	}

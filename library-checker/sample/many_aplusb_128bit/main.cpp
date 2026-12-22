@@ -3,7 +3,7 @@ using namespace std;
 
 using i128 = __int128;
 
-istream& operator>>(istream& in, i128& n) {
+istream& operator>> (istream& in, i128& n) {
 	string s; in >> s;
 	n = 0;
 	for (char c : s) {
@@ -14,7 +14,7 @@ istream& operator>>(istream& in, i128& n) {
 	return in;
 }
 
-ostream& operator<<(ostream& out, i128 n) {
+ostream& operator<< (ostream& out, i128 n) {
 	if (n < 0) out << '-', n = -n;
 	string s;
 	do s.push_back(n % 10 | 48); while (n /= 10);

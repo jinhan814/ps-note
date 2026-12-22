@@ -9,7 +9,7 @@ constexpr int add(int a, int b) {
 
 constexpr int sub(int a, int b) {
 	return a < b ? a - b + mod : a - b;
-};
+}
 
 auto sol = [](int n, int m, auto v) {
 	vector dp(3'001, 0);
