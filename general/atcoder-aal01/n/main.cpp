@@ -63,7 +63,7 @@ auto sol = [](int n, int q, auto qs) {
 		};
 		return rec(rec, 1, 1, sz);
 	};
-	for (int i = 1; i <= n; i++) tree[(i - 1) | sz].first = i;
+	for (int i = 1; i <= n; i++) tree[i - 1 | sz].first = i;
 	for (int i = sz - 1; i >= 1; i--) tree[i] = merge(tree[i << 1], tree[i << 1 | 1]);
 	int ret = 0;
 	for (int i = 1; i <= n; i++) {

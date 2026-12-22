@@ -22,7 +22,7 @@ auto sol = [](int n, int q, auto v, auto qs) {
 		return ret;
 	};
 	for (int i = 1; i <= n; i++) {
-		tree[(i - 1) | sz] = array{ i, i };
+		tree[i - 1 | sz] = array{ i, i };
 		update(i);
 	}
 	for (auto [l, r] : qs) {
