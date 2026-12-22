@@ -18,7 +18,7 @@ struct node {
 };
 
 struct segtree {
-	segtree(int n) : sz(1 << __lg(n - 1) + 1), tree(sz << 1) {}
+	segtree(int n) : sz(1 << (__lg(n - 1 | 1) + 1)), tree(sz << 1) {}
 	void update(int i, i64 x) {
 		--i |= sz;
 		tree[i] = node(tree[i].mx + x);

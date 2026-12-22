@@ -2,7 +2,7 @@
 using namespace std;
 
 struct segtree {
-	segtree(int n) : sz(1 << __lg(n - 1 | 1) + 1), tree(sz << 1, 1 << 30) {}
+	segtree(int n) : sz(1 << (__lg(n - 1 | 1) + 1)), tree(sz << 1, 1 << 30) {}
 	void update(int i, int x) {
 		--i |= sz;
 		do tree[i] = min(tree[i], x); while (i >>= 1);

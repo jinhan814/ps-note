@@ -55,7 +55,7 @@ auto sol = [](int q, auto qs) {
 	sort(b.begin(), b.end(), [&](auto a, auto b) {
 		return qs[a[0]][1] > qs[b[0]][1];
 	});
-	int sz = 1 << __lg(q - 1) + 1;
+	int sz = 1 << (__lg(q - 1 | 1) + 1);
 	vector tree(sz << 1, hull{});
 	auto push = [&](int l, int r, int a, int b) {
 		for (l |= sz, r |= sz; l <= r; l >>= 1, r >>= 1) {

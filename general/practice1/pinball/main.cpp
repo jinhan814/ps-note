@@ -4,7 +4,7 @@ using namespace std;
 using i64 = long long;
 
 struct segtree {
-	segtree(int n) : sz(1 << __lg(n - 1 | 1) + 1), tree(sz << 1, i64(1) << 60) {}
+	segtree(int n) : sz(1 << (__lg(n - 1 | 1) + 1)), tree(sz << 1, i64(1) << 60) {}
 	void update(int i, i64 x) {
 		--i |= sz;
 		do tree[i] = min(tree[i], x); while (i >>= 1);
