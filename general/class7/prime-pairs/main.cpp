@@ -3,17 +3,21 @@ using namespace std;
 
 auto bipartite_matching = [](auto adj) {
 	int n = adj.size() - 1;
-	vector par(n + 1, 0), c(n + 1, 0);
-	auto dfs = [&](const auto& self, int cur) -> bool {
-		if (c[cur]++) return 0;
-		for (int nxt : adj[cur])
-			if (!par[nxt] || self(self, par[nxt]))
-				return par[nxt] = cur, 1;
-		return 0;
+	vector par(n + 1, 0);
+	vector c(n + 1, false);
+	auto dfs = [&](const auto& self, int cur) {
+		if (c[cur]) return false;
+		c[cur] = true;
+		for (int nxt : adj[cur]) {
+			if (par[nxt] != 0 && !self(self, par[nxt])) continue;
+			par[nxt] = cur;
+			return true;
+		}
+		return false;
 	};
 	int res = 0;
 	for (int i = 1; i <= n; i++) {
-		fill(c.begin(), c.end(), 0);
+		fill(c.begin(), c.end(), false);
 		if (dfs(dfs, i)) res++;
 	}
 	return res;
