@@ -1,16 +1,18 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+using f64 = double;
+
 auto sol = [](int n, int k, string s) {
 	vector p(n + 1, 0);
 	for (int i = 0; i < n; i++) {
 		p[i + 1] = p[i];
 		if (s[i] == 'o') p[i + 1]++;
 	}
-	double lo = 0, hi = 1;
+	f64 lo = 0, hi = 1;
 	for (int iter = 0; iter < 100; iter++) {
-		double mid = (lo + hi) / 2;
-		double mn = 1e9;
+		f64 mid = (lo + hi) / 2;
+		f64 mn = 1e9;
 		bool flag = false;
 		for (int i = 1, j = 0; i <= n; i++) {
 			while (j < i && p[i] - p[j] >= k) mn = min(mn, p[j] - mid * j), j++;
