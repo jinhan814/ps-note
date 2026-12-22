@@ -7,7 +7,7 @@ auto sol = [](int n, int m, auto adj) {
 		for (int j : adj[i]) in[j]++;
 	}
 	vector dp1(n + 1, -1), dp2(n + 1, -1);
-	auto rec = [&](const auto& self, int cur, int i) -> int {
+	auto rec = [&](const auto& self, int cur, int i) {
 		if (i == 1) {
 			if (cur == n) return 1 << 30;
 			int& ret = dp1[cur];

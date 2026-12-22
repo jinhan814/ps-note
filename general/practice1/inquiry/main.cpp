@@ -34,7 +34,7 @@ auto sol = [](int n, int m, auto adj) {
 		}
 		if (!flag) continue;
 		vector dp(n + 1, array{ -1, -1 });
-		auto rec = [&](const auto& self, int cur, int f) -> int {
+		auto rec = [&](const auto& self, int cur, int f) {
 			if (c[cur] != -1 && c[cur] != f) return -(1 << 30);
 			int& ret = dp[cur][f];
 			if (ret != -1) return ret;

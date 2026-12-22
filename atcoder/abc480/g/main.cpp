@@ -20,7 +20,7 @@ struct segtree {
 		rec(rec, 1, 0, sz - 1);
 	}
 	int query(int l, int r) {
-		auto rec = [&](const auto& self, int node, int node_l, int node_r) -> int {
+		auto rec = [&](const auto& self, int node, int node_l, int node_r) {
 			push(node);
 			if (node_r < l || r < node_l) return 1 << 30;
 			if (l <= node_l && node_r <= r) return tree[node];
