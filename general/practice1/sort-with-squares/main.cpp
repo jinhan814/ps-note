@@ -1,8 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-using i128 = __int128;
 using i64 = long long;
+using i128 = __int128;
 
 auto sol = [](int n, auto v) {
 	auto c = v;
@@ -15,9 +15,9 @@ auto sol = [](int n, auto v) {
 			if (mid * mid <= x) lo = mid;
 			else hi = mid;
 		}
-		if (lo * lo != x) return 0;
+		if (lo * lo != x) return false;
 	}
-	return 1;
+	return true;
 };
 
 int main() {

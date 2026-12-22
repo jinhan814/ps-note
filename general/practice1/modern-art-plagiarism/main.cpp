@@ -30,7 +30,7 @@ auto sol = [](int n1, int n2, auto g1, auto g2) {
 		vector buc1(0, 0), buc2(0, 0);
 		for (int x : g1[c1]) if (x != p1) buc1.push_back(x);
 		for (int x : g2[c2]) if (x != p2) buc2.push_back(x);
-		if (buc1.size() < buc2.size()) return 0;
+		if (buc1.size() < buc2.size()) return false;
 		vector adj(buc1.size() + buc2.size() + 1, vector(0, 0));
 		for (int i = 0; i < buc1.size(); i++) for (int j = 0; j < buc2.size(); j++) {
 			if (!self(self, buc1[i], c1, buc2[j], c2)) continue;

@@ -9,9 +9,9 @@ struct union_find {
 	bool merge(int a, int b) {
 		a = find(a);
 		b = find(b);
-		if (a == b) return 0;
+		if (a == b) return false;
 		p[b] = a;
-		return 1;
+		return true;
 	}
 private:
 	vector<int> p;

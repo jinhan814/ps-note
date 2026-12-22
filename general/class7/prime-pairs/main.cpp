@@ -25,13 +25,13 @@ auto bipartite_matching = [](auto adj) {
 
 auto sol = [](int n, auto v) {
 	auto f = [](int n) {
-		for (int i = 2; i * i <= n; i++) if (n % i == 0) return 0;
-		return 1;
+		for (int i = 2; i * i <= n; i++) if (n % i == 0) return false;
+		return true;
 	};
 	sort(v.begin() + 1, v.end());
 	vector ret(0, 0);
 	for (int i = 1; i < n; i++) {
-		if (f(v[0] + v[i]) == 0) continue;
+		if (!f(v[0] + v[i])) continue;
 		vector l(0, 0), r(0, 0);
 		for (int j = 1; j < n; j++) {
 			if (j == i) continue;
@@ -41,7 +41,7 @@ auto sol = [](int n, auto v) {
 		vector adj(n - 1, vector(0, 0));
 		for (int i = 0; i < l.size(); i++) {
 			for (int j = 0; j < r.size(); j++) {
-				if (f(l[i] + r[j]) == 0) continue;
+				if (!f(l[i] + r[j])) continue;
 				adj[i + 1].push_back(l.size() + 1 + j);
 			}
 		}
