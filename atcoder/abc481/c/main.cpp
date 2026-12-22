@@ -2,8 +2,8 @@
 using namespace std;
 
 auto sol = [](int q, auto qs) {
-	map c{ pair(string{}, 0) };
 	vector ret(q, 0);
+	map c{ pair(string{}, 0) };
 	for (int i = 0; i < q; i++) {
 		if (c.count(qs[i]) == 0) c[qs[i]] = c.size();
 		ret[i] = c[qs[i]];

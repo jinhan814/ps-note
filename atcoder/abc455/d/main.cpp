@@ -24,8 +24,8 @@ auto sol = [](int n, int q, auto qs) {
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	int n, q; cin >> n >> q;
-	vector qs(q, array{ 0, 0 });
-	for (int i = 0; i < q; i++) cin >> qs[i][0] >> qs[i][1];
+	vector qs(q, pair(0, 0));
+	for (auto& [a, b] : qs) cin >> a >> b;
 	auto res = sol(n, q, qs);
 	for (int i = 1; i <= n; i++) cout << res[i] << ' ';
 	cout << '\n';

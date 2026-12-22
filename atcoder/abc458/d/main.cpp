@@ -17,12 +17,11 @@ auto sol = [](int x, int q, auto qs) {
 		}
 	};
 	push(x);
-	vector ret(q, 0);
-	for (int i = 0; i < q; i++) {
-		auto [a, b] = qs[i];
+	vector ret(0, 0);
+	for (auto [a, b] : qs) {
 		push(a);
 		push(b);
-		ret[i] = pq1.top();
+		ret.push_back(pq1.top());
 	}
 	return ret;
 };
@@ -30,8 +29,8 @@ auto sol = [](int x, int q, auto qs) {
 int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	int x, q; cin >> x >> q;
-	vector qs(q, array{ 0, 0 });
-	for (int i = 0; i < q; i++) cin >> qs[i][0] >> qs[i][1];
+	vector qs(q, pair(0, 0));
+	for (auto& [a, b] : qs) cin >> a >> b;
 	auto res = sol(x, q, qs);
 	for (int x : res) cout << x << '\n';
 }

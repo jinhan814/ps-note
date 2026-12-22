@@ -2,11 +2,11 @@
 using namespace std;
 
 auto sol = [](int n, int k) {
+	vector ret(k + 1, vector(0, vector(0, 0)));
 	vector v(0, 0);
-	vector buc(k + 1, vector(0, vector(0, 0)));
 	auto rec = [&](const auto& self, int i, int val) {
 		if (i == n + 1) {
-			buc[val].push_back(v);
+			ret[val].push_back(v);
 			return;
 		}
 		for (int x = 0; i * x <= val; x++) {
@@ -16,7 +16,7 @@ auto sol = [](int n, int k) {
 		}
 	};
 	rec(rec, 2, k);
-	return buc;
+	return ret;
 };
 
 int main() {
