@@ -7,12 +7,12 @@ auto sol = [](int n, auto v) {
 	for (int i = 1; i <= n; i++) {
 		v[0][0] = min(v[0][0], v[i][0] - v[i][1]);
 	}
-	i64 acc = 0;
+	i64 ret = v[0][0] - v[n][0];
 	for (int i = 1; i <= n; i++) {
-		acc += abs(v[i][0] - v[i - 1][0]);
-		acc += abs(v[i][1] - v[i - 1][1]);
+		ret += abs(v[i][0] - v[i - 1][0]);
+		ret += abs(v[i][1] - v[i - 1][1]);
 	}
-	return acc - (v[n][0] - v[0][0]);
+	return ret;
 };
 
 int main() {
