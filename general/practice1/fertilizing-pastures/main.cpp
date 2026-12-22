@@ -32,8 +32,8 @@ auto sol = [](int n, int op, auto v, auto adj) {
 	};
 	rec(rec, 1, 0);
 	if (op == 0) return pair(i64(2) * (n - 1), dp[1]);
-	auto dfs = [&](const auto& self, int cur) -> i64 {
-		if (adj[cur].empty()) return 0;
+	auto dfs = [&](const auto& self, int cur) {
+		if (adj[cur].empty()) return i64(0);
 		vector p1(adj[cur].size(), 1);
 		vector p2(adj[cur].size(), i64(0));
 		for (int iter = 1; iter <= adj[cur].size() - 1; iter++) {

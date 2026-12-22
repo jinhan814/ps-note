@@ -11,8 +11,8 @@ auto sol = [](int n, auto v) {
 		if (v[i] == 3) c3++;
 	}
 	vector dp(n + 1, vector(n + 1, vector(n + 1, f64(-1))));
-	auto rec = [&](const auto& self, int a, int b, int c) -> f64 {
-		if (a == 0 && b == 0 && c == 0) return 0;
+	auto rec = [&](const auto& self, int a, int b, int c) {
+		if (a == 0 && b == 0 && c == 0) return f64(0);
 		f64& ret = dp[a][b][c];
 		if (ret != -1) return ret;
 		ret = f64(n) / (a + b + c);

@@ -7,10 +7,10 @@ auto sol = [](int n, int m, auto v) {
 	int acc = 0;
 	for (int i = 0; i < n; i++) acc += v[i];
 	vector dp(n + 1, vector(m + 1, vector(n + 1, f64(-1))));
-	auto rec = [&](const auto& self, int i, int j, int k) -> f64 {
-		if (i == 0 || j == 0) return 0;
+	auto rec = [&](const auto& self, int i, int j, int k) {
+		if (i == 0 || j == 0) return f64(0);
 		if (k == 0) {
-			if (i == 1) return 1;
+			if (i == 1) return f64(1);
 			f64& ret = dp[i][j][k];
 			if (ret != f64(-1)) return ret;
 			f64 p1 = f64(1) / (2 * i - 1);
@@ -21,7 +21,7 @@ auto sol = [](int n, int m, auto v) {
 			return ret;
 		}
 		else {
-			if (i == k) return i;
+			if (i == k) return f64(i);
 			f64& ret = dp[i][j][k];
 			if (ret != f64(-1)) return ret;
 			f64 p1 = f64(k) / (2 * i - k);

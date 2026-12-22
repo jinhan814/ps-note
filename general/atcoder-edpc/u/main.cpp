@@ -15,8 +15,8 @@ auto sol = [](int n, auto v) {
 		}
 	}
 	vector dp(1 << n, i64(-1));
-	auto rec = [&](const auto& self, int mask) -> i64 {
-		if (mask == 0) return 0;
+	auto rec = [&](const auto& self, int mask) {
+		if (mask == 0) return i64(0);
 		i64& ret = dp[mask];
 		if (ret != -1) return ret;
 		ret = -(i64(1) << 60);

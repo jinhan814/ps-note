@@ -5,8 +5,8 @@ using f64 = double;
 
 auto sol = [](int s) {
 	vector dp(s + 1, f64(-1));
-	auto rec = [&](const auto& self, int mask) -> f64 {
-		if (mask == 0) return 0;
+	auto rec = [&](const auto& self, int mask) {
+		if (mask == 0) return f64(0);
 		f64& ret = dp[mask];
 		if (ret != -1) return ret;
 		ret = 1e100;

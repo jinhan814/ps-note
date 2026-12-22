@@ -26,8 +26,8 @@ auto sol = [](int n, int q, string s, auto qs) {
 			if (s[0] == s[n - 1] && i != j) continue;
 			if (s[0] != s[n - 1] && i == j) continue;
 			vector dp(1 << 15, i64(-1));
-			auto rec = [&](const auto& self, int mask) -> i64 {
-				if (mask == (1 << 15) - 1) return 0;
+			auto rec = [&](const auto& self, int mask) {
+				if (mask == (1 << 15) - 1) return i64(0);
 				i64& ret = dp[mask];
 				if (ret != -1) return ret;
 				ret = i64(1) << 60;
