@@ -89,8 +89,7 @@ int main() {
 	cin.tie(0)->sync_with_stdio(0);
 	int n, q; cin >> n >> q;
 	vector qs(q, array{ 0, 0, 0, 0 });
-	for (int i = 0; i < q; i++) {
-		auto& [op, l, r, x] = qs[i];
+	for (auto& [op, l, r, x] : qs) {
 		cin >> op >> l >> r;
 		if (op == 1) cin >> x;
 	}
