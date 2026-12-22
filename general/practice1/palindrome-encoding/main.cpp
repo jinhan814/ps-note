@@ -7,7 +7,7 @@ auto sol = [](string s) {
 		if (s[i - 1] != s[i]) continue;
 		return i;
 	}
-	return (int)s.size();
+	return int(s.size());
 };
 
 int main() {

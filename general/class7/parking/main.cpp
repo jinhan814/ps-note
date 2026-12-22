@@ -4,8 +4,8 @@ using namespace std;
 struct dinic {
 	dinic(int n) : dep(n), idx(n), adj(n) {}
 	void add_edge(int a, int b, int cap, int rcap = 0) {
-		edge e{ b, (int)adj[b].size(), cap };
-		edge r{ a, (int)adj[a].size(), rcap };
+		edge e{ b, int(adj[b].size()), cap };
+		edge r{ a, int(adj[a].size()), rcap };
 		adj[a].push_back(e);
 		adj[b].push_back(r);
 	}

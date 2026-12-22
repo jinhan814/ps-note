@@ -9,7 +9,7 @@ int main() {
 	i64 res = 0;
 	for (int i = 0; i < s.size(); i++) {
 		if (s[i] != 'C') continue;
-		res += min(i + 1, (int)s.size() - i);
+		res += min(i + 1, int(s.size()) - i);
 	}
 	cout << res << '\n';
 }

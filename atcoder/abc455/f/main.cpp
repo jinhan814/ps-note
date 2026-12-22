@@ -21,7 +21,7 @@ struct modint {
 	modint operator/ (const modint& x) const { return modint(*this) /= x; }
 	modint& operator+= (const modint& x) { r = r - mod < -x.r ? r + x.r : r - mod + x.r; return *this; }
 	modint& operator-= (const modint& x) { r = r < x.r ? r - x.r + mod : r - x.r; return *this; }
-	modint& operator*= (const modint& x) { r = (i64)r * x.r % mod; return *this; }
+	modint& operator*= (const modint& x) { r = i64(r) * x.r % mod; return *this; }
 	modint& operator/= (const modint& x) { return *this *= x.inv(); }
 	bool operator== (const modint& x) const { return r == x.r; }
 	bool operator!= (const modint& x) const { return r != x.r; }

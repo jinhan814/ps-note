@@ -4,8 +4,8 @@ using namespace std;
 struct mcmf {
 	mcmf(int n) : in(n), dist(n), prv(n), adj(n) {}
 	void add_edge(int a, int b, int cap, int cost) {
-		edge e{ b, (int)adj[b].size(), cap, cost };
-		edge r{ a, (int)adj[a].size(), 0, -cost };
+		edge e{ b, int(adj[b].size()), cap, cost };
+		edge r{ a, int(adj[a].size()), 0, -cost };
 		adj[a].push_back(e);
 		adj[b].push_back(r);
 	}
