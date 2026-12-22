@@ -97,7 +97,7 @@
 | 84 | <img src="../../_assets/20.svg" height="16px"> | [Greedy Algorithm](https://acmicpc.net/problem/18495) | https://qoj.ac/problem/1461 | [source code](./greedy-algorithm/main.cpp) |
 | 85 | <img src="../../_assets/21.svg" height="16px"> | [Delegation](https://acmicpc.net/problem/18777) | https://qoj.ac/problem/1992 | |
 | 86 | <img src="../../_assets/20.svg" height="16px"> | [Building 4](https://acmicpc.net/problem/18839) | https://qoj.ac/problem/3552 | [source code](./building-4/main.cpp) |
-| 87 | <img src="../../_assets/19.svg" height="16px"> | [Exercise](https://acmicpc.net/problem/18876) | https://qoj.ac/problem/1996 | [source code](./exercise/main.cpp) |
+| 87 | <img src="../../_assets/19.svg" height="16px"> | [Exercise](https://acmicpc.net/problem/18876) | https://qoj.ac/problem/20976 | [source code](./exercise/main.cpp) |
 | 88 | <img src="../../_assets/20.svg" height="16px"> | [Balanced Sequence](https://acmicpc.net/problem/18978) | https://qoj.ac/problem/236 | [source code](./balanced-sequence/main.cpp) |
 | 89 | <img src="../../_assets/24.svg" height="16px"> | [Compressed Spanning Subtrees](https://acmicpc.net/problem/19331) | https://qoj.ac/problem/11743 | |
 | 90 | <img src="../../_assets/20.svg" height="16px"> | [소가 길을 건너간 이유 2020](https://acmicpc.net/problem/19545) | https://jungol.co.kr/problem/19373 | [source code](./cow-crossing-road-2020/main.cpp) |

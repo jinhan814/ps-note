@@ -27,7 +27,7 @@
 | 14 | <img src="../../_assets/22.svg" height="16px"> | [Multiples](https://doj.kr/ko/problems/372) | https://qoj.ac/problem/18927 | [source code](./multiples/main.cpp) |
 | 15 | <img src="../../_assets/15.svg" height="16px"> | [Gapcheon Bike Path](https://doj.kr/ko/problems/397) | https://qoj.ac/problem/18932 | [source code](./gapcheon-bike-path/main.cpp) |
 | 16 | <img src="../../_assets/18.svg" height="16px"> | [Zigzag](https://doj.kr/ko/problems/394) | https://qoj.ac/problem/18935 | [source code](./zigzag/main.cpp) |
-| 17 | <img src="../../_assets/16.svg" height="16px"> | [큰 수 만들기](https://acmicpc.net/problem/16496) | https://codeforces.com/gym/100515 | [source code](./max-number/main.cpp) |
+| 17 | <img src="../../_assets/16.svg" height="16px"> | [큰 수 만들기](https://acmicpc.net/problem/16496) | https://codeforces.com/gym/100515/problem/F | [source code](./max-number/main.cpp) |
 | 18 | <img src="../../_assets/18.svg" height="16px"> | [꽃 구매하기](https://acmicpc.net/problem/13533) | https://codeforces.com/contest/451/problem/E | [source code](./devu-and-flowers/main.cpp) |
 | 19 | <img src="../../_assets/16.svg" height="16px"> | Kindergarten | https://codeforces.com/contest/484/problem/D | [source code](./kindergarten/main.cpp) |
 | 20 | <img src="../../_assets/19.svg" height="16px"> | [Min Perimeter](https://acmicpc.net/problem/12612) | https://qoj.ac/problem/5809 | [source code](./min-perimeter/main.cpp) |

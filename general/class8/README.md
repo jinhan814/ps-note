@@ -15,7 +15,7 @@
 | :---: | :---: | :--- | :--- | :---: |
 | 1 | <img src="../../_assets/17.svg" height="16px"> | [트리와 경로의 길이](https://acmicpc.net/problem/12928) | https://archive.topcoder.com/ProblemStatement/pm/14092 | |
 | 2 | <img src="../../_assets/18.svg" height="16px"> | [Red/Blue Spanning Tree](https://acmicpc.net/problem/4792) | https://open.kattis.com/problems/redbluetree | |
-| 3 | <img src="../../_assets/18.svg" height="16px"> | [달리기](https://acmicpc.net/problem/12963) | https://qoj.ac/problem/23155 | |
+| 3 | <img src="../../_assets/18.svg" height="16px"> | [달리기](https://acmicpc.net/problem/12963) | https://archive.topcoder.com/ProblemStatement/pm/13323 | |
 | 4 | <img src="../../_assets/18.svg" height="16px"> | [Sky Tax](https://acmicpc.net/problem/13896) | https://codeforces.com/gym/101161/problem/I | |
 | 5 | <img src="../../_assets/19.svg" height="16px"> | [빌라봉](https://acmicpc.net/problem/8872) | https://qoj.ac/problem/1152 | [source code](./billabong/main.cpp) |
 | 6 | <img src="../../_assets/19.svg" height="16px"> | [문자열 집합 판별](https://acmicpc.net/problem/9250) | - | |
@@ -25,7 +25,7 @@
 | 10 | <img src="../../_assets/20.svg" height="16px"> | [크루스칼의 공](https://acmicpc.net/problem/1396) | https://qoj.ac/problem/5492 | |
 | 11 | <img src="../../_assets/20.svg" height="16px"> | [Beetle](https://acmicpc.net/problem/2419) | https://qoj.ac/problem/16239 | |
 | 12 | <img src="../../_assets/20.svg" height="16px"> | [Factoring Large Numbers](https://acmicpc.net/problem/4149) | https://judge.yosupo.jp/problem/factorize | [source code](./factoring-large-numbers/main.cpp) |
-| 13 | <img src="../../_assets/20.svg" height="16px"> | [問題 ４](https://acmicpc.net/problem/5615) | https://qoj.ac/problem/23749 | |
+| 13 | <img src="../../_assets/20.svg" height="16px"> | [問題 ４](https://acmicpc.net/problem/5615) | https://onlinejudge.u-aizu.ac.jp/problems/0590 | |
 | 14 | <img src="../../_assets/20.svg" height="16px"> | [Golf Bot](https://acmicpc.net/problem/10531) | https://qoj.ac/problem/4503 | |
 | 15 | <img src="../../_assets/20.svg" height="16px"> | [김치](https://acmicpc.net/problem/11001) | - | |
 | 16 | <img src="../../_assets/20.svg" height="16px"> | [Oil](https://acmicpc.net/problem/12771) | https://qoj.ac/problem/4368 | |
