@@ -28,10 +28,7 @@ auto conv = [](auto a, auto b) {
 	return ret;
 };
 
-int main() {
-	cin.tie(0)->sync_with_stdio(0);
-	int k; cin >> k;
-	int n; cin >> n;
+auto sol = [](int k, int n) {
 	vector a(k, 1);
 	vector q(k + 1, sub(0, 1));
 	q[0] = 1;
@@ -45,5 +42,11 @@ int main() {
 		for (int i = 0; i < k; i++) p[i] = np[i << 1 | (n & 1)];
 		for (int i = 0; i <= k; i++) q[i] = nq[i << 1];
 	}
-	cout << p[0] << '\n';
+	return p[0];
+};
+
+int main() {
+	cin.tie(0)->sync_with_stdio(0);
+	int k, n; cin >> k >> n;
+	cout << sol(k, n) << '\n';
 }

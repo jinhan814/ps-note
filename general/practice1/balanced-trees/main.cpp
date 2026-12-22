@@ -3,8 +3,7 @@ using namespace std;
 
 using i64 = long long;
 
-int main() {
-	cin.tie(0)->sync_with_stdio(0);
+auto sol = [](int n) {
 	vector c1(1'000'001, i64(0)); c1[1] = 1;
 	map c2{ pair(1, i64(1)) };
 	auto rec = [&](const auto& self, int n) {
@@ -24,6 +23,11 @@ int main() {
 		else c2[n] = ret;
 		return ret;
 	};
+	return rec(rec, n);
+};
+
+int main() {
+	cin.tie(0)->sync_with_stdio(0);
 	int n; cin >> n;
-	cout << rec(rec, n) << '\n';
+	cout << sol(n) << '\n';
 }
