@@ -2,19 +2,18 @@
 using namespace std;
 
 auto sol = [](int n, auto v) {
-	auto calc1 = [](auto v) {
-		auto ccw = [](auto a, auto b, auto c) {
+	auto l2_max = [](auto v) {
+		auto f = [](auto a, auto b, auto c) {
 			int x1 = b[0] - a[0], y1 = b[1] - a[1];
 			int x2 = c[0] - b[0], y2 = c[1] - b[1];
-			int res = x1 * y2 - x2 * y1;
-			return res ? res > 0 ? 1 : -1 : 0;
+			return x1 * y2 - x2 * y1;
 		};
 		sort(v.begin(), v.end());
 		vector a(0, array{ 0, 0 });
 		vector b(0, array{ 0, 0 });
 		for (auto p : v) {
-			while (a.size() >= 2 && ccw(a[a.size() - 2], a.back(), p) <= 0) a.pop_back();
-			while (b.size() >= 2 && ccw(b[b.size() - 2], b.back(), p) >= 0) b.pop_back();
+			while (a.size() >= 2 && f(a[a.size() - 2], a.back(), p) <= 0) a.pop_back();
+			while (b.size() >= 2 && f(b[b.size() - 2], b.back(), p) >= 0) b.pop_back();
 			a.push_back(p);
 			b.push_back(p);
 		}
@@ -25,11 +24,9 @@ auto sol = [](int n, auto v) {
 		for (int i = 0, j = 0; i < a.size(); i++) {
 			if (j < i + 1) j = i + 1;
 			while (j < i + a.size()) {
-				int x1 = a[(i + 1) % a.size()][0] - a[i][0];
-				int y1 = a[(i + 1) % a.size()][1] - a[i][1];
-				int x2 = a[(j + 1) % a.size()][0] - a[j % a.size()][0];
-				int y2 = a[(j + 1) % a.size()][1] - a[j % a.size()][1];
-				if (x1 * y2 - x2 * y1 <= 0) break;
+				int v1 = f(a[i], a[(i + 1) % a.size()], a[j % a.size()]);
+				int v2 = f(a[i], a[(i + 1) % a.size()], a[(j + 1) % a.size()]);
+				if (v1 >= v2) break;
 				j++;
 			}
 			int dx = a[i][0] - a[j % a.size()][0];
@@ -38,19 +35,14 @@ auto sol = [](int n, auto v) {
 		}
 		return ret;
 	};
-	auto calc2 = [](auto v) {
+	auto l2_min = [](auto v) {
 		sort(v.begin(), v.end(), [&](auto a, auto b) { return a[1] < b[1]; });
 		int ret = 1 << 30;
 		set s{ v[0] };
 		for (int i = 1, j = 0; i < v.size(); i++) {
 			if (ret == 0) break;
-			while (j < i) {
-				int d = (v[i][1] - v[j][1]) * (v[i][1] - v[j][1]);
-				if (d < ret) break;
-				s.erase(v[j++]);
-			}
 			int x = sqrt(ret) + 1;
-			if ((x - 1) * (x - 1) >= ret) x--;
+			while (j < i && v[i][1] - v[j][1] > x) s.erase(v[j++]);
 			auto lo = s.lower_bound({ v[i][0] - x + 1, -(1 << 30) });
 			auto hi = s.upper_bound({ v[i][0] + x - 1, 1 << 30 });
 			while (lo != hi) {
@@ -63,7 +55,7 @@ auto sol = [](int n, auto v) {
 		}
 		return ret;
 	};
-	auto calc3 = [](auto v) {
+	auto l1_max = [](auto v) {
 		int mn1 = 1 << 30, mx1 = -(1 << 30);
 		int mn2 = 1 << 30, mx2 = -(1 << 30);
 		for (auto [a, b] : v) {
@@ -74,7 +66,7 @@ auto sol = [](int n, auto v) {
 		}
 		return max(mx1 - mn1, mx2 - mn2);
 	};
-	auto calc4 = [](auto v) {
+	auto l1_min = [](auto v) {
 		sort(v.begin(), v.end(), [&](auto a, auto b) { return a[1] < b[1]; });
 		int ret = 1 << 30;
 		set s{ v[0] };
@@ -94,17 +86,17 @@ auto sol = [](int n, auto v) {
 		return ret;
 	};
 	vector ret(6, 0);
-	ret[0] = calc1(v);
-	ret[1] = calc2(v);
-	ret[2] = calc3(v);
-	ret[3] = calc4(v);
+	ret[0] = l2_max(v);
+	ret[1] = l2_min(v);
+	ret[2] = l1_max(v);
+	ret[3] = l1_min(v);
 	for (int i = 0; i < n; i++) {
 		auto [a, b] = v[i];
 		v[i][0] = a + b;
 		v[i][1] = a - b;
 	}
-	ret[4] = calc3(v) / 2;
-	ret[5] = calc4(v) / 2;
+	ret[4] = l1_max(v) / 2;
+	ret[5] = l1_min(v) / 2;
 	return ret;
 };
 
