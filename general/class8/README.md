@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-- **진행도:** 8 / 111 (7.21%)
-- **마지막 업데이트:** 2026-12-23
+- **진행도:** 9 / 111 (8.11%)
+- **마지막 업데이트:** 2026-12-24
 
 ---
 
@@ -77,7 +77,7 @@
 | No. | Difficulty | Title | Problem Link | Source Code |
 | :---: | :---: | :--- | :--- | :---: |
 | 1 | <img src="../../_assets/19.svg" height="16px"> | [크래이피쉬 글쓰는 기계](https://acmicpc.net/problem/5812) | https://qoj.ac/problem/1503 | |
-| 2 | <img src="../../_assets/19.svg" height="16px"> | [수열과 최대 상승 쿼리](https://acmicpc.net/problem/25639) | - | |
+| 2 | <img src="../../_assets/19.svg" height="16px"> | [수열과 최대 상승 쿼리](https://acmicpc.net/problem/25639) | - | [source code](./sequence-and-max-ascent-query/main.cpp) |
 | 3 | <img src="../../_assets/20.svg" height="16px"> | [POPLOČAVANJE](https://acmicpc.net/problem/2809) | https://qoj.ac/problem/16684 | |
 | 4 | <img src="../../_assets/20.svg" height="16px"> | [STEP](https://acmicpc.net/problem/2849) | https://qoj.ac/problem/17010 | [source code](./step/main.cpp) |
 | 5 | <img src="../../_assets/20.svg" height="16px"> | [Crucial Links](https://acmicpc.net/problem/5651) | - | |
