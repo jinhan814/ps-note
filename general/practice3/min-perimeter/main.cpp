@@ -12,7 +12,7 @@ auto sol = [](int n, auto v) {
 		return sqrt(dx * dx + dy * dy);
 	};
 	auto rec = [&](const auto& self, int l, int r) {
-		if (r - l + 1 < 3) return 1e99;
+		if (r - l + 1 < 3) return 1e18;
 		int mid = (l + r) / 2;
 		f64 ret = min(self(self, l, mid), self(self, mid + 1, r));
 		vector c(0, 0);

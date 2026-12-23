@@ -12,7 +12,7 @@ auto sol = [](int n, int k, string s) {
 	f64 lo = 0, hi = 1;
 	for (int iter = 0; iter < 100; iter++) {
 		f64 mid = (lo + hi) / 2;
-		f64 mn = 1e99;
+		f64 mn = 1e9;
 		bool flag = false;
 		for (int i = 1, j = 0; i <= n; i++) {
 			while (j < i && p[i] - p[j] >= k) mn = min(mn, p[j] - mid * j), j++;
