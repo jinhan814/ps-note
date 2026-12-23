@@ -11,6 +11,8 @@ auto sol = [](int n, int m, auto v) {
 		if (v[0][i] != 'x') continue;
 		return -(i + 1);
 	}
+	assert(0);
+	return -1;
 };
 
 int main() {
