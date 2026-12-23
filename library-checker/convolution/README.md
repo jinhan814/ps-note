@@ -1,6 +1,6 @@
 # 🏆 Library Checker > Convolution
 
-[Library Checker](https://judge.yosupo.jp/) 문제 풀이 및 진행 현황
+[Library Checker](https://judge.yosupo.jp) 문제 풀이 및 진행 현황
 
 ## 📊 Progress
 
