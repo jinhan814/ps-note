@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-- **진행도:** 7 / 111 (6.31%)
-- **마지막 업데이트:** 2026-12-13
+- **진행도:** 8 / 111 (7.21%)
+- **마지막 업데이트:** 2026-12-23
 
 ---
 
@@ -79,7 +79,7 @@
 | 1 | <img src="../../_assets/19.svg" height="16px"> | [크래이피쉬 글쓰는 기계](https://acmicpc.net/problem/5812) | https://qoj.ac/problem/1503 | |
 | 2 | <img src="../../_assets/19.svg" height="16px"> | [수열과 최대 상승 쿼리](https://acmicpc.net/problem/25639) | - | |
 | 3 | <img src="../../_assets/20.svg" height="16px"> | [POPLOČAVANJE](https://acmicpc.net/problem/2809) | https://qoj.ac/problem/16684 | |
-| 4 | <img src="../../_assets/20.svg" height="16px"> | [STEP](https://acmicpc.net/problem/2849) | https://qoj.ac/problem/17010 | |
+| 4 | <img src="../../_assets/20.svg" height="16px"> | [STEP](https://acmicpc.net/problem/2849) | https://qoj.ac/problem/17010 | [source code](./step/main.cpp) |
 | 5 | <img src="../../_assets/20.svg" height="16px"> | [Crucial Links](https://acmicpc.net/problem/5651) | - | |
 | 6 | <img src="../../_assets/20.svg" height="16px"> | [Divisions](https://acmicpc.net/problem/10854) | https://qoj.ac/problem/19166 | |
 | 7 | <img src="../../_assets/20.svg" height="16px"> | [수열의 OR 점수](https://acmicpc.net/problem/13262) | https://www.codechef.com/problems/CHEFAOR | |

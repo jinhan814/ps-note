@@ -29,7 +29,7 @@
 | [**재밌었던 문제들 2**](./general/practice2/README.md) | 29 / 176 (16.48%) | 2026-12-13 |
 | [**재밌었던 문제들 3**](./general/practice3/README.md) | 17 / 23 (73.91%) | 2026-12-13 |
 | [**Class 7**](./general/class7/README.md) | 17 / 117 (14.53%) | 2026-12-23 |
-| [**Class 8**](./general/class8/README.md) | 7 / 111 (6.31%) | 2026-12-13 |
+| [**Class 8**](./general/class8/README.md) | 8 / 111 (7.21%) | 2026-12-23 |
 | [**Class 9**](./general/class9/README.md) | 13 / 95 (13.68%) | 2026-12-13 |
 | [**Class 10**](./general/class10/README.md) | 1 / 92 (1.09%) | 2026-12-13 |
 | [**EDPC**](./general/atcoder-edpc/README.md) | 26 / 26 (100.00%) | 2026-05-14 |
