@@ -30,8 +30,8 @@ auto sol = [](string s) {
 			if (r < i + d[i]) l = i - d[i], r = i + d[i];
 			ret = max(ret, 2 * d[i] + 1);
 		}
-		fill(d.begin(), d.end(), -1);
 		for (int i = 0, l = -1, r = -1; i < s.size(); i++) {
+			d[i] = -1;
 			if (i <= r) d[i] = min(d[l + r - i + 1], r - i);
 			int lim = min(i, int(s.size()) - i);
 			while (d[i] + 1 < lim && s[i - d[i] - 2] == f(s[i + d[i] + 1])) d[i]++;
