@@ -4,7 +4,7 @@
 
 ## 📊 Progress
 
-- **진행도:** 16 / 117 (13.68%)
+- **진행도:** 17 / 117 (14.53%)
 - **마지막 업데이트:** 2026-12-23
 
 ---
@@ -96,7 +96,7 @@
 | 18 | <img src="../../_assets/18.svg" height="16px"> | [돌아온 떡파이어](https://acmicpc.net/problem/15718) | - | |
 | 19 | <img src="../../_assets/18.svg" height="16px"> | [여우가 정보섬에 올라온 이유](https://acmicpc.net/problem/17131) | - | |
 | 20 | <img src="../../_assets/18.svg" height="16px"> | [회사 문화 5](https://acmicpc.net/problem/18437) | - | |
-| 21 | <img src="../../_assets/18.svg" height="16px"> | [Searching for Strings](https://acmicpc.net/problem/19608) | https://qoj.ac/problem/20351 | |
+| 21 | <img src="../../_assets/18.svg" height="16px"> | [Searching for Strings](https://acmicpc.net/problem/19608) | https://qoj.ac/problem/20351 | [source code](./searching-for-strings/main.cpp) |
 | 22 | <img src="../../_assets/18.svg" height="16px"> | [뒤집기 K](https://acmicpc.net/problem/21162) | - | |
 | 23 | <img src="../../_assets/19.svg" height="16px"> | [주차장](https://acmicpc.net/problem/1348) | https://archive.topcoder.com/ProblemStatement/pm/3530 | [source code](./parking/main.cpp) |
 | 24 | <img src="../../_assets/19.svg" height="16px"> | [Picture](https://acmicpc.net/problem/2185) | https://jungol.co.kr/problem/1631 | |
