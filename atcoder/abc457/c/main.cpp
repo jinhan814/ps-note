@@ -5,7 +5,7 @@ using i64 = long long;
 
 auto sol = [](int n, i64 k, auto v, auto c) {
 	for (int i = 0; i < n; i++) {
-		i64 len = i64(c[i]) * i64(v[i].size());
+		i64 len = i64(v[i].size()) * c[i];
 		if (k <= len) return v[i][(k - 1) % v[i].size()];
 		k -= len;
 	}

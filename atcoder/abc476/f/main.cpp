@@ -54,7 +54,7 @@ auto sol = [](int n, int m, auto a, auto b) {
 		for (int i = 1; i <= n; i++) {
 			c[i] += p1[i][j - 1];
 			c[i] -= p2[i][j];
-			ret ^= c[i] + i64(i - 1) * n + i64(j - 1);
+			ret ^= c[i] + i64(i - 1) * n + (j - 1);
 		}
 	}
 	return ret;

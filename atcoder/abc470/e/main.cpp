@@ -12,7 +12,7 @@ auto sol = [](int n, int m, auto v) {
 		if (k == 0) {
 			if (i == 1) return f64(1);
 			f64& ret = dp[i][j][k];
-			if (ret != f64(-1)) return ret;
+			if (ret != -1) return ret;
 			f64 p1 = f64(1) / (2 * i - 1);
 			f64 p2 = 1 - p1;
 			ret = 0;
@@ -23,7 +23,7 @@ auto sol = [](int n, int m, auto v) {
 		else {
 			if (i == k) return f64(i);
 			f64& ret = dp[i][j][k];
-			if (ret != f64(-1)) return ret;
+			if (ret != -1) return ret;
 			f64 p1 = f64(k) / (2 * i - k);
 			f64 p2 = (1 - p1) / (2 * i - k - 1);
 			f64 p3 = k * p2;

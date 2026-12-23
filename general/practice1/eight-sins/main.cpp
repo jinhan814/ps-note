@@ -4,7 +4,7 @@ using namespace std;
 using f64 = double;
 
 auto log_bino = [](int n, int k) {
-	if (k < 0 || k > n) return f64(-1e99);
+	if (k < 0 || k > n) return -1e99;
 	if (k == 0 || k == n) return f64(0);
 	if (k > n - k) k = n - k;
 	f64 ret = 0;
