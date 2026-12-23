@@ -42,11 +42,11 @@ int main() {
 	int n, q; cin >> n >> q;
 	string s; cin >> s;
 	segtree tree(n);
-	for (int i = 0; i < n; i++) tree.update(i, s[i] & 1);
+	for (int i = 0; i < n; i++) tree.update(i, s[i] == '1');
 	while (q--) {
 		int op, x; cin >> op >> x;
-		if (op == 0) tree.update(x, 1);
-		else if (op == 1) tree.update(x, 0);
+		if (op == 0) tree.update(x, true);
+		else if (op == 1) tree.update(x, false);
 		else if (op == 2) cout << tree.query(x) << '\n';
 		else if (op == 3) cout << tree.get_nxt(x) << '\n';
 		else cout << tree.get_prv(x) << '\n';
