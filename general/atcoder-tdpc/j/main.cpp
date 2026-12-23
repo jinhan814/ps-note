@@ -9,7 +9,7 @@ auto sol = [](int s) {
 		if (mask == 0) return f64(0);
 		f64& ret = dp[mask];
 		if (ret != -1) return ret;
-		ret = 1e100;
+		ret = 1e99;
 		for (int i = 0; i <= 15; i++) {
 			bool f1 = (mask << 1) >> i & 1;
 			bool f2 = mask >> i & 1;
