@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-- **진행도:** 18 / 117 (15.38%)
-- **마지막 업데이트:** 2026-12-23
+- **진행도:** 19 / 117 (16.24%)
+- **마지막 업데이트:** 2026-12-24
 
 ---
 
@@ -107,7 +107,7 @@
 | 29 | <img src="../../_assets/19.svg" height="16px"> | [두부장수 장홍준 2](https://acmicpc.net/problem/11111) | - | |
 | 30 | <img src="../../_assets/19.svg" height="16px"> | [격자 0 만들기](https://acmicpc.net/problem/11495) | https://jungol.co.kr/problem/10977 | |
 | 31 | <img src="../../_assets/19.svg" height="16px"> | [님 게임](https://acmicpc.net/problem/11694) | https://lightoj.com/problem/1253 | |
-| 32 | <img src="../../_assets/19.svg" height="16px"> | [Blowing Candles](https://acmicpc.net/problem/15420) | https://qoj.ac/problem/3183 | |
+| 32 | <img src="../../_assets/19.svg" height="16px"> | [Blowing Candles](https://acmicpc.net/problem/15420) | https://qoj.ac/problem/3183 | [source code](./blowing-candles/main.cpp) |
 | 33 | <img src="../../_assets/19.svg" height="16px"> | [트리와 색깔](https://acmicpc.net/problem/15899) | https://jungol.co.kr/problem/3602 | |
 | 34 | <img src="../../_assets/19.svg" height="16px"> | [줄넘기](https://acmicpc.net/problem/24941) | - | |
 | 35 | <img src="../../_assets/20.svg" height="16px"> | [HRPA](https://acmicpc.net/problem/2862) | https://qoj.ac/problem/16999 | |
