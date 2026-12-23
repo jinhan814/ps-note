@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-- **진행도:** 14 / 117 (11.97%)
-- **마지막 업데이트:** 2026-12-22
+- **진행도:** 15 / 117 (12.82%)
+- **마지막 업데이트:** 2026-12-23
 
 ---
 
@@ -119,7 +119,7 @@
 | 41 | <img src="../../_assets/21.svg" height="16px"> | [넓이](https://acmicpc.net/problem/1077) | https://archive.topcoder.com/ProblemStatement/pm/4559 | |
 | 42 | <img src="../../_assets/21.svg" height="16px"> | [제곱 ㄴㄴ](https://acmicpc.net/problem/1557) | https://jungol.co.kr/problem/4230 | |
 | 43 | <img src="../../_assets/21.svg" height="16px"> | [Queries](https://acmicpc.net/problem/1792) | https://qoj.ac/problem/12689 | |
-| 44 | <img src="../../_assets/21.svg" height="16px"> | [거리](https://acmicpc.net/problem/1830) | - | |
+| 44 | <img src="../../_assets/21.svg" height="16px"> | [거리](https://acmicpc.net/problem/1830) | - | [source code](./distance/main.cpp) |
 | 45 | <img src="../../_assets/21.svg" height="16px"> | [Balls](https://acmicpc.net/problem/5254) | https://www.luogu.com.cn/problem/P8067 | |
 | 46 | <img src="../../_assets/21.svg" height="16px"> | [파발마](https://acmicpc.net/problem/10168) | https://qoj.ac/problem/23201 | |
 | 47 | <img src="../../_assets/21.svg" height="16px"> | [먼 별](https://acmicpc.net/problem/13310) | https://qoj.ac/problem/23239 | |
