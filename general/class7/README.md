@@ -4,7 +4,7 @@
 
 ## 📊 Progress
 
-- **진행도:** 17 / 117 (14.53%)
+- **진행도:** 18 / 117 (15.38%)
 - **마지막 업데이트:** 2026-12-23
 
 ---
@@ -102,7 +102,7 @@
 | 24 | <img src="../../_assets/19.svg" height="16px"> | [Picture](https://acmicpc.net/problem/2185) | https://jungol.co.kr/problem/1631 | |
 | 25 | <img src="../../_assets/19.svg" height="16px"> | [숫자판 만들기](https://acmicpc.net/problem/2365) | - | |
 | 26 | <img src="../../_assets/19.svg" height="16px"> | [Crosses and Crosses](https://acmicpc.net/problem/3596) | https://codeforces.com/gym/100078/problem/C | |
-| 27 | <img src="../../_assets/19.svg" height="16px"> | [Apteka](https://acmicpc.net/problem/8571) | https://szkopul.edu.pl/problemset/problem/mZDGm1hDFvHQwi1VEXmkuIZs/site | |
+| 27 | <img src="../../_assets/19.svg" height="16px"> | [Apteka](https://acmicpc.net/problem/8571) | https://szkopul.edu.pl/problemset/problem/mZDGm1hDFvHQwi1VEXmkuIZs/site | [source code](./apteka/main.cpp) |
 | 28 | <img src="../../_assets/19.svg" height="16px"> | [Repeated Substrings](https://acmicpc.net/problem/10413) | https://jungol.co.kr/problem/18450 | |
 | 29 | <img src="../../_assets/19.svg" height="16px"> | [두부장수 장홍준 2](https://acmicpc.net/problem/11111) | - | |
 | 30 | <img src="../../_assets/19.svg" height="16px"> | [격자 0 만들기](https://acmicpc.net/problem/11495) | https://jungol.co.kr/problem/10977 | |
