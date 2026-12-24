@@ -9,16 +9,13 @@ auto sol = [](int n, int m, auto v) {
 	vector dp(k + 1, i64(0));
 	for (int x = m; x >= 1; x--) {
 		vector p(k + 1, i64(0));
-		for (int i = 0, j = 1, cnt = 0; i < n; i++) {
-			if (v[i] == 0) p[j++] += cnt;
-			else if (v[i] > x) cnt++;
-		}
 		for (int i = n - 1, j = k, cnt = 0; i >= 0; i--) {
-			if (v[i] == 0) p[j--] += cnt;
+			if (v[i] == 0) p[j] += cnt, j--;
 			else if (v[i] < x) cnt++;
 		}
-		for (int i = 1; i <= k; i++) {
-			p[i] += p[i - 1];
+		for (int i = 0, j = 0, cnt = 0; i < n; i++) {
+			if (v[i] == 0) p[j + 1] += p[j] + cnt, j++;
+			else if (v[i] > x) cnt++;
 		}
 		if (x == m) {
 			dp = p;
