@@ -1,7 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-using i128 = __int128;
 using i64 = long long;
 
 auto sol = [](int n, int m, auto v) {
@@ -34,7 +33,7 @@ auto sol = [](int n, int m, auto v) {
 			while (buc.size() >= 2) {
 				auto [a1, b1] = buc[buc.size() - 2];
 				auto [a2, b2] = buc.back();
-				if (i128(b1 - b2) * (i - a1) < i128(b1 - val) * (a2 - a1)) break;
+				if ((b1 - b2) * (i - a1) < (b1 - val) * (a2 - a1)) break;
 				buc.pop_back();
 			}
 			buc.push_back(pair(i64(i), val));
