@@ -35,9 +35,9 @@ auto sol = [](auto v) {
 		int y1 = a[(i + 1) % a.size()][0] - a[i][0];
 		int x2 = a[j % a.size()][0] - a[i][0];
 		int y2 = a[j % a.size()][1] - a[i][1];
-		i64 v1 = i64(x1) * x2 + i64(y1) * y2;
-		i64 v2 = i64(x1) * x1 + i64(y1) * y1;
-		ret = min(ret, f64(v1) / sqrt(v2));
+		f64 v1 = i64(x1) * x2 + i64(y1) * y2;
+		f64 v2 = i64(x1) * x1 + i64(y1) * y1;
+		ret = min(ret, v1 / sqrt(v2));
 	}
 	return ret;
 };
