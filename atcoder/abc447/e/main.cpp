@@ -1,16 +1,10 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-using i64 = long long;
-
 constexpr int mod = 998'244'353;
 
 constexpr int add(int a, int b) {
 	return a + b < mod ? a + b : a + b - mod;
-}
-
-constexpr int mul(int a, int b) {
-	return i64(a) * b % mod;
 }
 
 struct union_find {
@@ -30,7 +24,7 @@ private:
 auto sol = [](int n, int m, auto e) {
 	vector p(m + 1, 1);
 	for (int i = 1; i <= m; i++) {
-		p[i] = mul(p[i - 1], 2);
+		p[i] = add(p[i - 1], p[i - 1]);
 	}
 	union_find uf(n + 1);
 	int ret = 0;

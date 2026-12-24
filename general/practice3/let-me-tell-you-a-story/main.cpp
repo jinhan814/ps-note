@@ -1,8 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-using i64 = long long;
-
 constexpr int mod = 10'007;
 
 constexpr int add(int a, int b) {
@@ -14,7 +12,7 @@ constexpr int sub(int a, int b) {
 }
 
 constexpr int mul(int a, int b) {
-	return i64(a) * b % mod;
+	return a * b % mod;
 }
 
 struct fenwick {
