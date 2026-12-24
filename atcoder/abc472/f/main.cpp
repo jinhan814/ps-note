@@ -1,7 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-using i128 = __int128;
 using i64 = long long;
 using f64 = double;
 
@@ -23,7 +22,7 @@ auto sol = [](int n, int q, auto v, auto qs) {
 		auto [x2, y2, v2] = b;
 		return tuple(x1 - x2, y1 - y2, v1 - v2);
 	};
-	vector psum(n + 1, tuple(i128(0), i128(0), i64(0)));
+	vector psum(n + 1, tuple(i64(0), i64(0), i64(0)));
 	for (int i = 3; i <= n; i++) psum[i] = add(psum[i - 1], f(1, i - 1, i));
 	auto calc = [&](int a, int b) {
 		bool flag = a > b;
