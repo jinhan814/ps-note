@@ -5,23 +5,19 @@ using i128 = __int128;
 using i64 = long long;
 
 auto sol = [](int n, int m, auto v) {
-	vector buc(1, 0);
-	for (int i = 0; i < n; i++) {
-		if (v[i] != 0) continue;
-		buc.push_back(i + 1);
-	}
-	vector dp(buc.size(), i64(0));
+	int k = count(v.begin(), v.end(), 0);
+	vector dp(k + 1, i64(0));
 	for (int x = m; x >= 1; x--) {
-		vector p(buc.size(), i64(0));
-		for (int i = n - 1, j = buc.size() - 1, cnt = 0; i >= 0; i--) {
-			if (v[i] == 0) p[j--] += cnt;
-			else if (v[i] < x) cnt++;
-		}
+		vector p(k + 1, i64(0));
 		for (int i = 0, j = 1, cnt = 0; i < n; i++) {
 			if (v[i] == 0) p[j++] += cnt;
 			else if (v[i] > x) cnt++;
 		}
-		for (int i = 1; i < buc.size(); i++) {
+		for (int i = n - 1, j = k, cnt = 0; i >= 0; i--) {
+			if (v[i] == 0) p[j--] += cnt;
+			else if (v[i] < x) cnt++;
+		}
+		for (int i = 1; i <= k; i++) {
 			p[i] += p[i - 1];
 		}
 		if (x == m) {
@@ -29,7 +25,7 @@ auto sol = [](int n, int m, auto v) {
 			continue;
 		}
 		deque hull(1, pair(i64(0), i64(0)));
-		for (int i = 1; i < buc.size(); i++) {
+		for (int i = 1; i <= k; i++) {
 			while (hull.size() >= 2) {
 				i64 v1 = hull[0].first * i + hull[0].second;
 				i64 v2 = hull[1].first * i + hull[1].second;
