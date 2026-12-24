@@ -1,9 +1,11 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+using i64 = long long;
+
 auto sol = [](int n, int k, auto adj) {
 	vector sz(n + 1, 1);
-	vector dp(n + 1, vector(k + 2, -1));
+	vector dp(n + 1, vector(k + 2, i64(-1)));
 	auto rec = [&](const auto& self, int cur, int prv) -> void {
 		dp[cur][0] = 0;
 		int val = 0;
@@ -20,9 +22,9 @@ auto sol = [](int n, int k, auto adj) {
 			}
 		}
 		for (int x = min(sz[cur], k + 1); x >= 1; x--) {
-			int v1 = dp[cur][x - 1];
+			i64 v1 = dp[cur][x - 1];
 			if (cur != 1) v1 = max(v1, dp[cur][x]);
-			int v2 = 2 * min(x, k + 1 - x) * val;
+			i64 v2 = 2 * min(x, k + 1 - x) * val;
 			dp[cur][x] = v1 == -1 ? -1 : v1 + v2;
 		}
 	};
