@@ -4,7 +4,7 @@
 
 ## 📊 Progress
 
-- **진행도:** 19 / 117 (16.24%)
+- **진행도:** 20 / 117 (17.09%)
 - **마지막 업데이트:** 2026-12-24
 
 ---
@@ -135,5 +135,5 @@
 | 57 | <img src="../../_assets/22.svg" height="16px"> | [트리와 쿼리 9](https://acmicpc.net/problem/13518) | https://qoj.ac/problem/18812 | |
 | 58 | <img src="../../_assets/22.svg" height="16px"> | [이항 계수 6](https://acmicpc.net/problem/14854) | https://judge.yosupo.jp/problem/binomial_coefficient | |
 | 59 | <img src="../../_assets/22.svg" height="16px"> | [Avoiding Airports](https://acmicpc.net/problem/15111) | https://jungol.co.kr/problem/13960 | |
-| 60 | <img src="../../_assets/22.svg" height="16px"> | [Inversions](https://acmicpc.net/problem/16418) | https://codeforces.com/gym/101982/problem/I | |
+| 60 | <img src="../../_assets/22.svg" height="16px"> | [Inversions](https://acmicpc.net/problem/16418) | https://codeforces.com/gym/101982/problem/I | [source code](./inversions/main.cpp) |
 | 61 | <img src="../../_assets/22.svg" height="16px"> | [울타리](https://acmicpc.net/problem/19586) | https://qoj.ac/problem/19496 | |
