@@ -21,23 +21,23 @@ auto sol = [](int n, int m, auto v) {
 			dp = p;
 			continue;
 		}
-		deque hull(1, pair(i64(0), i64(0)));
+		deque buc(1, pair(i64(0), i64(0)));
 		for (int i = 1; i <= k; i++) {
-			while (hull.size() >= 2) {
-				i64 v1 = hull[0].first * i + hull[0].second;
-				i64 v2 = hull[1].first * i + hull[1].second;
+			while (buc.size() >= 2) {
+				i64 v1 = buc[0].first * i + buc[0].second;
+				i64 v2 = buc[1].first * i + buc[1].second;
 				if (v1 > v2) break;
-				hull.pop_front();
+				buc.pop_front();
 			}
 			i64 val = dp[i] - p[i] - i64(i) * i;
-			dp[i] = max(dp[i], hull[0].first * i + hull[0].second + p[i]);
-			while (hull.size() >= 2) {
-				auto [a1, b1] = hull[hull.size() - 2];
-				auto [a2, b2] = hull.back();
+			dp[i] = max(dp[i], buc[0].first * i + buc[0].second + p[i]);
+			while (buc.size() >= 2) {
+				auto [a1, b1] = buc[buc.size() - 2];
+				auto [a2, b2] = buc.back();
 				if (i128(b1 - b2) * (i - a1) < i128(b1 - val) * (a2 - a1)) break;
-				hull.pop_back();
+				buc.pop_back();
 			}
-			hull.push_back(pair(i64(i), val));
+			buc.push_back(pair(i64(i), val));
 		}
 	}
 	i64 ret = dp.back();
