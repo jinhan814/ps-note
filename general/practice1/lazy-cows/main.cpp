@@ -23,18 +23,18 @@ auto sol = [](int n, int m, auto v) {
 		if (j > 0) ret = min(ret, self(self, i + 1, j - 1, 3) + 2);
 		if (j > 1) ret = min(ret, self(self, i + 1, j - 2, 4) + 2);
 		if (i == 0) return ret;
-		if (s == 1) { // up
+		if (s == 1) {
 			if (d[i] == 1) ret = min(ret, self(self, i + 1, j, 1) + (c[i] - c[i - 1]));
 			if (j > 0) ret = min(ret, self(self, i + 1, j - 1, 4) + (c[i] - c[i - 1]) + 1);
 		}
-		else if (s == 2) { // down
+		else if (s == 2) {
 			if (d[i] == 2) ret = min(ret, self(self, i + 1, j, 2) + (c[i] - c[i - 1]));
 			if (j > 0) ret = min(ret, self(self, i + 1, j - 1, 4) + (c[i] - c[i - 1]) + 1);
 		}
-		else if (s == 3) { // both
+		else if (s == 3) {
 			ret = min(ret, self(self, i + 1, j, 3) + 2 * (c[i] - c[i - 1]));
 		}
-		else { // sep
+		else {
 			ret = min(ret, self(self, i + 1, j, 4) + 2 * (c[i] - c[i - 1]));
 			if (d[i] == 1) ret = min(ret, self(self, i + 1, j, 1) + (c[i] - c[i - 1]));
 			if (d[i] == 2) ret = min(ret, self(self, i + 1, j, 2) + (c[i] - c[i - 1]));
