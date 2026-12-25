@@ -13,7 +13,7 @@ struct hull {
 			if (r1 < r2) break;
 			data.pop_back();
 		}
-		data.push_back({ a, b });
+		data.push_back(array{ a, b });
 	}
 	i64 query(int x) {
 		if (data.empty()) return -(i64(1) << 60);

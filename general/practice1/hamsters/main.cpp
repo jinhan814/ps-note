@@ -21,9 +21,11 @@ auto calc = [](string s, string t) {
 auto matmul = [](int n, auto a, auto b) {
 	vector c(n, vector(n, i64(1) << 60));
 	for (int i = 0; i < n; i++) {
-		for (int j = 0; j < n; j++)
-			for (int k = 0; k < n; k++)
+		for (int j = 0; j < n; j++) {
+			for (int k = 0; k < n; k++) {
 				c[i][j] = min(c[i][j], a[i][k] + b[k][j]);
+			}
+		}
 	}
 	return c;
 };

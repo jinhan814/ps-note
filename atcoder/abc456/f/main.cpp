@@ -19,7 +19,10 @@ struct node {
 		ret.flag = false;
 		return ret;
 	}
-public:
+	i64 get() const {
+		return v3;
+	}
+private:
 	i64 v0, v1, v2, v3;
 	bool flag;
 };
@@ -47,8 +50,8 @@ auto sol = [](int n, int k, auto v) {
 	segtree tree(n);
 	for (int i = 0; i < n; i++) tree.update(i, node(v[i]));
 	i64 ret = inf;
-	for (int i = k - 1; i < n; i++) ret = min(ret, tree.query(i - k + 1, i).v3);
-	for (int i = k; i < n; i++) ret = min(ret, tree.query(i - k, i).v3);
+	for (int i = k - 1; i < n; i++) ret = min(ret, tree.query(i - k + 1, i).get());
+	for (int i = k; i < n; i++) ret = min(ret, tree.query(i - k, i).get());
 	return ret;
 };
 

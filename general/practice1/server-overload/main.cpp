@@ -44,8 +44,7 @@ int main() {
 	int n, k; cin >> n >> k;
 	vector v(n, vector(n, i64(0)));
 	for (int i = 0; i < n; i++) {
-		for (int j = 0; j < n; j++)
-			cin >> v[i][j];
+		for (int j = 0; j < n; j++) cin >> v[i][j];
 	}
 	cout << sol(n, k, v) << '\n';
 }

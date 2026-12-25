@@ -12,7 +12,7 @@ auto sol = [](int n, auto v) {
 			dp[j + 1] = min(dp[j + 1], dp[j] + v[i][1]);
 		}
 	}
-	if (dp[v[n - 1][0]] == (i64(1) << 60)) return i64(-1);
+	if (dp[v[n - 1][0]] == i64(1) << 60) return i64(-1);
 	return dp[v[n - 1][0]] + v[n - 1][1];
 };
 
