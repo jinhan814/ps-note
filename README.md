@@ -28,7 +28,7 @@
 | [**재밌었던 문제들 1**](./general/practice1/README.md) | 119 / 174 (68.39%) | 2026-12-13 |
 | [**재밌었던 문제들 2**](./general/practice2/README.md) | 29 / 176 (16.48%) | 2026-12-13 |
 | [**재밌었던 문제들 3**](./general/practice3/README.md) | 17 / 23 (73.91%) | 2026-12-13 |
-| [**Class 7**](./general/class7/README.md) | 20 / 117 (17.09%) | 2026-12-24 |
+| [**Class 7**](./general/class7/README.md) | 21 / 117 (17.95%) | 2026-12-25 |
 | [**Class 8**](./general/class8/README.md) | 9 / 111 (8.11%) | 2026-12-24 |
 | [**Class 9**](./general/class9/README.md) | 13 / 95 (13.68%) | 2026-12-13 |
 | [**Class 10**](./general/class10/README.md) | 1 / 92 (1.09%) | 2026-12-13 |

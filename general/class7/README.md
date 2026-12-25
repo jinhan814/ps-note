@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-- **진행도:** 20 / 117 (17.09%)
-- **마지막 업데이트:** 2026-12-24
+- **진행도:** 21 / 117 (17.95%)
+- **마지막 업데이트:** 2026-12-25
 
 ---
 
@@ -113,7 +113,7 @@
 | 35 | <img src="../../_assets/20.svg" height="16px"> | [HRPA](https://acmicpc.net/problem/2862) | https://qoj.ac/problem/16999 | |
 | 36 | <img src="../../_assets/20.svg" height="16px"> | [Covered Walkway](https://acmicpc.net/problem/4787) | https://open.kattis.com/problems/coveredwalkway | |
 | 37 | <img src="../../_assets/20.svg" height="16px"> | [Catering](https://acmicpc.net/problem/10786) | https://qoj.ac/problem/4678 | |
-| 38 | <img src="../../_assets/20.svg" height="16px"> | [문자열 함수 계산](https://acmicpc.net/problem/12917) | https://www.hackerrank.com/challenges/string-function-calculation/problem | |
+| 38 | <img src="../../_assets/20.svg" height="16px"> | [문자열 함수 계산](https://acmicpc.net/problem/12917) | https://www.hackerrank.com/challenges/string-function-calculation/problem | [source code](./string-function-calculation/main.cpp) |
 | 39 | <img src="../../_assets/20.svg" height="16px"> | [내적](https://acmicpc.net/problem/24894) | - | |
 | 40 | <img src="../../_assets/20.svg" height="16px"> | [돌고래 사진](https://acmicpc.net/problem/32126) | - | |
 | 41 | <img src="../../_assets/21.svg" height="16px"> | [넓이](https://acmicpc.net/problem/1077) | https://archive.topcoder.com/ProblemStatement/pm/4559 | |
