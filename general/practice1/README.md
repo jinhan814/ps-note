@@ -146,7 +146,7 @@
 | 133 | <img src="../../_assets/21.svg" height="16px"> | [니은숲 예술가](https://acmicpc.net/problem/25384) | https://qoj.ac/problem/16888 | [source code](./nieun-forest-artist/main.cpp) |
 | 134 | <img src="../../_assets/20.svg" height="16px"> | [대충 카드로 몬스터 잡는 게임](https://acmicpc.net/problem/25389) | https://qoj.ac/problem/16893 | [source code](./card-monster-game/main.cpp) |
 | 135 | <img src="../../_assets/22.svg" height="16px"> | [Traveling Junkman Problem](https://acmicpc.net/problem/25390) | https://qoj.ac/problem/16894 | |
-| 136 | <img src="../../_assets/23.svg" height="16px"> | [디지털 회로](https://acmicpc.net/problem/25441) | https://qoj.ac/problem/4564 | |
+| 136 | <img src="../../_assets/23.svg" height="16px"> | [Digital Circuit](https://acmicpc.net/problem/25441) | https://qoj.ac/problem/4564 | |
 | 137 | <img src="../../_assets/15.svg" height="16px"> | [이분 그래프 놀이](https://acmicpc.net/problem/25575) | - | [source code](./bipartite-graph-game/main.cpp) |
 | 138 | <img src="../../_assets/16.svg" height="16px"> | [곰곰이와 테트리스](https://acmicpc.net/problem/26074) | - | [source code](./gomgom-tetris/main.cpp) |
 | 139 | <img src="../../_assets/12.svg" height="16px"> | [곰곰아 선 넘지마](https://acmicpc.net/problem/26075) | - | [source code](./gomgom-dont-cross-the-line/main.cpp) |
